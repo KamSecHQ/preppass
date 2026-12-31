@@ -1,0 +1,1160 @@
+{
+ "schema_version": 1,
+ "source": "BAU haftalık paketlerinden çıkarılan müfredat haritası",
+ "curriculum": [
+  {
+   "id": "b1-w1",
+   "level": "B1",
+   "week": 1,
+   "unit": 1,
+   "unit_title": "Learning",
+   "chapters": [
+    1,
+    2
+   ],
+   "skills": {
+    "V": [
+     "Unit 1 Chapter 1 ve 2",
+     "Chapter 1&2 tekrar"
+    ],
+    "G": [
+     "Present Perfect: already, just, yet, since, for, ago",
+     "been / gone",
+     "Past Simple ve Present Perfect",
+     "Subject ve object pronouns",
+     "Reflexive pronouns"
+    ],
+    "L": [
+     "Çok dilli biriyle röportaj (while-listening)",
+     "Not alma 1.2: avantajlar, dezavantajlar, sonuç"
+    ],
+    "R": [],
+    "W": [],
+    "S": [
+     "Learning: İngilizce öğrenme, sınavlar, öğrenme stilleri"
+    ]
+   },
+   "grammar": [
+    "Present Perfect",
+    "Present Perfect ve Past Simple",
+    "Pronouns"
+   ],
+   "word_formation": false,
+   "target_words": [
+    "progress",
+    "acquire",
+    "bilingual",
+    "native",
+    "derive",
+    "fluent",
+    "succeed",
+    "explanation",
+    "revise",
+    "enroll",
+    "significant",
+    "extensive",
+    "expand",
+    "pleasure",
+    "improve",
+    "involve",
+    "effective",
+    "recognize",
+    "familiar",
+    "context",
+    "require",
+    "adequately",
+    "proficient",
+    "overseas",
+    "gain",
+    "broaden",
+    "border",
+    "policy",
+    "distance",
+    "select",
+    "find out",
+    "appropriate",
+    "consider",
+    "cope",
+    "estimate",
+    "efficiently",
+    "isolation"
+   ],
+   "exercise_types": [
+    "Kutudan kelimeyle boşluk doldurma",
+    "Eş anlamlı eşleştirme",
+    "Tanım eşleştirme",
+    "Kelimenin doğru biçimini yazma",
+    "Cümle yarılarını eşleştirme",
+    "Çoktan seçmeli kelime",
+    "Zaman seçme ve çekimleme",
+    "Diyalog tamamlama",
+    "Dinlerken çoktan seçmeli (while-listening)",
+    "Başlıklar altında not alma (note-taking)",
+    "EOM tipi konuşma soruları"
+   ],
+   "note": ""
+  },
+  {
+   "id": "b1-w2",
+   "level": "B1",
+   "week": 2,
+   "unit": 2,
+   "unit_title": "The Mind",
+   "chapters": [
+    1
+   ],
+   "skills": {
+    "V": [
+     "Unit 2 Chapter 1",
+     "Word formation: kelime türünü bulma"
+    ],
+    "G": [
+     "Relative clauses: who, which, that",
+     "Gerund ve infinitive"
+    ],
+    "L": [
+     "Uluslararası deneyimler üzerine konuşma",
+     "Not alma: vejetaryenlik nedenleri"
+    ],
+    "R": [],
+    "W": [],
+    "S": [
+     "The Mind",
+     "Sunum yapma adımları ve kalıpları"
+    ]
+   },
+   "grammar": [
+    "Relative Clauses",
+    "Gerunds and Infinitives"
+   ],
+   "word_formation": true,
+   "target_words": [
+    "addict",
+    "statement",
+    "threat",
+    "satisfaction",
+    "realistic",
+    "lasting",
+    "activate",
+    "long-term",
+    "idealise",
+    "emotional",
+    "attachment",
+    "attract",
+    "go through",
+    "break up",
+    "date",
+    "bother",
+    "cheat",
+    "dramatic",
+    "unreasonable"
+   ],
+   "exercise_types": [
+    "Kutudan kelimeyle boşluk doldurma",
+    "Tanım eşleştirme",
+    "Kelimenin doğru biçimini yazma",
+    "Cümle yarılarını eşleştirme",
+    "Kelime türetme (word formation)",
+    "Cümle birleştirme",
+    "Dinlerken çoktan seçmeli (while-listening)",
+    "Başlıklar altında not alma (note-taking)",
+    "EOM tipi konuşma soruları",
+    "Mini deneme (V ve G)"
+   ],
+   "note": "Mock Progress Test 1 bu pakette."
+  },
+  {
+   "id": "b1-w3",
+   "level": "B1",
+   "week": 3,
+   "unit": 2,
+   "unit_title": "The Mind",
+   "chapters": [
+    2
+   ],
+   "skills": {
+    "V": [
+     "Unit 2 Chapter 2",
+     "Unit 2 tekrar",
+     "Unit 1 ve 2 tekrar",
+     "Word formation kuralları"
+    ],
+    "G": [
+     "Relative clauses: whose, where, when, why",
+     "which / where ayrımı",
+     "Gerund ve infinitive"
+    ],
+    "L": [
+     "İş danışmanıyla röportaj",
+     "Not alma 2.2"
+    ],
+    "R": [],
+    "W": [],
+    "S": [
+     "The Mind"
+    ]
+   },
+   "grammar": [
+    "Relative Clauses",
+    "Gerunds and Infinitives"
+   ],
+   "word_formation": true,
+   "target_words": [
+    "impulse",
+    "proof",
+    "verdict",
+    "guilty",
+    "clue",
+    "crime",
+    "arrest",
+    "confess",
+    "murder",
+    "victim",
+    "sentence",
+    "suspect",
+    "joy",
+    "torture",
+    "urge",
+    "interrupt",
+    "self-destructive",
+    "introvert",
+    "depression",
+    "anxiety",
+    "phobia",
+    "puberty",
+    "procrastination",
+    "consequence",
+    "overcome",
+    "put off",
+    "pressure",
+    "suffer",
+    "self-esteem",
+    "struggle",
+    "insecure",
+    "deadline"
+   ],
+   "exercise_types": [
+    "Kutudan kelimeyle boşluk doldurma",
+    "Eş anlamlı eşleştirme",
+    "Tanım eşleştirme",
+    "Kelimenin doğru biçimini yazma",
+    "Cümle yarılarını eşleştirme",
+    "Zıt anlamlı eşleştirme",
+    "Çoktan seçmeli kelime",
+    "Kelime türetme (word formation)",
+    "Dinlerken çoktan seçmeli (while-listening)",
+    "Başlıklar altında not alma (note-taking)",
+    "EOM tipi konuşma soruları"
+   ],
+   "note": ""
+  },
+  {
+   "id": "b1-w4",
+   "level": "B1",
+   "week": 4,
+   "unit": 3,
+   "unit_title": "Ideas",
+   "chapters": [
+    1,
+    2
+   ],
+   "skills": {
+    "V": [
+     "Unit 3 Chapter 1 ve 2",
+     "Unit 3 tekrar"
+    ],
+    "G": [
+     "Passive: Present Simple ve Past Simple"
+    ],
+    "L": [
+     "Telefon mesajı (while-listening)",
+     "Not alma: yeni dil öğrenme üzerine podcast"
+    ],
+    "R": [],
+    "W": [],
+    "S": [
+     "Ideas"
+    ]
+   },
+   "grammar": [
+    "Passive Voice"
+   ],
+   "word_formation": false,
+   "target_words": [
+    "solution",
+    "logical",
+    "experiment",
+    "construct",
+    "visualize",
+    "identify",
+    "connect",
+    "examine",
+    "rational",
+    "accurately",
+    "constantly",
+    "judgement",
+    "proper",
+    "willing",
+    "qualification",
+    "respond",
+    "assign",
+    "coordinate",
+    "guide",
+    "encourage",
+    "collaborate",
+    "manage",
+    "candidate",
+    "sacred",
+    "practical",
+    "expense",
+    "intend",
+    "burden",
+    "demonstrate",
+    "waste",
+    "unlikely",
+    "administrator",
+    "resident",
+    "decade",
+    "occupy",
+    "migrant",
+    "notice",
+    "fact",
+    "carry out",
+    "trial",
+    "lift",
+    "disability"
+   ],
+   "exercise_types": [
+    "Kutudan kelimeyle boşluk doldurma",
+    "Eş anlamlı eşleştirme",
+    "Tanım eşleştirme",
+    "Kelimenin doğru biçimini yazma",
+    "Zıt anlamlı eşleştirme",
+    "Çoktan seçmeli kelime",
+    "Etken cümleyi edilgen yapma",
+    "Cloze metin",
+    "Dinlerken çoktan seçmeli (while-listening)",
+    "Başlıklar altında not alma (note-taking)",
+    "EOM tipi konuşma soruları",
+    "Mini deneme (V ve G)"
+   ],
+   "note": "Mock Progress Test 2 bu pakette."
+  },
+  {
+   "id": "b1-w5",
+   "level": "B1",
+   "week": 5,
+   "unit": 4,
+   "unit_title": "Business",
+   "chapters": [
+    1,
+    2
+   ],
+   "skills": {
+    "V": [
+     "Unit 4 Chapter 1 ve 2",
+     "Unit 4 tekrar",
+     "Word formation"
+    ],
+    "G": [
+     "Passive: perfect, future ve modal yapılar",
+     "Passive tekrar"
+    ],
+    "L": [
+     "Doğum sırası ve kişilik üzerine psikolog konuşması",
+     "Not alma 4.1: çalışma koşulları"
+    ],
+    "R": [],
+    "W": [],
+    "S": [
+     "Business"
+    ]
+   },
+   "grammar": [
+    "Passive Voice"
+   ],
+   "word_formation": true,
+   "target_words": [
+    "productivity",
+    "conditions",
+    "benefit",
+    "reward",
+    "value",
+    "consultation",
+    "in charge",
+    "profit",
+    "share",
+    "income",
+    "staff",
+    "interest",
+    "win-win",
+    "demand",
+    "cost",
+    "sophisticated",
+    "gradually",
+    "decrease",
+    "remain",
+    "start-up",
+    "retail",
+    "manufacture",
+    "purchase",
+    "supply",
+    "deliver",
+    "co-",
+    "launch",
+    "commerce",
+    "growth",
+    "complain",
+    "deny",
+    "self-",
+    "freelance",
+    "contract",
+    "commitment",
+    "freedom",
+    "hire",
+    "workload",
+    "burn out"
+   ],
+   "exercise_types": [
+    "Kutudan kelimeyle boşluk doldurma",
+    "Eş anlamlı eşleştirme",
+    "Tanım eşleştirme",
+    "Kelimenin doğru biçimini yazma",
+    "Zıt anlamlı eşleştirme",
+    "Çoktan seçmeli kelime",
+    "Kelime türetme (word formation)",
+    "Etken cümleyi edilgen yapma",
+    "Cloze metin",
+    "Dinlerken çoktan seçmeli (while-listening)",
+    "Başlıklar altında not alma (note-taking)",
+    "EOM tipi konuşma soruları"
+   ],
+   "note": ""
+  },
+  {
+   "id": "b1-w6",
+   "level": "B1",
+   "week": 6,
+   "unit": 5,
+   "unit_title": "Social Issues",
+   "chapters": [
+    1,
+    2
+   ],
+   "skills": {
+    "V": [
+     "Unit 5 Chapter 1 ve 2",
+     "Unit 5 tekrar",
+     "Word formation"
+    ],
+    "G": [
+     "Zero Conditional",
+     "First Conditional",
+     "unless"
+    ],
+    "L": [
+     "Sosyal bilimler profesörüyle röportaj",
+     "Not alma: dört başarılı şirket"
+    ],
+    "R": [],
+    "W": [],
+    "S": [
+     "Social Issues"
+    ]
+   },
+   "grammar": [
+    "Zero and First Conditional"
+   ],
+   "word_formation": true,
+   "target_words": [
+    "prejudice",
+    "tolerance",
+    "race",
+    "ethnicity",
+    "gender",
+    "sexism",
+    "violence",
+    "discrimination",
+    "diversity",
+    "hostility",
+    "hospitality",
+    "abuse",
+    "morality",
+    "evil",
+    "instinct",
+    "reject",
+    "treat",
+    "abandon",
+    "creature",
+    "revenge",
+    "remind",
+    "minority",
+    "dominant",
+    "stereotype",
+    "claim",
+    "pretend",
+    "imply",
+    "ensure",
+    "identity",
+    "harassment",
+    "tackle",
+    "equal",
+    "obviously",
+    "femicide",
+    "escape",
+    "vicious cycle",
+    "global",
+    "childcare",
+    "rate",
+    "borrow"
+   ],
+   "exercise_types": [
+    "Kutudan kelimeyle boşluk doldurma",
+    "Eş anlamlı eşleştirme",
+    "Tanım eşleştirme",
+    "Kelimenin doğru biçimini yazma",
+    "Zıt anlamlı eşleştirme",
+    "Çoktan seçmeli kelime",
+    "Kelime türetme (word formation)",
+    "if cümlesini unless ile yazma",
+    "Dinlerken çoktan seçmeli (while-listening)",
+    "Başlıklar altında not alma (note-taking)",
+    "EOM tipi konuşma soruları",
+    "Mini deneme (V ve G)"
+   ],
+   "note": "Mock Progress Test 3 bu pakette."
+  },
+  {
+   "id": "b1-w7",
+   "level": "B1",
+   "week": 7,
+   "unit": 6,
+   "unit_title": "The Environment",
+   "chapters": [
+    1
+   ],
+   "skills": {
+    "V": [
+     "Unit 6 Chapter 1"
+    ],
+    "G": [
+     "Second Conditional",
+     "Type 1 ve Type 2 ayrımı",
+     "Conditionals tekrar"
+    ],
+    "L": [
+     "Yeme alışkanlıkları üzerine üç röportaj",
+     "Not alma: uyku"
+    ],
+    "R": [],
+    "W": [],
+    "S": [
+     "The Environment"
+    ]
+   },
+   "grammar": [
+    "Second Conditional"
+   ],
+   "word_formation": false,
+   "target_words": [
+    "resource",
+    "fossil fuel",
+    "greenhouse gas",
+    "ice cap",
+    "disaster",
+    "flood",
+    "wildfire",
+    "drought",
+    "species",
+    "shortage",
+    "famine",
+    "refugee",
+    "die out",
+    "trap",
+    "pattern",
+    "extinction",
+    "sustainable",
+    "release",
+    "carbon footprint",
+    "contribute",
+    "dump",
+    "plant-based",
+    "pointless",
+    "mass-production",
+    "toxic"
+   ],
+   "exercise_types": [
+    "Kutudan kelimeyle boşluk doldurma",
+    "Eş anlamlı eşleştirme",
+    "Tanım eşleştirme",
+    "Kelimenin doğru biçimini yazma",
+    "Çoktan seçmeli kelime",
+    "Koşul cümlesi tamamlama",
+    "Dinlerken çoktan seçmeli (while-listening)",
+    "Başlıklar altında not alma (note-taking)",
+    "EOM tipi konuşma soruları"
+   ],
+   "note": ""
+  },
+  {
+   "id": "b2-w1",
+   "level": "B2",
+   "week": 1,
+   "unit": 1,
+   "unit_title": "Sport",
+   "chapters": [
+    1,
+    2
+   ],
+   "skills": {
+    "V": [
+     "Unit 1 Chapter 1 (Fandom) ve 2 (Esports)"
+    ],
+    "G": [
+     "Defining relative clauses",
+     "Zamirin düşürülmesi",
+     "whose, where, when, why"
+    ],
+    "L": [],
+    "R": [],
+    "W": [],
+    "S": [
+     "Sport"
+    ]
+   },
+   "grammar": [
+    "Relative Clauses"
+   ],
+   "word_formation": false,
+   "target_words": [
+    "sense",
+    "cheer on",
+    "devoted",
+    "defeat",
+    "hatred",
+    "loyalty",
+    "unite",
+    "fierce",
+    "transform",
+    "associate",
+    "incident",
+    "occasion",
+    "suspend",
+    "anticipation",
+    "chant",
+    "roots",
+    "existence",
+    "evolution",
+    "meaningless",
+    "tribe",
+    "spectator",
+    "highly",
+    "annual",
+    "venue",
+    "genuine",
+    "insist",
+    "enhance",
+    "admit",
+    "determine",
+    "relatively",
+    "accusation",
+    "detect",
+    "classify",
+    "considerably",
+    "opponent",
+    "peak",
+    "issue",
+    "competitive",
+    "expression",
+    "hazard",
+    "specialize",
+    "excessive",
+    "repetitive"
+   ],
+   "exercise_types": [
+    "Kutudan kelimeyle boşluk doldurma",
+    "Eş anlamlı eşleştirme",
+    "Tanım eşleştirme",
+    "Kelimenin doğru biçimini yazma",
+    "Zamir seçme",
+    "Cümle birleştirme",
+    "EOM tipi konuşma soruları"
+   ],
+   "note": "Bu pakette dinleme etkinliği yok."
+  },
+  {
+   "id": "b2-w2",
+   "level": "B2",
+   "week": 2,
+   "unit": 2,
+   "unit_title": "Psychology",
+   "chapters": [
+    1,
+    2
+   ],
+   "skills": {
+    "V": [
+     "Unit 2 Chapter 1 (Memory) ve 2 (Anxiety)",
+     "Unit 2 tekrar",
+     "Word formation rehberi"
+    ],
+    "G": [
+     "Non-defining relative clauses",
+     "Noktalama ve anlam farkı",
+     "Cümleye yorum katan which"
+    ],
+    "L": [
+     "Not alma 2.1: teknoloji ve bellek"
+    ],
+    "R": [],
+    "W": [],
+    "S": [
+     "Psychology"
+    ]
+   },
+   "grammar": [
+    "Relative Clauses"
+   ],
+   "word_formation": true,
+   "target_words": [
+    "recall",
+    "faulty",
+    "disorder",
+    "retain",
+    "alter",
+    "circumstance",
+    "fade (also fade away)",
+    "store",
+    "subjective",
+    "raise",
+    "phenomenon",
+    "navigate",
+    "prioritize",
+    "superior",
+    "concern",
+    "envy",
+    "attention",
+    "uneasy",
+    "uncertain",
+    "alert",
+    "nervous",
+    "treatment",
+    "distressing",
+    "seek",
+    "adverse",
+    "widespread",
+    "increasingly",
+    "reaction",
+    "persist",
+    "confront",
+    "extent",
+    "counsel",
+    "recover",
+    "medication",
+    "cut down",
+    "refer sb to sb",
+    "diagnosis",
+    "care",
+    "overwhelming",
+    "meditation",
+    "tense"
+   ],
+   "exercise_types": [
+    "Kutudan kelimeyle boşluk doldurma",
+    "Eş anlamlı eşleştirme",
+    "Tanım eşleştirme",
+    "Kelimenin doğru biçimini yazma",
+    "Cümle yarılarını eşleştirme",
+    "Zıt anlamlı eşleştirme",
+    "Çoktan seçmeli kelime",
+    "Kelime türetme (word formation)",
+    "Cloze metin",
+    "Başlıklar altında not alma (note-taking)",
+    "EOM tipi konuşma soruları",
+    "Mini deneme (V ve G)"
+   ],
+   "note": "Mock Weekly Test 1 bu pakette."
+  },
+  {
+   "id": "b2-w3",
+   "level": "B2",
+   "week": 3,
+   "unit": 3,
+   "unit_title": "Social Issues",
+   "chapters": [
+    1,
+    2
+   ],
+   "skills": {
+    "V": [
+     "Unit 3 Chapter 1 (Free Speech) ve 2 (Privacy)",
+     "Unit 3 tekrar"
+    ],
+    "G": [
+     "Noun clauses: that",
+     "what / that ayrımı",
+     "Soru sözcüklü noun clauses",
+     "Infinitive ile kısaltma"
+    ],
+    "L": [
+     "Not alma: turizm ve Irridex modeli"
+    ],
+    "R": [],
+    "W": [],
+    "S": [
+     "Social Issues"
+    ]
+   },
+   "grammar": [
+    "Noun Clauses"
+   ],
+   "word_formation": false,
+   "target_words": [
+    "censorship",
+    "hate speech",
+    "bullying",
+    "offensive",
+    "misleading",
+    "disinformation",
+    "anonymous",
+    "prohibit",
+    "monitor",
+    "complicated",
+    "advocate",
+    "election",
+    "vote",
+    "riot",
+    "extremist",
+    "defend",
+    "liberal",
+    "oppress",
+    "unofficial",
+    "disapprove",
+    "protest",
+    "speak out",
+    "range",
+    "privacy",
+    "invade",
+    "leak",
+    "record",
+    "consent",
+    "abuse",
+    "act",
+    "track",
+    "sacrifice",
+    "spy on",
+    "investigate",
+    "interfere with",
+    "surveillance",
+    "vast",
+    "convincing",
+    "convenience",
+    "cyber-",
+    "contradiction",
+    "network"
+   ],
+   "exercise_types": [
+    "Kutudan kelimeyle boşluk doldurma",
+    "Eş anlamlı eşleştirme",
+    "Tanım eşleştirme",
+    "Kelimenin doğru biçimini yazma",
+    "Cümle yarılarını eşleştirme",
+    "Zıt anlamlı eşleştirme",
+    "Çoktan seçmeli kelime",
+    "Hata düzeltme",
+    "Cloze metin",
+    "Başlıklar altında not alma (note-taking)",
+    "EOM tipi konuşma soruları"
+   ],
+   "note": ""
+  },
+  {
+   "id": "b2-w4",
+   "level": "B2",
+   "week": 4,
+   "unit": 4,
+   "unit_title": "Artificial Intelligence",
+   "chapters": [
+    1,
+    2
+   ],
+   "skills": {
+    "V": [
+     "Unit 4 Chapter 1 (The Future) ve 2 (Consciousness)",
+     "Unit 4 tekrar"
+    ],
+    "G": [
+     "Noun clauses: if / whether",
+     "-ever sözcükleri",
+     "Noun ve relative clauses karışık"
+    ],
+    "L": [
+     "Not alma 4.1: yapay zekânın toplum ve ekonomiye etkisi"
+    ],
+    "R": [
+     "Restatement"
+    ],
+    "W": [],
+    "S": [
+     "Artificial Intelligence"
+    ]
+   },
+   "grammar": [
+    "Noun Clauses"
+   ],
+   "word_formation": false,
+   "target_words": [
+    "intelligence",
+    "generate",
+    "breakthrough",
+    "smooth",
+    "term",
+    "match",
+    "intellectual",
+    "concept",
+    "take over",
+    "take advantage of",
+    "balanced",
+    "content",
+    "operate",
+    "discover",
+    "accomplish",
+    "compassionate",
+    "tremendous",
+    "division",
+    "emphasize",
+    "spread",
+    "capable",
+    "consciousness",
+    "companion",
+    "faithful",
+    "inevitable",
+    "virtual",
+    "intimate",
+    "considerate",
+    "sentient",
+    "display",
+    "cruel",
+    "erase",
+    "declare",
+    "occur",
+    "branch",
+    "approach",
+    "assess",
+    "competence",
+    "-like",
+    "remarkable"
+   ],
+   "exercise_types": [
+    "Kutudan kelimeyle boşluk doldurma",
+    "Eş anlamlı eşleştirme",
+    "Tanım eşleştirme",
+    "Kelimenin doğru biçimini yazma",
+    "Cümle yarılarını eşleştirme",
+    "Zıt anlamlı eşleştirme",
+    "Çoktan seçmeli kelime",
+    "Eş anlamlı cümle (restatement)",
+    "Cloze metin",
+    "Başlıklar altında not alma (note-taking)",
+    "EOM tipi konuşma soruları",
+    "Mini deneme (V ve G)"
+   ],
+   "note": "Mock Weekly Test 2 bu pakette. Restatement ilk kez burada geçiyor."
+  },
+  {
+   "id": "b2-w5",
+   "level": "B2",
+   "week": 5,
+   "unit": 6,
+   "unit_title": "Ethics",
+   "chapters": [
+    1
+   ],
+   "skills": {
+    "V": [
+     "Unit 6 Chapter 1 (Ethical Dilemmas)"
+    ],
+    "G": [
+     "Past Perfect",
+     "Second ve Third Conditional"
+    ],
+    "L": [
+     "Not alma 6.1: etik kuramları"
+    ],
+    "R": [],
+    "W": [],
+    "S": [
+     "Ethics"
+    ]
+   },
+   "grammar": [
+    "Past Perfect",
+    "Second and Third Conditional"
+   ],
+   "word_formation": false,
+   "target_words": [
+    "ethics",
+    "arise",
+    "dilemma",
+    "trustworthy",
+    "maximise",
+    "principle",
+    "divert",
+    "duty",
+    "utility",
+    "consistent",
+    "break down",
+    "concerned with",
+    "hypocrite",
+    "union",
+    "strike",
+    "worse off",
+    "assault",
+    "sweatshop",
+    "prayer",
+    "get away with",
+    "lawmaker",
+    "hardship"
+   ],
+   "exercise_types": [
+    "Kutudan kelimeyle boşluk doldurma",
+    "Eş anlamlı eşleştirme",
+    "Tanım eşleştirme",
+    "Kelimenin doğru biçimini yazma",
+    "Cümle yarılarını eşleştirme",
+    "Çoktan seçmeli kelime",
+    "Olayları sıraya koyma",
+    "Başlıklar altında not alma (note-taking)",
+    "EOM tipi konuşma soruları",
+    "Mini deneme (V ve G)"
+   ],
+   "note": "Mock Weekly Test 3 bu pakette. Program 5. üniteyi atlayıp 6. üniteye geçiyor."
+  },
+  {
+   "id": "b2-w6",
+   "level": "B2",
+   "week": 6,
+   "unit": 6,
+   "unit_title": "Ethics",
+   "chapters": [
+    2
+   ],
+   "skills": {
+    "V": [
+     "Unit 6 Chapter 2 (Transhumanism)",
+     "Ön ekler: trans-, post-, well-",
+     "Unit 6 tekrar"
+    ],
+    "G": [
+     "Wish clauses: şimdiki zaman, geçmiş, would",
+     "if only"
+    ],
+    "L": [
+     "Not alma: bilgisayar etiği"
+    ],
+    "R": [],
+    "W": [],
+    "S": [
+     "Ethics"
+    ]
+   },
+   "grammar": [
+    "Wish Clauses"
+   ],
+   "word_formation": false,
+   "target_words": [
+    "trans-",
+    "post-",
+    "well-",
+    "gene",
+    "edit",
+    "lifespan",
+    "age",
+    "upgrade",
+    "implant",
+    "quality",
+    "limitation",
+    "corporation",
+    "transcend",
+    "shortcoming",
+    "unforeseen",
+    "master",
+    "enable",
+    "specification",
+    "alike",
+    "reveal",
+    "inherit",
+    "troubling",
+    "privilege",
+    "nurture"
+   ],
+   "exercise_types": [
+    "Kutudan kelimeyle boşluk doldurma",
+    "Eş anlamlı eşleştirme",
+    "Tanım eşleştirme",
+    "Kelimenin doğru biçimini yazma",
+    "Cümle yarılarını eşleştirme",
+    "Çoktan seçmeli kelime",
+    "Ön ek ekleme",
+    "Cloze metin",
+    "Başlıklar altında not alma (note-taking)",
+    "EOM tipi konuşma soruları"
+   ],
+   "note": ""
+  },
+  {
+   "id": "b2-w7",
+   "level": "B2",
+   "week": 7,
+   "unit": null,
+   "unit_title": "Revision",
+   "chapters": [],
+   "skills": {
+    "V": [
+     "Unit 1, 2, 3, 4 ve 6 tekrar",
+     "Ek kelimeler (Additional Words)"
+    ],
+    "G": [
+     "Modals of deduction: şimdiki zaman ve geçmiş",
+     "Relative, noun, conditional ve wish clauses tekrar",
+     "Past Perfect tekrar"
+    ],
+    "L": [
+     "Not alma: spor ve ırkçılık"
+    ],
+    "R": [],
+    "W": [],
+    "S": [
+     "Revision"
+    ]
+   },
+   "grammar": [
+    "Modals of Deduction",
+    "Genel tekrar"
+   ],
+   "word_formation": false,
+   "target_words": [
+    "capture",
+    "deceive",
+    "ambiguous",
+    "perception",
+    "distinguish",
+    "overlook",
+    "represent",
+    "extend"
+   ],
+   "exercise_types": [
+    "Çoktan seçmeli kelime",
+    "Eş anlamlı eşleştirme",
+    "Tanım eşleştirme",
+    "Kelimenin doğru biçimini yazma",
+    "Hata düzeltme",
+    "Yakın anlamlı cümle seçme",
+    "Cloze metin",
+    "Başlıklar altında not alma (note-taking)",
+    "EOM tipi konuşma soruları"
+   ],
+   "note": ""
+  }
+ ]
+}

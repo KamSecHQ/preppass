@@ -1,0 +1,23 @@
+# BAU materyali: telifli, depoya girmez
+/kaynak/
+
+# Yerel veri ve ses kayıtları
+/data/
+
+# Bağımlılık, önbellek, derleme
+.venv/
+node_modules/
+.cache/
+dist/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.tsbuildinfo
+.env
+
+# macOS
+.DS_Store
+._*
+
+# BAU kelime listesinden üretilen veri (tanım ve örnek cümleler BAU'ya ait)
+/content/local/

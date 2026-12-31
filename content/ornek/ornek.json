@@ -1,0 +1,58 @@
+{
+  "$schema": "../schema/content.schema.json",
+  "schema_version": 1,
+  "source": "ÖRNEK: yeni içerik için şablon. Kendiliğinden içe aktarılmaz.",
+  "grammar_topics": [
+    {
+      "id": "ornek-konu", "level": "B1", "title": "ÖRNEK: Articles", "title_tr": "ÖRNEK: Tanımlıklar",
+      "summary_tr": "a, an ve the kullanımı.", "position": 99, "is_sample": true,
+      "sections": [
+        { "heading": "a / an", "text_tr": "İlk kez söz edilen tekil isimlerle kullanılır.", "examples": ["I bought a book."] }
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "id": "ornek-metin", "kind": "reading", "title": "ÖRNEK: A Short Text", "level": "B1", "is_sample": true,
+      "text": "(1) First paragraph.\n\n(2) Second paragraph."
+    }
+  ],
+  "questions": [
+    {
+      "id": "ornek-coktan-secmeli", "skill": "grammar", "type": "multiple_choice", "level": "B1",
+      "topic_id": "ornek-konu", "is_sample": true,
+      "prompt": "ÖRNEK: She is ___ engineer.",
+      "options": { "A": "a", "B": "an", "C": "the", "D": "some" }, "correct": "B",
+      "explanation_tr": "engineer sesli harfle başlar: an."
+    },
+    {
+      "id": "ornek-bosluk", "skill": "grammar", "type": "fill_blank", "level": "B1",
+      "topic_id": "ornek-konu", "is_sample": true,
+      "prompt": "ÖRNEK: I saw ___ dog. ___ dog was barking.", "blanks": [["a"], ["The"]],
+      "explanation_tr": "İlk anışta a, ikinci anışta the."
+    },
+    {
+      "id": "ornek-okuma", "skill": "reading", "subskill": "main_idea", "type": "multiple_choice", "level": "B1",
+      "passage_id": "ornek-metin", "is_sample": true,
+      "prompt": "ÖRNEK: How many paragraphs are there?", "options": { "A": "one", "B": "two" }, "correct": "B",
+      "explanation_tr": "Metin iki paragraftan oluşuyor."
+    }
+  ],
+  "word_lists": [
+    {
+      "id": "ornek-liste", "title": "ÖRNEK liste", "level": "B1", "unit": 9, "unit_title": "ÖRNEK", "chapter": 1,
+      "is_sample": true,
+      "words": [
+        {
+          "id": "ornek-kelime", "term": "sample", "pos": ["noun"], "definition_en": "a small part that shows what the rest is like",
+          "meaning_tr": "örnek", "synonyms": ["example"], "antonyms": [],
+          "word_forms": [{ "form": "sample", "pos": "v" }], "collocations": ["a free sample"],
+          "examples": ["They gave us a free sample."]
+        }
+      ]
+    }
+  ],
+  "speaking_cards": [
+    { "id": "ornek-konusma", "theme": "ÖRNEK", "prompt": "ÖRNEK: Describe your room.", "level": "B1", "is_sample": true }
+  ]
+}

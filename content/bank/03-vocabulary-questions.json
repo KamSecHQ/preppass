@@ -1,0 +1,1522 @@
+{
+ "schema_version": 1,
+ "source": "PrepPass özgün",
+ "questions": [
+  {
+   "id": "b1-w1-v01",
+   "skill": "vocabulary",
+   "subskill": "context",
+   "level": "B1",
+   "week_id": "b1-w1",
+   "unit": 1,
+   "position": 1,
+   "type": "multiple_choice",
+   "prompt": "Reading the menu in Spanish was easy for Elif because she is ___ and uses both languages at home.",
+   "options": {
+    "A": "bilingual",
+    "B": "extensive",
+    "C": "significant",
+    "D": "overseas"
+   },
+   "correct": "A",
+   "explanation_tr": "İki dili evde kullanan kişi bilingual (iki dilli) olur."
+  },
+  {
+   "id": "b1-w1-v02",
+   "skill": "vocabulary",
+   "subskill": "context",
+   "level": "B1",
+   "week_id": "b1-w1",
+   "unit": 1,
+   "position": 2,
+   "type": "multiple_choice",
+   "prompt": "You need to ___ for the summer programme before Friday; after that, the system will not accept new students.",
+   "options": {
+    "A": "broaden",
+    "B": "recognize",
+    "C": "enroll",
+    "D": "derive"
+   },
+   "correct": "C",
+   "explanation_tr": "enroll: bir kursa ya da programa resmen kaydolmak."
+  },
+  {
+   "id": "b1-w1-v03",
+   "skill": "vocabulary",
+   "subskill": "context",
+   "level": "B1",
+   "week_id": "b1-w1",
+   "unit": 1,
+   "position": 3,
+   "type": "multiple_choice",
+   "prompt": "Many first-year students find it hard to ___ with living alone, but they usually learn quickly.",
+   "options": {
+    "A": "cope",
+    "B": "select",
+    "C": "gain",
+    "D": "involve"
+   },
+   "correct": "A",
+   "explanation_tr": "cope with: zor bir durumla başa çıkmak. Yanındaki with ipucudur."
+  },
+  {
+   "id": "b1-w1-v04",
+   "skill": "vocabulary",
+   "subskill": "context",
+   "level": "B1",
+   "week_id": "b1-w1",
+   "unit": 1,
+   "position": 4,
+   "type": "multiple_choice",
+   "prompt": "Working as a volunteer guide helped Deniz ___ experience that later impressed employers.",
+   "options": {
+    "A": "estimate",
+    "B": "revise",
+    "C": "gain",
+    "D": "cope"
+   },
+   "correct": "C",
+   "explanation_tr": "gain experience: deneyim kazanmak."
+  },
+  {
+   "id": "b1-w1-v05",
+   "skill": "vocabulary",
+   "subskill": "word_formation",
+   "level": "B1",
+   "week_id": "b1-w1",
+   "unit": 1,
+   "position": 5,
+   "type": "fill_blank",
+   "prompt": "Her ___ (EXPLAIN) was so clear that nobody needed to ask a question.",
+   "blanks": [
+    [
+     "explanation"
+    ]
+   ],
+   "explanation_tr": "İyelik sıfatı her'den sonra isim gerekir: explain → explanation."
+  },
+  {
+   "id": "b1-w1-v06",
+   "skill": "vocabulary",
+   "subskill": "word_formation",
+   "level": "B1",
+   "week_id": "b1-w1",
+   "unit": 1,
+   "position": 6,
+   "type": "fill_blank",
+   "prompt": "The new filing system works more ___ (EFFICIENT) than the old one.",
+   "blanks": [
+    [
+     "efficiently"
+    ]
+   ],
+   "explanation_tr": "works fiilini niteleyen zarf gerekir: efficient → efficiently."
+  },
+  {
+   "id": "b1-w2-v01",
+   "skill": "vocabulary",
+   "subskill": "context",
+   "level": "B1",
+   "week_id": "b1-w2",
+   "unit": 2,
+   "position": 1,
+   "type": "multiple_choice",
+   "prompt": "The mayor made an official ___ about the water cuts on live television.",
+   "options": {
+    "A": "attachment",
+    "B": "statement",
+    "C": "satisfaction",
+    "D": "threat"
+   },
+   "correct": "B",
+   "explanation_tr": "make a statement: resmî açıklama yapmak."
+  },
+  {
+   "id": "b1-w2-v02",
+   "skill": "vocabulary",
+   "subskill": "context",
+   "level": "B1",
+   "week_id": "b1-w2",
+   "unit": 2,
+   "position": 2,
+   "type": "multiple_choice",
+   "prompt": "Regular exercise has a ___ effect on your mood; you can still feel it weeks later.",
+   "options": {
+    "A": "realistic",
+    "B": "unreasonable",
+    "C": "lasting",
+    "D": "dramatic"
+   },
+   "correct": "C",
+   "explanation_tr": "Haftalarca süren etki kalıcıdır: lasting."
+  },
+  {
+   "id": "b1-w2-v03",
+   "skill": "vocabulary",
+   "subskill": "context",
+   "level": "B1",
+   "week_id": "b1-w2",
+   "unit": 2,
+   "position": 3,
+   "type": "multiple_choice",
+   "prompt": "Asking me to finish a forty-page report in one hour is completely ___.",
+   "options": {
+    "A": "unreasonable",
+    "B": "long-term",
+    "C": "emotional",
+    "D": "attractive"
+   },
+   "correct": "A",
+   "explanation_tr": "Bir saatte kırk sayfa istemek makul değildir: unreasonable."
+  },
+  {
+   "id": "b1-w2-v04",
+   "skill": "vocabulary",
+   "subskill": "context",
+   "level": "B1",
+   "week_id": "b1-w2",
+   "unit": 2,
+   "position": 4,
+   "type": "multiple_choice",
+   "prompt": "My cousin is ___ a difficult period after losing his job, so we visit him every weekend.",
+   "options": {
+    "A": "going through",
+    "B": "breaking up",
+    "C": "putting off",
+    "D": "cheating on"
+   },
+   "correct": "A",
+   "explanation_tr": "go through: zor bir dönem yaşamak."
+  },
+  {
+   "id": "b1-w2-v05",
+   "skill": "vocabulary",
+   "subskill": "word_formation",
+   "level": "B1",
+   "week_id": "b1-w2",
+   "unit": 2,
+   "position": 5,
+   "type": "fill_blank",
+   "prompt": "Spending eight hours a day on video games can be a sign of ___ (ADDICT).",
+   "blanks": [
+    [
+     "addiction"
+    ]
+   ],
+   "explanation_tr": "of edatından sonra isim gerekir: addict → addiction."
+  },
+  {
+   "id": "b1-w2-v06",
+   "skill": "vocabulary",
+   "subskill": "word_formation",
+   "level": "B1",
+   "week_id": "b1-w2",
+   "unit": 2,
+   "position": 6,
+   "type": "fill_blank",
+   "prompt": "Air pollution is one of the most serious ___ (THREATEN) to public health in big cities.",
+   "blanks": [
+    [
+     "threats"
+    ]
+   ],
+   "explanation_tr": "one of the most + sıfat yapısından sonra çoğul isim gelir: threats."
+  },
+  {
+   "id": "b1-w3-v01",
+   "skill": "vocabulary",
+   "subskill": "context",
+   "level": "B1",
+   "week_id": "b1-w3",
+   "unit": 2,
+   "position": 1,
+   "type": "multiple_choice",
+   "prompt": "The detective found a muddy footprint near the window, and it became the most useful ___ in the case.",
+   "options": {
+    "A": "deadline",
+    "B": "verdict",
+    "C": "clue",
+    "D": "phobia"
+   },
+   "correct": "C",
+   "explanation_tr": "Olayı çözmeye yardım eden bilgi clue (ipucu) olur."
+  },
+  {
+   "id": "b1-w3-v02",
+   "skill": "vocabulary",
+   "subskill": "context",
+   "level": "B1",
+   "week_id": "b1-w3",
+   "unit": 2,
+   "position": 2,
+   "type": "multiple_choice",
+   "prompt": "Stop ___ your dentist appointment. The longer you wait, the worse the pain will be.",
+   "options": {
+    "A": "putting off",
+    "B": "breaking up",
+    "C": "carrying out",
+    "D": "going through"
+   },
+   "correct": "A",
+   "explanation_tr": "put off: ertelemek."
+  },
+  {
+   "id": "b1-w3-v03",
+   "skill": "vocabulary",
+   "subskill": "context",
+   "level": "B1",
+   "week_id": "b1-w3",
+   "unit": 2,
+   "position": 3,
+   "type": "multiple_choice",
+   "prompt": "Because of his ___ of heights, Mert never stands on the balcony.",
+   "options": {
+    "A": "proof",
+    "B": "impulse",
+    "C": "phobia",
+    "D": "pressure"
+   },
+   "correct": "C",
+   "explanation_tr": "Aşırı ve mantıksız korku: phobia."
+  },
+  {
+   "id": "b1-w3-v04",
+   "skill": "vocabulary",
+   "subskill": "context",
+   "level": "B1",
+   "week_id": "b1-w3",
+   "unit": 2,
+   "position": 4,
+   "type": "multiple_choice",
+   "prompt": "It is rude to ___ people while they are speaking; wait until they finish.",
+   "options": {
+    "A": "suspect",
+    "B": "interrupt",
+    "C": "confess",
+    "D": "overcome"
+   },
+   "correct": "B",
+   "explanation_tr": "Birinin sözünü kesmek: interrupt."
+  },
+  {
+   "id": "b1-w3-v05",
+   "skill": "vocabulary",
+   "subskill": "word_formation",
+   "level": "B1",
+   "week_id": "b1-w3",
+   "unit": 2,
+   "position": 5,
+   "type": "fill_blank",
+   "prompt": "She looked ___ (ANXIETY) before the interview and kept checking her watch.",
+   "blanks": [
+    [
+     "anxious"
+    ]
+   ],
+   "explanation_tr": "look fiilinden sonra sıfat gelir: anxiety → anxious."
+  },
+  {
+   "id": "b1-w3-v06",
+   "skill": "vocabulary",
+   "subskill": "word_formation",
+   "level": "B1",
+   "week_id": "b1-w3",
+   "unit": 2,
+   "position": 6,
+   "type": "fill_blank",
+   "prompt": "After hours of questioning, the man made a full ___ (CONFESS).",
+   "blanks": [
+    [
+     "confession"
+    ]
+   ],
+   "explanation_tr": "make a confession: itirafta bulunmak. a full'dan sonra isim gerekir."
+  },
+  {
+   "id": "b1-w4-v01",
+   "skill": "vocabulary",
+   "subskill": "context",
+   "level": "B1",
+   "week_id": "b1-w4",
+   "unit": 3,
+   "position": 1,
+   "type": "multiple_choice",
+   "prompt": "All the ___ for the position had to give a short presentation during the interview.",
+   "options": {
+    "A": "candidates",
+    "B": "residents",
+    "C": "burdens",
+    "D": "migrants"
+   },
+   "correct": "A",
+   "explanation_tr": "Bir işe başvuran kişi candidate (aday) olur."
+  },
+  {
+   "id": "b1-w4-v02",
+   "skill": "vocabulary",
+   "subskill": "context",
+   "level": "B1",
+   "week_id": "b1-w4",
+   "unit": 3,
+   "position": 2,
+   "type": "multiple_choice",
+   "prompt": "The project failed because nobody was ___ to work at weekends.",
+   "options": {
+    "A": "proper",
+    "B": "willing",
+    "C": "logical",
+    "D": "sacred"
+   },
+   "correct": "B",
+   "explanation_tr": "be willing to do: bir şeyi yapmaya istekli olmak."
+  },
+  {
+   "id": "b1-w4-v03",
+   "skill": "vocabulary",
+   "subskill": "context",
+   "level": "B1",
+   "week_id": "b1-w4",
+   "unit": 3,
+   "position": 3,
+   "type": "multiple_choice",
+   "prompt": "The engineers will ___ a safety test before the lift is opened to the public.",
+   "options": {
+    "A": "find out",
+    "B": "carry out",
+    "C": "go through",
+    "D": "put off"
+   },
+   "correct": "B",
+   "explanation_tr": "carry out a test: test yapmak, yürütmek."
+  },
+  {
+   "id": "b1-w4-v04",
+   "skill": "vocabulary",
+   "subskill": "context",
+   "level": "B1",
+   "week_id": "b1-w4",
+   "unit": 3,
+   "position": 4,
+   "type": "multiple_choice",
+   "prompt": "Rent is the biggest monthly ___ for most students who live away from home.",
+   "options": {
+    "A": "solution",
+    "B": "trial",
+    "C": "decade",
+    "D": "expense"
+   },
+   "correct": "D",
+   "explanation_tr": "Düzenli yapılan harcama: expense (gider)."
+  },
+  {
+   "id": "b1-w4-v05",
+   "skill": "vocabulary",
+   "subskill": "word_formation",
+   "level": "B1",
+   "week_id": "b1-w4",
+   "unit": 3,
+   "position": 5,
+   "type": "fill_blank",
+   "prompt": "The bus timetable was ___ (ACCURATE), so we missed the last bus.",
+   "blanks": [
+    [
+     "inaccurate"
+    ]
+   ],
+   "explanation_tr": "Otobüs kaçırıldığına göre tarife yanlıştı; olumsuz ön ek gerekir: inaccurate."
+  },
+  {
+   "id": "b1-w4-v06",
+   "skill": "vocabulary",
+   "subskill": "word_formation",
+   "level": "B1",
+   "week_id": "b1-w4",
+   "unit": 3,
+   "position": 6,
+   "type": "fill_blank",
+   "prompt": "We are looking for a quick ___ (SOLVE) to the heating problem in the dormitory.",
+   "blanks": [
+    [
+     "solution"
+    ]
+   ],
+   "explanation_tr": "a quick'ten sonra isim gelir: solve → solution."
+  },
+  {
+   "id": "b1-w5-v01",
+   "skill": "vocabulary",
+   "subskill": "context",
+   "level": "B1",
+   "week_id": "b1-w5",
+   "unit": 4,
+   "position": 1,
+   "type": "multiple_choice",
+   "prompt": "The café made a small ___ in its first year, so the owners decided to open a second one.",
+   "options": {
+    "A": "contract",
+    "B": "demand",
+    "C": "profit",
+    "D": "workload"
+   },
+   "correct": "C",
+   "explanation_tr": "make a profit: kâr etmek."
+  },
+  {
+   "id": "b1-w5-v02",
+   "skill": "vocabulary",
+   "subskill": "context",
+   "level": "B1",
+   "week_id": "b1-w5",
+   "unit": 4,
+   "position": 2,
+   "type": "multiple_choice",
+   "prompt": "After working twelve-hour days for months, the young doctor finally ___ and took a long break.",
+   "options": {
+    "A": "carried on",
+    "B": "paid off",
+    "C": "burned out",
+    "D": "started up"
+   },
+   "correct": "C",
+   "explanation_tr": "burn out: aşırı çalışmaktan tükenmek."
+  },
+  {
+   "id": "b1-w5-v03",
+   "skill": "vocabulary",
+   "subskill": "context",
+   "level": "B1",
+   "week_id": "b1-w5",
+   "unit": 4,
+   "position": 3,
+   "type": "multiple_choice",
+   "prompt": "Prices rose ___ over ten years, so most customers did not notice the change.",
+   "options": {
+    "A": "obviously",
+    "B": "accurately",
+    "C": "gradually",
+    "D": "suddenly"
+   },
+   "correct": "C",
+   "explanation_tr": "On yıla yayılan, fark edilmeyen artış yavaş yavaştır: gradually."
+  },
+  {
+   "id": "b1-w5-v04",
+   "skill": "vocabulary",
+   "subskill": "context",
+   "level": "B1",
+   "week_id": "b1-w5",
+   "unit": 4,
+   "position": 4,
+   "type": "multiple_choice",
+   "prompt": "The company plans to ___ its new electric scooter at a big event in May.",
+   "options": {
+    "A": "deny",
+    "B": "launch",
+    "C": "remain",
+    "D": "complain"
+   },
+   "correct": "B",
+   "explanation_tr": "launch a product: ürünü piyasaya sürmek."
+  },
+  {
+   "id": "b1-w5-v05",
+   "skill": "vocabulary",
+   "subskill": "word_formation",
+   "level": "B1",
+   "week_id": "b1-w5",
+   "unit": 4,
+   "position": 5,
+   "type": "fill_blank",
+   "prompt": "Short breaks can increase the ___ (PRODUCE) of office workers.",
+   "blanks": [
+    [
+     "productivity"
+    ]
+   ],
+   "explanation_tr": "the ... of yapısında isim gerekir; anlam verimlilik: productivity."
+  },
+  {
+   "id": "b1-w5-v06",
+   "skill": "vocabulary",
+   "subskill": "word_formation",
+   "level": "B1",
+   "week_id": "b1-w5",
+   "unit": 4,
+   "position": 6,
+   "type": "fill_blank",
+   "prompt": "We received more than fifty ___ (COMPLAIN) about the slow internet connection.",
+   "blanks": [
+    [
+     "complaints"
+    ]
+   ],
+   "explanation_tr": "fifty'den sonra çoğul isim gelir: complaints."
+  },
+  {
+   "id": "b1-w6-v01",
+   "skill": "vocabulary",
+   "subskill": "context",
+   "level": "B1",
+   "week_id": "b1-w6",
+   "unit": 5,
+   "position": 1,
+   "type": "multiple_choice",
+   "prompt": "Local people showed us great ___; every family invited us for tea.",
+   "options": {
+    "A": "revenge",
+    "B": "discrimination",
+    "C": "hostility",
+    "D": "hospitality"
+   },
+   "correct": "D",
+   "explanation_tr": "Konuklara sıcak davranmak: hospitality."
+  },
+  {
+   "id": "b1-w6-v02",
+   "skill": "vocabulary",
+   "subskill": "context",
+   "level": "B1",
+   "week_id": "b1-w6",
+   "unit": 5,
+   "position": 2,
+   "type": "multiple_choice",
+   "prompt": "She did not say it openly, but her tone ___ that she was disappointed.",
+   "options": {
+    "A": "abandoned",
+    "B": "tackled",
+    "C": "borrowed",
+    "D": "implied"
+   },
+   "correct": "D",
+   "explanation_tr": "Açıkça söylemeden ima etmek: imply."
+  },
+  {
+   "id": "b1-w6-v03",
+   "skill": "vocabulary",
+   "subskill": "context",
+   "level": "B1",
+   "week_id": "b1-w6",
+   "unit": 5,
+   "position": 3,
+   "type": "multiple_choice",
+   "prompt": "The law was changed to ___ that everyone receives equal pay for equal work.",
+   "options": {
+    "A": "pretend",
+    "B": "remind",
+    "C": "ensure",
+    "D": "reject"
+   },
+   "correct": "C",
+   "explanation_tr": "ensure that: bir şeyin gerçekleşmesini garanti etmek."
+  },
+  {
+   "id": "b1-w6-v04",
+   "skill": "vocabulary",
+   "subskill": "context",
+   "level": "B1",
+   "week_id": "b1-w6",
+   "unit": 5,
+   "position": 4,
+   "type": "multiple_choice",
+   "prompt": "Losing sleep makes him anxious, and anxiety keeps him awake. It is a ___.",
+   "options": {
+    "A": "vicious cycle",
+    "B": "gender role",
+    "C": "minority group",
+    "D": "crime rate"
+   },
+   "correct": "A",
+   "explanation_tr": "Birbirini besleyen iki sorun: vicious cycle (kısır döngü)."
+  },
+  {
+   "id": "b1-w6-v05",
+   "skill": "vocabulary",
+   "subskill": "word_formation",
+   "level": "B1",
+   "week_id": "b1-w6",
+   "unit": 5,
+   "position": 5,
+   "type": "fill_blank",
+   "prompt": "The campaign aims to reduce ___ (EQUAL) between rural and urban schools.",
+   "blanks": [
+    [
+     "inequality"
+    ]
+   ],
+   "explanation_tr": "Azaltılması istenen şey eşitsizliktir: inequality."
+  },
+  {
+   "id": "b1-w6-v06",
+   "skill": "vocabulary",
+   "subskill": "word_formation",
+   "level": "B1",
+   "week_id": "b1-w6",
+   "unit": 5,
+   "position": 6,
+   "type": "fill_blank",
+   "prompt": "Children should learn to be ___ (TOLERATE) of different opinions.",
+   "blanks": [
+    [
+     "tolerant"
+    ]
+   ],
+   "explanation_tr": "be fiilinden sonra sıfat gelir: tolerate → tolerant."
+  },
+  {
+   "id": "b1-w7-v01",
+   "skill": "vocabulary",
+   "subskill": "context",
+   "level": "B1",
+   "week_id": "b1-w7",
+   "unit": 6,
+   "position": 1,
+   "type": "multiple_choice",
+   "prompt": "It has not rained for seven months, and the ___ has destroyed most of the wheat.",
+   "options": {
+    "A": "drought",
+    "B": "flood",
+    "C": "pattern",
+    "D": "species"
+   },
+   "correct": "A",
+   "explanation_tr": "Uzun süre yağmur yağmaması: drought (kuraklık)."
+  },
+  {
+   "id": "b1-w7-v02",
+   "skill": "vocabulary",
+   "subskill": "word_formation",
+   "level": "B1",
+   "week_id": "b1-w7",
+   "unit": 6,
+   "position": 2,
+   "type": "multiple_choice",
+   "prompt": "Factories that ___ waste into the river will now pay heavy fines.",
+   "options": {
+    "A": "borrow",
+    "B": "die out",
+    "C": "trap",
+    "D": "dump"
+   },
+   "correct": "D",
+   "explanation_tr": "Atığı gelişigüzel boşaltmak: dump."
+  },
+  {
+   "id": "b1-w7-v03",
+   "skill": "vocabulary",
+   "subskill": "context",
+   "level": "B1",
+   "week_id": "b1-w7",
+   "unit": 6,
+   "position": 3,
+   "type": "multiple_choice",
+   "prompt": "Cycling to campus is a simple way to reduce your carbon ___.",
+   "options": {
+    "A": "shortage",
+    "B": "footprint",
+    "C": "fuel",
+    "D": "cap"
+   },
+   "correct": "B",
+   "explanation_tr": "carbon footprint: karbon ayak izi."
+  },
+  {
+   "id": "b1-w7-v04",
+   "skill": "vocabulary",
+   "subskill": "context",
+   "level": "B1",
+   "week_id": "b1-w7",
+   "unit": 6,
+   "position": 4,
+   "type": "multiple_choice",
+   "prompt": "Experts warn that these sea turtles may ___ if the beaches are not protected.",
+   "options": {
+    "A": "die out",
+    "B": "break up",
+    "C": "carry out",
+    "D": "find out"
+   },
+   "correct": "A",
+   "explanation_tr": "Türün yok olması: die out."
+  },
+  {
+   "id": "b1-w7-v05",
+   "skill": "vocabulary",
+   "subskill": "word_formation",
+   "level": "B1",
+   "week_id": "b1-w7",
+   "unit": 6,
+   "position": 5,
+   "type": "fill_blank",
+   "prompt": "The oil accident had ___ (DISASTER) effects on marine life.",
+   "blanks": [
+    [
+     "disastrous"
+    ]
+   ],
+   "explanation_tr": "effects ismini niteleyen sıfat gerekir: disastrous."
+  },
+  {
+   "id": "b1-w7-v06",
+   "skill": "vocabulary",
+   "subskill": "word_formation",
+   "level": "B1",
+   "week_id": "b1-w7",
+   "unit": 6,
+   "position": 6,
+   "type": "fill_blank",
+   "prompt": "Everyone can make a ___ (CONTRIBUTE) to protecting local parks.",
+   "blanks": [
+    [
+     "contribution"
+    ]
+   ],
+   "explanation_tr": "make a contribution: katkıda bulunmak."
+  },
+  {
+   "id": "b2-w1-v01",
+   "skill": "vocabulary",
+   "subskill": "context",
+   "level": "B2",
+   "week_id": "b2-w1",
+   "unit": 1,
+   "position": 1,
+   "type": "multiple_choice",
+   "prompt": "The match was ___ for twenty minutes because of heavy fog.",
+   "options": {
+    "A": "suspended",
+    "B": "associated",
+    "C": "transformed",
+    "D": "classified"
+   },
+   "correct": "A",
+   "explanation_tr": "Bir şeyi geçici olarak durdurmak: suspend."
+  },
+  {
+   "id": "b2-w1-v02",
+   "skill": "vocabulary",
+   "subskill": "context",
+   "level": "B2",
+   "week_id": "b2-w1",
+   "unit": 1,
+   "position": 2,
+   "type": "multiple_choice",
+   "prompt": "Both teams wanted the title badly, so the competition between them was ___.",
+   "options": {
+    "A": "fierce",
+    "B": "meaningless",
+    "C": "genuine",
+    "D": "annual"
+   },
+   "correct": "A",
+   "explanation_tr": "Şiddetli, kıyasıya rekabet: fierce competition."
+  },
+  {
+   "id": "b2-w1-v03",
+   "skill": "vocabulary",
+   "subskill": "context",
+   "level": "B2",
+   "week_id": "b2-w1",
+   "unit": 1,
+   "position": 3,
+   "type": "multiple_choice",
+   "prompt": "Organisers are still looking for a larger ___, as the old hall holds only 200 people.",
+   "options": {
+    "A": "tribe",
+    "B": "incident",
+    "C": "venue",
+    "D": "peak"
+   },
+   "correct": "C",
+   "explanation_tr": "Etkinliğin yapıldığı yer: venue."
+  },
+  {
+   "id": "b2-w1-v04",
+   "skill": "vocabulary",
+   "subskill": "context",
+   "level": "B2",
+   "week_id": "b2-w1",
+   "unit": 1,
+   "position": 4,
+   "type": "multiple_choice",
+   "prompt": "Tickets were ___ cheaper than last year, so many more families were able to attend.",
+   "options": {
+    "A": "considerably",
+    "B": "hardly",
+    "C": "repetitively",
+    "D": "annually"
+   },
+   "correct": "A",
+   "explanation_tr": "Karşılaştırma sıfatını güçlendiren zarf: considerably cheaper."
+  },
+  {
+   "id": "b2-w1-v05",
+   "skill": "vocabulary",
+   "subskill": "word_formation",
+   "level": "B2",
+   "week_id": "b2-w1",
+   "unit": 1,
+   "position": 5,
+   "type": "fill_blank",
+   "prompt": "Football can bring a divided city together and create a sense of ___ (UNITE).",
+   "blanks": [
+    [
+     "unity"
+    ]
+   ],
+   "explanation_tr": "sense of'tan sonra isim gelir: unite → unity."
+  },
+  {
+   "id": "b2-w1-v06",
+   "skill": "vocabulary",
+   "subskill": "word_formation",
+   "level": "B2",
+   "week_id": "b2-w1",
+   "unit": 1,
+   "position": 6,
+   "type": "fill_blank",
+   "prompt": "Working at a height without a helmet is extremely ___ (HAZARD).",
+   "blanks": [
+    [
+     "hazardous"
+    ]
+   ],
+   "explanation_tr": "extremely bir sıfatı niteler: hazard → hazardous."
+  },
+  {
+   "id": "b2-w2-v01",
+   "skill": "vocabulary",
+   "subskill": "context",
+   "level": "B2",
+   "week_id": "b2-w2",
+   "unit": 2,
+   "position": 1,
+   "type": "multiple_choice",
+   "prompt": "Even decades later, he could ___ every detail of his first day at school.",
+   "options": {
+    "A": "recall",
+    "B": "confront",
+    "C": "seek",
+    "D": "alter"
+   },
+   "correct": "A",
+   "explanation_tr": "Geçmişi hatırlamak: recall."
+  },
+  {
+   "id": "b2-w2-v02",
+   "skill": "vocabulary",
+   "subskill": "context",
+   "level": "B2",
+   "week_id": "b2-w2",
+   "unit": 2,
+   "position": 2,
+   "type": "multiple_choice",
+   "prompt": "The new drug was withdrawn because it had several ___ effects on patients.",
+   "options": {
+    "A": "subjective",
+    "B": "adverse",
+    "C": "superior",
+    "D": "alert"
+   },
+   "correct": "B",
+   "explanation_tr": "Olumsuz, zararlı etki: adverse effects."
+  },
+  {
+   "id": "b2-w2-v03",
+   "skill": "vocabulary",
+   "subskill": "context",
+   "level": "B2",
+   "week_id": "b2-w2",
+   "unit": 2,
+   "position": 3,
+   "type": "multiple_choice",
+   "prompt": "If the headaches ___ for more than a week, you should see a doctor.",
+   "options": {
+    "A": "envy",
+    "B": "recover",
+    "C": "persist",
+    "D": "fade"
+   },
+   "correct": "C",
+   "explanation_tr": "Devam etmek: persist. Geçselerdi doktora gerek kalmazdı."
+  },
+  {
+   "id": "b2-w2-v04",
+   "skill": "vocabulary",
+   "subskill": "context",
+   "level": "B2",
+   "week_id": "b2-w2",
+   "unit": 2,
+   "position": 4,
+   "type": "multiple_choice",
+   "prompt": "With three deadlines in one week, you must ___ your tasks and start with the most urgent one.",
+   "options": {
+    "A": "counsel",
+    "B": "navigate",
+    "C": "prioritize",
+    "D": "store"
+   },
+   "correct": "C",
+   "explanation_tr": "En acil olandan başlamak öncelik belirlemektir: prioritize."
+  },
+  {
+   "id": "b2-w2-v05",
+   "skill": "vocabulary",
+   "subskill": "word_formation",
+   "level": "B2",
+   "week_id": "b2-w2",
+   "unit": 2,
+   "position": 5,
+   "type": "fill_blank",
+   "prompt": "Art criticism is often ___ (SUBJECT) because it depends on personal taste.",
+   "blanks": [
+    [
+     "subjective"
+    ]
+   ],
+   "explanation_tr": "Kişisel zevke bağlı olan özneldir: subjective."
+  },
+  {
+   "id": "b2-w2-v06",
+   "skill": "vocabulary",
+   "subskill": "word_formation",
+   "level": "B2",
+   "week_id": "b2-w2",
+   "unit": 2,
+   "position": 6,
+   "type": "fill_blank",
+   "prompt": "The doctor could not make a ___ (DIAGNOSE) without a blood test.",
+   "blanks": [
+    [
+     "diagnosis"
+    ]
+   ],
+   "explanation_tr": "make a diagnosis: tanı koymak."
+  },
+  {
+   "id": "b2-w3-v01",
+   "skill": "vocabulary",
+   "subskill": "context",
+   "level": "B2",
+   "week_id": "b2-w3",
+   "unit": 3,
+   "position": 1,
+   "type": "multiple_choice",
+   "prompt": "The journalist refused to name the person who had ___ the secret documents.",
+   "options": {
+    "A": "prohibited",
+    "B": "tracked",
+    "C": "leaked",
+    "D": "voted"
+   },
+   "correct": "C",
+   "explanation_tr": "Gizli bilgiyi sızdırmak: leak."
+  },
+  {
+   "id": "b2-w3-v02",
+   "skill": "vocabulary",
+   "subskill": "context",
+   "level": "B2",
+   "week_id": "b2-w3",
+   "unit": 3,
+   "position": 2,
+   "type": "multiple_choice",
+   "prompt": "The headline was ___: it suggested the singer had died, but he had only cancelled a concert.",
+   "options": {
+    "A": "liberal",
+    "B": "convincing",
+    "C": "anonymous",
+    "D": "misleading"
+   },
+   "correct": "D",
+   "explanation_tr": "Yanlış bir şeye inandıran: misleading."
+  },
+  {
+   "id": "b2-w3-v03",
+   "skill": "vocabulary",
+   "subskill": "context",
+   "level": "B2",
+   "week_id": "b2-w3",
+   "unit": 3,
+   "position": 3,
+   "type": "multiple_choice",
+   "prompt": "Doctors cannot share your medical history without your written ___.",
+   "options": {
+    "A": "riot",
+    "B": "censorship",
+    "C": "consent",
+    "D": "range"
+   },
+   "correct": "C",
+   "explanation_tr": "İzin, rıza: consent."
+  },
+  {
+   "id": "b2-w3-v04",
+   "skill": "vocabulary",
+   "subskill": "word_formation",
+   "level": "B2",
+   "week_id": "b2-w3",
+   "unit": 3,
+   "position": 4,
+   "type": "multiple_choice",
+   "prompt": "Few employees dared to ___ against the unfair rules, as they were afraid of losing their jobs.",
+   "options": {
+    "A": "cheer on",
+    "B": "cut down",
+    "C": "speak out",
+    "D": "take over"
+   },
+   "correct": "C",
+   "explanation_tr": "Açıkça karşı çıkmak: speak out against."
+  },
+  {
+   "id": "b2-w3-v05",
+   "skill": "vocabulary",
+   "subskill": "word_formation",
+   "level": "B2",
+   "week_id": "b2-w3",
+   "unit": 3,
+   "position": 5,
+   "type": "fill_blank",
+   "prompt": "Reading someone's messages without permission is an ___ (INVADE) of privacy.",
+   "blanks": [
+    [
+     "invasion"
+    ]
+   ],
+   "explanation_tr": "invasion of privacy: özel hayatın ihlali."
+  },
+  {
+   "id": "b2-w3-v06",
+   "skill": "vocabulary",
+   "subskill": "word_formation",
+   "level": "B2",
+   "week_id": "b2-w3",
+   "unit": 3,
+   "position": 6,
+   "type": "fill_blank",
+   "prompt": "The witness's story was full of ___ (CONTRADICT), so the jury did not believe her.",
+   "blanks": [
+    [
+     "contradictions"
+    ]
+   ],
+   "explanation_tr": "full of'tan sonra sayılabilir ismin çoğulu gelir: contradictions."
+  },
+  {
+   "id": "b2-w4-v01",
+   "skill": "vocabulary",
+   "subskill": "context",
+   "level": "B2",
+   "week_id": "b2-w4",
+   "unit": 4,
+   "position": 1,
+   "type": "multiple_choice",
+   "prompt": "As the population gets older, a rise in health spending seems ___.",
+   "options": {
+    "A": "inevitable",
+    "B": "faithful",
+    "C": "cruel",
+    "D": "virtual"
+   },
+   "correct": "A",
+   "explanation_tr": "Kaçınılmaz: inevitable."
+  },
+  {
+   "id": "b2-w4-v02",
+   "skill": "vocabulary",
+   "subskill": "word_formation",
+   "level": "B2",
+   "week_id": "b2-w4",
+   "unit": 4,
+   "position": 2,
+   "type": "multiple_choice",
+   "prompt": "Finding a cheap way to store solar energy would be a major ___ for the whole planet.",
+   "options": {
+    "A": "breakthrough",
+    "B": "branch",
+    "C": "division",
+    "D": "companion"
+   },
+   "correct": "A",
+   "explanation_tr": "Çığır açan buluş: breakthrough."
+  },
+  {
+   "id": "b2-w4-v03",
+   "skill": "vocabulary",
+   "subskill": "context",
+   "level": "B2",
+   "week_id": "b2-w4",
+   "unit": 4,
+   "position": 3,
+   "type": "multiple_choice",
+   "prompt": "Teachers use short tests to ___ how much their students have understood.",
+   "options": {
+    "A": "declare",
+    "B": "occur",
+    "C": "assess",
+    "D": "erase"
+   },
+   "correct": "C",
+   "explanation_tr": "Değerlendirmek, ölçmek: assess."
+  },
+  {
+   "id": "b2-w4-v04",
+   "skill": "vocabulary",
+   "subskill": "context",
+   "level": "B2",
+   "week_id": "b2-w4",
+   "unit": 4,
+   "position": 4,
+   "type": "multiple_choice",
+   "prompt": "The speaker ___ the importance of sleep by repeating it three times.",
+   "options": {
+    "A": "operated",
+    "B": "discovered",
+    "C": "matched",
+    "D": "emphasized"
+   },
+   "correct": "D",
+   "explanation_tr": "Üç kez yinelemek vurgulamaktır: emphasize."
+  },
+  {
+   "id": "b2-w4-v05",
+   "skill": "vocabulary",
+   "subskill": "word_formation",
+   "level": "B2",
+   "week_id": "b2-w4",
+   "unit": 4,
+   "position": 5,
+   "type": "fill_blank",
+   "prompt": "Climbing that mountain alone at sixteen was a great ___ (ACCOMPLISH).",
+   "blanks": [
+    [
+     "accomplishment"
+    ]
+   ],
+   "explanation_tr": "a great'ten sonra isim gelir: accomplishment."
+  },
+  {
+   "id": "b2-w4-v06",
+   "skill": "vocabulary",
+   "subskill": "word_formation",
+   "level": "B2",
+   "week_id": "b2-w4",
+   "unit": 4,
+   "position": 6,
+   "type": "fill_blank",
+   "prompt": "He was dismissed for ___ (COMPETENT) after making the same mistake five times.",
+   "blanks": [
+    [
+     "incompetence"
+    ]
+   ],
+   "explanation_tr": "for edatından sonra isim gerekir ve anlam olumsuzdur: incompetence."
+  },
+  {
+   "id": "b2-w5-v01",
+   "skill": "vocabulary",
+   "subskill": "context",
+   "level": "B2",
+   "week_id": "b2-w5",
+   "unit": 6,
+   "position": 1,
+   "type": "multiple_choice",
+   "prompt": "She faced a ___: report her best friend for cheating or keep silent.",
+   "options": {
+    "A": "utility",
+    "B": "union",
+    "C": "dilemma",
+    "D": "prayer"
+   },
+   "correct": "C",
+   "explanation_tr": "İki zor seçenek arasında kalmak: dilemma."
+  },
+  {
+   "id": "b2-w5-v02",
+   "skill": "vocabulary",
+   "subskill": "context",
+   "level": "B2",
+   "week_id": "b2-w5",
+   "unit": 6,
+   "position": 2,
+   "type": "multiple_choice",
+   "prompt": "He tells everyone to save water but washes his car daily. What a ___!",
+   "options": {
+    "A": "hypocrite",
+    "B": "spectator",
+    "C": "lawmaker",
+    "D": "companion"
+   },
+   "correct": "A",
+   "explanation_tr": "Söylediğiyle yaptığı uymayan kişi: hypocrite."
+  },
+  {
+   "id": "b2-w5-v03",
+   "skill": "vocabulary",
+   "subskill": "context",
+   "level": "B2",
+   "week_id": "b2-w5",
+   "unit": 6,
+   "position": 3,
+   "type": "multiple_choice",
+   "prompt": "Drivers went on ___ to demand safer working conditions.",
+   "options": {
+    "A": "strike",
+    "B": "duty",
+    "C": "principle",
+    "D": "assault"
+   },
+   "correct": "A",
+   "explanation_tr": "go on strike: greve gitmek."
+  },
+  {
+   "id": "b2-w5-v04",
+   "skill": "vocabulary",
+   "subskill": "context",
+   "level": "B2",
+   "week_id": "b2-w5",
+   "unit": 6,
+   "position": 4,
+   "type": "multiple_choice",
+   "prompt": "Problems often ___ when team members do not share information.",
+   "options": {
+    "A": "pray",
+    "B": "divert",
+    "C": "arise",
+    "D": "maximise"
+   },
+   "correct": "C",
+   "explanation_tr": "Sorunun ortaya çıkması: arise."
+  },
+  {
+   "id": "b2-w5-v05",
+   "skill": "vocabulary",
+   "subskill": "word_formation",
+   "level": "B2",
+   "week_id": "b2-w5",
+   "unit": 6,
+   "position": 5,
+   "type": "fill_blank",
+   "prompt": "Her work has improved because she studies ___ (CONSISTENT), not only before exams.",
+   "blanks": [
+    [
+     "consistently"
+    ]
+   ],
+   "explanation_tr": "studies fiilini niteleyen zarf gerekir: consistently."
+  },
+  {
+   "id": "b2-w5-v06",
+   "skill": "vocabulary",
+   "subskill": "word_formation",
+   "level": "B2",
+   "week_id": "b2-w5",
+   "unit": 6,
+   "position": 6,
+   "type": "fill_blank",
+   "prompt": "Selling private data without telling users is clearly ___ (ETHICS).",
+   "blanks": [
+    [
+     "unethical"
+    ]
+   ],
+   "explanation_tr": "Etik dışı anlamında olumsuz sıfat gerekir: unethical."
+  },
+  {
+   "id": "b2-w6-v01",
+   "skill": "vocabulary",
+   "subskill": "context",
+   "level": "B2",
+   "week_id": "b2-w6",
+   "unit": 6,
+   "position": 1,
+   "type": "multiple_choice",
+   "prompt": "The study ___ that people who read before bed fall asleep faster.",
+   "options": {
+    "A": "inherited",
+    "B": "revealed",
+    "C": "aged",
+    "D": "implanted"
+   },
+   "correct": "B",
+   "explanation_tr": "Bilinmeyeni ortaya çıkarmak: reveal."
+  },
+  {
+   "id": "b2-w6-v02",
+   "skill": "vocabulary",
+   "subskill": "context",
+   "level": "B2",
+   "week_id": "b2-w6",
+   "unit": 6,
+   "position": 2,
+   "type": "multiple_choice",
+   "prompt": "A scholarship would ___ her to study abroad without borrowing money.",
+   "options": {
+    "A": "enable",
+    "B": "edit",
+    "C": "conceal",
+    "D": "transcend"
+   },
+   "correct": "A",
+   "explanation_tr": "enable somebody to do: olanak sağlamak."
+  },
+  {
+   "id": "b2-w6-v03",
+   "skill": "vocabulary",
+   "subskill": "context",
+   "level": "B2",
+   "week_id": "b2-w6",
+   "unit": 6,
+   "position": 3,
+   "type": "multiple_choice",
+   "prompt": "The main ___ of the device is its battery, which lasts only two hours.",
+   "options": {
+    "A": "privilege",
+    "B": "lifespan",
+    "C": "gene",
+    "D": "shortcoming"
+   },
+   "correct": "D",
+   "explanation_tr": "Kusur, eksiklik: shortcoming."
+  },
+  {
+   "id": "b2-w6-v04",
+   "skill": "vocabulary",
+   "subskill": "context",
+   "level": "B2",
+   "week_id": "b2-w6",
+   "unit": 6,
+   "position": 4,
+   "type": "multiple_choice",
+   "prompt": "The trip was delayed because of ___ problems that nobody could have predicted.",
+   "options": {
+    "A": "unforeseen",
+    "B": "alike",
+    "C": "corporate",
+    "D": "well-known"
+   },
+   "correct": "A",
+   "explanation_tr": "Kimsenin tahmin edemediği: unforeseen."
+  },
+  {
+   "id": "b2-w6-v05",
+   "skill": "vocabulary",
+   "subskill": "word_formation",
+   "level": "B2",
+   "week_id": "b2-w6",
+   "unit": 6,
+   "position": 5,
+   "type": "fill_blank",
+   "prompt": "He bought the flat with the ___ (INHERIT) he received from his grandmother.",
+   "blanks": [
+    [
+     "inheritance"
+    ]
+   ],
+   "explanation_tr": "the'dan sonra isim gelir; miras: inheritance."
+  },
+  {
+   "id": "b2-w6-v06",
+   "skill": "vocabulary",
+   "subskill": "word_formation",
+   "level": "B2",
+   "week_id": "b2-w6",
+   "unit": 6,
+   "position": 6,
+   "type": "fill_blank",
+   "prompt": "Please be more ___ (SPECIFY): which part of the plan do you disagree with?",
+   "blanks": [
+    [
+     "specific"
+    ]
+   ],
+   "explanation_tr": "be more'dan sonra sıfat gelir: specific."
+  },
+  {
+   "id": "b2-w7-v01",
+   "skill": "vocabulary",
+   "subskill": "context",
+   "level": "B2",
+   "week_id": "b2-w7",
+   "position": 1,
+   "type": "multiple_choice",
+   "prompt": "The instructions were so ___ that each student understood them differently.",
+   "options": {
+    "A": "ambiguous",
+    "B": "consistent",
+    "C": "precise",
+    "D": "convincing"
+   },
+   "correct": "A",
+   "explanation_tr": "Farklı anlaşılabilen, belirsiz: ambiguous."
+  },
+  {
+   "id": "b2-w7-v02",
+   "skill": "vocabulary",
+   "subskill": "context",
+   "level": "B2",
+   "week_id": "b2-w7",
+   "position": 2,
+   "type": "multiple_choice",
+   "prompt": "I read the contract twice but still managed to ___ an important detail.",
+   "options": {
+    "A": "represent",
+    "B": "capture",
+    "C": "extend",
+    "D": "overlook"
+   },
+   "correct": "D",
+   "explanation_tr": "Gözden kaçırmak: overlook."
+  },
+  {
+   "id": "b2-w7-v03",
+   "skill": "vocabulary",
+   "subskill": "context",
+   "level": "B2",
+   "week_id": "b2-w7",
+   "position": 3,
+   "type": "multiple_choice",
+   "prompt": "It is almost impossible to ___ the twins from each other when they wear the same clothes.",
+   "options": {
+    "A": "extend",
+    "B": "overlook",
+    "C": "deceive",
+    "D": "distinguish"
+   },
+   "correct": "D",
+   "explanation_tr": "distinguish A from B: ayırt etmek."
+  },
+  {
+   "id": "b2-w7-v04",
+   "skill": "vocabulary",
+   "subskill": "word_formation",
+   "level": "B2",
+   "week_id": "b2-w7",
+   "position": 4,
+   "type": "fill_blank",
+   "prompt": "The advert used clever ___ (DECEIVE) to make customers pay more.",
+   "blanks": [
+    [
+     "deception"
+    ]
+   ],
+   "explanation_tr": "clever'dan sonra isim gelir: deception."
+  },
+  {
+   "id": "b2-w7-v05",
+   "skill": "vocabulary",
+   "subskill": "word_formation",
+   "level": "B2",
+   "week_id": "b2-w7",
+   "position": 5,
+   "type": "fill_blank",
+   "prompt": "Public ___ (PERCEIVE) of nuclear energy has changed over the years.",
+   "blanks": [
+    [
+     "perception"
+    ]
+   ],
+   "explanation_tr": "Public ... of yapısında isim gerekir: perception."
+  }
+ ]
+}

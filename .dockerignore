@@ -1,0 +1,11 @@
+.git
+kaynak
+data
+**/.venv
+**/node_modules
+**/dist
+**/__pycache__
+**/.pytest_cache
+.cache
+**/.DS_Store
+**/._*

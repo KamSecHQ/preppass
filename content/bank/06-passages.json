@@ -1,0 +1,699 @@
+{
+ "schema_version": 1,
+ "source": "PrepPass özgün",
+ "passages": [
+  {
+   "id": "oku-gece-kutuphanesi",
+   "kind": "reading",
+   "title": "The Night Library",
+   "text": "(1) When the main library of a small coastal university began to close at ten in the evening to save money, a group of students decided to do something about it. Many of them shared crowded flats and had no quiet place to study after dinner. Instead of organising a protest, they wrote a proposal: if the university kept one floor open until two in the morning, students themselves would look after it.\n\n(2) The administration was not convinced at first. Staff were worried that books would disappear and that the building would be left untidy. The students answered these concerns with a simple system. Every night, two volunteers would check student cards at the door, and in return they would receive free printing for a month. The rector agreed to a trial period of eight weeks.\n\n(3) The results were better than anyone had expected. Around ninety students used the floor each night, and only one book went missing; it was returned a week later with a note of apology. What surprised the librarians most was the change in atmosphere. Because the volunteers were classmates rather than guards, people respected the rules without being told to.\n\n(4) The trial became a permanent service, and three other universities have since copied it. Not everything is perfect: finding volunteers during exam weeks remains a challenge. Still, the organisers believe that the project taught them something no lecture could, namely that responsibility grows when it is shared.",
+   "level": "B1",
+   "week_id": "b1-w4",
+   "format": null,
+   "note_headings": [],
+   "exam_only": false
+  },
+  {
+   "id": "oku-penalti",
+   "kind": "reading",
+   "title": "Alone at the Penalty Spot",
+   "text": "(1) From a technical point of view, a penalty kick is one of the easiest tasks in professional football. The ball does not move, no defender is near, and the goal is only eleven metres away. Yet some of the best players in the world have missed at the moments that mattered most. Psychologists who study elite sport argue that the explanation lies less in the foot than in the mind.\n\n(2) One common mistake is to hurry. Players under stress often want the unpleasant situation to end, so they place the ball and shoot almost immediately after the whistle. Those who take a breath and wait a second or two tend to be more successful. The pause is short, but it gives them a sense of control.\n\n(3) Another factor is where players look. An anxious player's eyes are drawn to the goalkeeper, who represents the threat, and the ball often follows the eyes. For this reason, some coaches train players to choose a corner in advance and to ignore whatever the goalkeeper does.\n\n(4) Teams have also begun to change what happens before and after the kick. Instead of leaving one person to walk alone from the centre circle, teammates now stay close, and they comfort a player who has missed. The message is that a penalty is taken by an individual but belongs to the group. No amount of preparation can guarantee a goal, of course. What it can do is make sure that fear is not the one taking the shot.",
+   "level": "B2",
+   "week_id": "b2-w1",
+   "format": null,
+   "note_headings": [],
+   "exam_only": false
+  },
+  {
+   "id": "cloze-tamir-kafe",
+   "kind": "cloze",
+   "title": "The Repair Café",
+   "text": "On the first Saturday of every month, a school canteen in our neighbourhood turns into a repair café. People bring broken lamps, torn jackets and old radios, and volunteers help them fix these things ___(1)___ throwing them away. The idea is simple: if more objects ___(2)___ repaired, less waste goes to landfill. Visitors do not pay anything, ___(3)___ they are expected to stay and learn. \"I used to buy a new toaster every two years,\" says Hale, a retired teacher. \"Now I know how ___(4)___ one myself.\" The café has become so popular ___(5)___ the organisers are looking for a larger place.",
+   "level": "B1",
+   "week_id": "b1-w7",
+   "format": null,
+   "note_headings": [],
+   "exam_only": false
+  },
+  {
+   "id": "cloze-dolmakalem",
+   "kind": "cloze",
+   "title": "Writing by Hand",
+   "text": "Typing is faster than writing by hand, so it may seem strange that some teachers still ask students to take notes with a pen. They have a reason. A student ___(1)___ types a lecture can record almost every word without thinking about it. Someone writing by hand cannot keep up, and ___(2)___ has to decide what is important. This extra effort, ___(3)___ feels like a disadvantage, may actually help the memory. Of course, not all teachers agree. Some point out that if students ___(4)___ their laptops more wisely, they would get the same benefit. What matters, they say, is not the tool but ___(5)___ it is used.",
+   "level": "B2",
+   "week_id": "b2-w2",
+   "format": null,
+   "note_headings": [],
+   "exam_only": false
+  },
+  {
+   "id": "dinle-yurt",
+   "kind": "listening",
+   "title": "A Conversation at the Dormitory",
+   "text": "Kerem: Hi, Naz. You look exhausted. Is everything all right?\nNaz: Not really. I've been in the dormitory for three weeks, and I still can't sleep properly.\nKerem: Is it the noise?\nNaz: That's what I thought at first, but the corridor is quiet after midnight. The real problem is my roommate's timetable. She works at a bakery, so her alarm goes off at five.\nKerem: Five? That's terrible. Have you talked to her?\nNaz: I wanted to, but she's so kind. She even brings me fresh bread. I don't want to hurt her feelings.\nKerem: I understand, but she probably doesn't know there is a problem. When I shared a room last year, my roommate played the guitar every evening. I said nothing for two months, and then I got really angry about something silly, a wet towel. It was embarrassing.\nNaz: So what happened?\nKerem: We finally talked, and he started practising in the music room. It took five minutes to solve.\nNaz: Maybe I could ask her to use a vibrating watch instead of a loud alarm.\nKerem: Good idea. And you could offer something too, like keeping the lights low in the evening, because she must go to bed early.\nNaz: You're right. I usually study with the big light on until one. I never thought about that.\nKerem: See? You may both have something to complain about.",
+   "level": "B1",
+   "week_id": "b1-w1",
+   "format": "while_listening",
+   "note_headings": [],
+   "exam_only": false
+  },
+  {
+   "id": "dinle-yapay-seslerin-gelecegi",
+   "kind": "listening",
+   "title": "Lecture: Machines That Speak",
+   "text": "Good afternoon. Today I would like to talk about artificial voices, that is, voices produced by computers. I will begin with where we meet them, then look at two benefits, and finish with two concerns.\n\nSo, where do we meet artificial voices? A few years ago the answer was mostly navigation devices and telephone menus. Today they read news articles, teach languages and tell stories. Many listeners cannot say whether the voice they hear belongs to a person.\n\nNow, the benefits. The first one is access. People who are blind, or who find reading difficult, can listen to almost any text immediately. They no longer have to wait for somebody to record it. The second benefit is personal. Some patients lose the ability to speak because of illness. If they record enough speech while they are still healthy, a computer can later speak for them in a voice that sounds like their own. Families say this matters more than the words themselves.\n\nLet me move on to the concerns. The first is deception. If a voice can be copied, a criminal can call you and sound exactly like your daughter. Banks used to accept a customer's voice as proof of identity, but many are now reconsidering this. The second concern is about work. Voice actors worry that companies will use copies of their voices without asking for permission or paying them.\n\nIn conclusion, the technology itself is neither good nor bad. The key question is consent: did the owner of the voice agree? I suggest you keep that question in mind when you read this week's article. Thank you.",
+   "level": "B2",
+   "week_id": "b2-w4",
+   "format": "note_taking",
+   "note_headings": [
+    "WHERE WE MEET ARTIFICIAL VOICES",
+    "BENEFITS (1, 2)",
+    "CONCERNS (1, 2)",
+    "CONCLUSION"
+   ],
+   "exam_only": false
+  }
+ ],
+ "questions": [
+  {
+   "id": "oku-gk-01",
+   "skill": "reading",
+   "subskill": "detail",
+   "level": "B1",
+   "week_id": "b1-w4",
+   "unit": 3,
+   "passage_id": "oku-gece-kutuphanesi",
+   "position": 1,
+   "exam_only": false,
+   "type": "multiple_choice",
+   "prompt": "Why did the students want the library to stay open late?",
+   "options": {
+    "A": "They preferred studying in groups at night.",
+    "B": "Many of them had nowhere quiet to study in the evening.",
+    "C": "They wanted to earn money by working there.",
+    "D": "Their flats were too far from the university."
+   },
+   "correct": "B",
+   "explanation_tr": "1. paragraf: kalabalık evlerde yaşıyorlardı ve akşam sessiz bir yerleri yoktu."
+  },
+  {
+   "id": "oku-gk-02",
+   "skill": "reading",
+   "subskill": "reference",
+   "level": "B1",
+   "week_id": "b1-w4",
+   "unit": 3,
+   "passage_id": "oku-gece-kutuphanesi",
+   "position": 2,
+   "exam_only": false,
+   "type": "multiple_choice",
+   "prompt": "The word \"they\" in paragraph 2 refers to ___.",
+   "options": {
+    "A": "the staff",
+    "B": "the volunteers",
+    "C": "the books",
+    "D": "the student cards"
+   },
+   "correct": "B",
+   "explanation_tr": "Karşılığında ücretsiz çıktı alanlar kapıda duran iki gönüllü."
+  },
+  {
+   "id": "oku-gk-03",
+   "skill": "reading",
+   "subskill": "detail",
+   "level": "B1",
+   "week_id": "b1-w4",
+   "unit": 3,
+   "passage_id": "oku-gece-kutuphanesi",
+   "position": 3,
+   "exam_only": false,
+   "type": "multiple_choice",
+   "prompt": "According to paragraph 3, what did the librarians find most surprising?",
+   "options": {
+    "A": "the way students behaved",
+    "B": "the number of visitors",
+    "C": "the quality of the volunteers' work",
+    "D": "the number of missing books"
+   },
+   "correct": "A",
+   "explanation_tr": "\"What surprised the librarians most was the change in atmosphere\": öğrenciler söylenmeden kurallara uydu."
+  },
+  {
+   "id": "oku-gk-04",
+   "skill": "reading",
+   "subskill": "meaning_in_context",
+   "level": "B1",
+   "week_id": "b1-w4",
+   "unit": 3,
+   "passage_id": "oku-gece-kutuphanesi",
+   "position": 4,
+   "exam_only": false,
+   "type": "multiple_choice",
+   "prompt": "The word \"permanent\" in paragraph 4 is closest in meaning to ___.",
+   "options": {
+    "A": "expensive",
+    "B": "popular",
+    "C": "official",
+    "D": "lasting"
+   },
+   "correct": "D",
+   "explanation_tr": "Deneme süresinin karşıtı: kalıcı, lasting."
+  },
+  {
+   "id": "oku-gk-05",
+   "skill": "reading",
+   "subskill": "main_idea",
+   "level": "B1",
+   "week_id": "b1-w4",
+   "unit": 3,
+   "passage_id": "oku-gece-kutuphanesi",
+   "position": 5,
+   "exam_only": false,
+   "type": "multiple_choice",
+   "prompt": "What is the main idea of the text?",
+   "options": {
+    "A": "Volunteers work harder than paid staff.",
+    "B": "Universities waste money on libraries.",
+    "C": "Students can solve a problem successfully when they take responsibility.",
+    "D": "Libraries should be open all night in every university."
+   },
+   "correct": "C",
+   "explanation_tr": "Son cümle ana fikri verir: sorumluluk paylaşıldıkça büyür."
+  },
+  {
+   "id": "oku-pn-01",
+   "skill": "reading",
+   "subskill": "purpose",
+   "level": "B2",
+   "week_id": "b2-w1",
+   "unit": 1,
+   "passage_id": "oku-penalti",
+   "position": 1,
+   "exam_only": false,
+   "type": "multiple_choice",
+   "prompt": "Why does the writer describe a penalty kick as \"one of the easiest tasks\"?",
+   "options": {
+    "A": "to suggest that goalkeepers are unnecessary",
+    "B": "to explain the rules of football",
+    "C": "to show that failure is mostly psychological",
+    "D": "to criticise players who miss"
+   },
+   "correct": "C",
+   "explanation_tr": "Teknik olarak kolay olduğu hâlde kaçırılması, nedenin zihinsel olduğunu gösterir."
+  },
+  {
+   "id": "oku-pn-02",
+   "skill": "reading",
+   "subskill": "detail",
+   "level": "B2",
+   "week_id": "b2-w1",
+   "unit": 1,
+   "passage_id": "oku-penalti",
+   "position": 2,
+   "exam_only": false,
+   "type": "multiple_choice",
+   "prompt": "According to paragraph 2, players who shoot very quickly ___.",
+   "options": {
+    "A": "try to surprise the goalkeeper",
+    "B": "want to escape an uncomfortable moment",
+    "C": "are usually more experienced",
+    "D": "feel in control of the situation"
+   },
+   "correct": "B",
+   "explanation_tr": "\"want the unpleasant situation to end\" ifadesi bunu verir."
+  },
+  {
+   "id": "oku-pn-03",
+   "skill": "reading",
+   "subskill": "reference",
+   "level": "B2",
+   "week_id": "b2-w1",
+   "unit": 1,
+   "passage_id": "oku-penalti",
+   "position": 3,
+   "exam_only": false,
+   "type": "multiple_choice",
+   "prompt": "The word \"who\" in \"who represents the threat\" refers to ___.",
+   "options": {
+    "A": "the coach",
+    "B": "the goalkeeper",
+    "C": "the anxious player",
+    "D": "the psychologist"
+   },
+   "correct": "B",
+   "explanation_tr": "Virgülden hemen önceki isim: the goalkeeper."
+  },
+  {
+   "id": "oku-pn-04",
+   "skill": "reading",
+   "subskill": "inference",
+   "level": "B2",
+   "week_id": "b2-w1",
+   "unit": 1,
+   "passage_id": "oku-penalti",
+   "position": 4,
+   "exam_only": false,
+   "type": "multiple_choice",
+   "prompt": "What can be inferred from paragraph 4?",
+   "options": {
+    "A": "Support from teammates may reduce the pressure on the kicker.",
+    "B": "Players who miss should not play again.",
+    "C": "Teams score every penalty if they prepare well.",
+    "D": "Walking alone helps players concentrate."
+   },
+   "correct": "A",
+   "explanation_tr": "Takımın yakın durması yükü paylaşır; metin garanti olmadığını da söyler."
+  },
+  {
+   "id": "oku-pn-05",
+   "skill": "reading",
+   "subskill": "main_idea",
+   "level": "B2",
+   "week_id": "b2-w1",
+   "unit": 1,
+   "passage_id": "oku-penalti",
+   "position": 5,
+   "exam_only": false,
+   "type": "multiple_choice",
+   "prompt": "What is the best alternative title for the text?",
+   "options": {
+    "A": "The History of the Penalty",
+    "B": "The Mind Behind the Kick",
+    "C": "Why Football Needs New Rules",
+    "D": "How to Become a Goalkeeper"
+   },
+   "correct": "B",
+   "explanation_tr": "Metin boyunca penaltının zihinsel yönü anlatılıyor."
+  },
+  {
+   "id": "cloze-tk-01",
+   "skill": "cloze",
+   "level": "B1",
+   "week_id": "b1-w7",
+   "unit": 6,
+   "passage_id": "cloze-tamir-kafe",
+   "position": 1,
+   "exam_only": false,
+   "type": "multiple_choice",
+   "prompt": "Boşluk (1)",
+   "options": {
+    "A": "in spite of",
+    "B": "because of",
+    "C": "as well as",
+    "D": "instead of"
+   },
+   "correct": "D",
+   "explanation_tr": "\"atmak yerine onarmak\": instead of + -ing."
+  },
+  {
+   "id": "cloze-tk-02",
+   "skill": "cloze",
+   "level": "B1",
+   "week_id": "b1-w7",
+   "unit": 6,
+   "passage_id": "cloze-tamir-kafe",
+   "position": 2,
+   "exam_only": false,
+   "type": "multiple_choice",
+   "prompt": "Boşluk (2)",
+   "options": {
+    "A": "have",
+    "B": "is",
+    "C": "are",
+    "D": "do"
+   },
+   "correct": "C",
+   "explanation_tr": "Çoğul özne + edilgen: are repaired."
+  },
+  {
+   "id": "cloze-tk-03",
+   "skill": "cloze",
+   "level": "B1",
+   "week_id": "b1-w7",
+   "unit": 6,
+   "passage_id": "cloze-tamir-kafe",
+   "position": 3,
+   "exam_only": false,
+   "type": "multiple_choice",
+   "prompt": "Boşluk (3)",
+   "options": {
+    "A": "but",
+    "B": "so",
+    "C": "or",
+    "D": "because"
+   },
+   "correct": "A",
+   "explanation_tr": "Ücret yok ama kalıp öğrenmeleri bekleniyor; karşıtlık: but."
+  },
+  {
+   "id": "cloze-tk-04",
+   "skill": "cloze",
+   "level": "B1",
+   "week_id": "b1-w7",
+   "unit": 6,
+   "passage_id": "cloze-tamir-kafe",
+   "position": 4,
+   "exam_only": false,
+   "type": "multiple_choice",
+   "prompt": "Boşluk (4)",
+   "options": {
+    "A": "fixed",
+    "B": "fix",
+    "C": "fixing",
+    "D": "to fix"
+   },
+   "correct": "D",
+   "explanation_tr": "Soru sözcüğü + to + V1: how to fix."
+  },
+  {
+   "id": "cloze-tk-05",
+   "skill": "cloze",
+   "level": "B1",
+   "week_id": "b1-w7",
+   "unit": 6,
+   "passage_id": "cloze-tamir-kafe",
+   "position": 5,
+   "exam_only": false,
+   "type": "multiple_choice",
+   "prompt": "Boşluk (5)",
+   "options": {
+    "A": "which",
+    "B": "that",
+    "C": "than",
+    "D": "as"
+   },
+   "correct": "B",
+   "explanation_tr": "so + sıfat + that kalıbı."
+  },
+  {
+   "id": "cloze-dk-01",
+   "skill": "cloze",
+   "level": "B2",
+   "week_id": "b2-w2",
+   "unit": 2,
+   "passage_id": "cloze-dolmakalem",
+   "position": 1,
+   "exam_only": false,
+   "type": "multiple_choice",
+   "prompt": "Boşluk (1)",
+   "options": {
+    "A": "whose",
+    "B": "whom",
+    "C": "who",
+    "D": "which"
+   },
+   "correct": "C",
+   "explanation_tr": "İnsanı niteleyen özne zamiri: who."
+  },
+  {
+   "id": "cloze-dk-02",
+   "skill": "cloze",
+   "level": "B2",
+   "week_id": "b2-w2",
+   "unit": 2,
+   "passage_id": "cloze-dolmakalem",
+   "position": 2,
+   "exam_only": false,
+   "type": "multiple_choice",
+   "prompt": "Boşluk (2)",
+   "options": {
+    "A": "therefore",
+    "B": "otherwise",
+    "C": "moreover",
+    "D": "however"
+   },
+   "correct": "A",
+   "explanation_tr": "Yetişemediği için seçmek zorunda; sonuç: therefore."
+  },
+  {
+   "id": "cloze-dk-03",
+   "skill": "cloze",
+   "level": "B2",
+   "week_id": "b2-w2",
+   "unit": 2,
+   "passage_id": "cloze-dolmakalem",
+   "position": 3,
+   "exam_only": false,
+   "type": "multiple_choice",
+   "prompt": "Boşluk (3)",
+   "options": {
+    "A": "which",
+    "B": "that",
+    "C": "what",
+    "D": "who"
+   },
+   "correct": "A",
+   "explanation_tr": "Virgüllü cümlecik: which. that kullanılmaz."
+  },
+  {
+   "id": "cloze-dk-04",
+   "skill": "cloze",
+   "level": "B2",
+   "week_id": "b2-w2",
+   "unit": 2,
+   "passage_id": "cloze-dolmakalem",
+   "position": 4,
+   "exam_only": false,
+   "type": "multiple_choice",
+   "prompt": "Boşluk (4)",
+   "options": {
+    "A": "used",
+    "B": "had used",
+    "C": "use",
+    "D": "will use"
+   },
+   "correct": "A",
+   "explanation_tr": "would get görüldüğü için Type 2: used."
+  },
+  {
+   "id": "cloze-dk-05",
+   "skill": "cloze",
+   "level": "B2",
+   "week_id": "b2-w2",
+   "unit": 2,
+   "passage_id": "cloze-dolmakalem",
+   "position": 5,
+   "exam_only": false,
+   "type": "multiple_choice",
+   "prompt": "Boşluk (5)",
+   "options": {
+    "A": "that",
+    "B": "whether",
+    "C": "how",
+    "D": "what"
+   },
+   "correct": "C",
+   "explanation_tr": "\"nasıl kullanıldığı\": how it is used."
+  },
+  {
+   "id": "dinle-yr-01",
+   "skill": "listening",
+   "subskill": "detail",
+   "level": "B1",
+   "week_id": "b1-w1",
+   "unit": 1,
+   "passage_id": "dinle-yurt",
+   "position": 1,
+   "exam_only": false,
+   "type": "multiple_choice",
+   "prompt": "Why can't Naz sleep well?",
+   "options": {
+    "A": "Her roommate gets up very early.",
+    "B": "The corridor is noisy at night.",
+    "C": "She works at a bakery.",
+    "D": "Her bed is uncomfortable."
+   },
+   "correct": "A",
+   "explanation_tr": "\"her alarm goes off at five\": sorun oda arkadaşının saati."
+  },
+  {
+   "id": "dinle-yr-02",
+   "skill": "listening",
+   "subskill": "inference",
+   "level": "B1",
+   "week_id": "b1-w1",
+   "unit": 1,
+   "passage_id": "dinle-yurt",
+   "position": 2,
+   "exam_only": false,
+   "type": "multiple_choice",
+   "prompt": "Why hasn't Naz talked to her roommate?",
+   "options": {
+    "A": "She rarely sees her.",
+    "B": "She is afraid of her.",
+    "C": "She doesn't want to upset her.",
+    "D": "She has already moved out."
+   },
+   "correct": "C",
+   "explanation_tr": "\"I don't want to hurt her feelings.\""
+  },
+  {
+   "id": "dinle-yr-03",
+   "skill": "listening",
+   "subskill": "detail",
+   "level": "B1",
+   "week_id": "b1-w1",
+   "unit": 1,
+   "passage_id": "dinle-yurt",
+   "position": 3,
+   "exam_only": false,
+   "type": "multiple_choice",
+   "prompt": "What did Kerem get angry about last year?",
+   "options": {
+    "A": "a wet towel",
+    "B": "the lights",
+    "C": "the guitar",
+    "D": "a loud alarm"
+   },
+   "correct": "A",
+   "explanation_tr": "Asıl sorun gitardı ama öfkelendiği şey ıslak havluydu."
+  },
+  {
+   "id": "dinle-yr-04",
+   "skill": "listening",
+   "subskill": "detail",
+   "level": "B1",
+   "week_id": "b1-w1",
+   "unit": 1,
+   "passage_id": "dinle-yurt",
+   "position": 4,
+   "exam_only": false,
+   "type": "multiple_choice",
+   "prompt": "What does Naz plan to suggest to her roommate?",
+   "options": {
+    "A": "moving to another room",
+    "B": "using a quieter way to wake up",
+    "C": "sleeping with earplugs",
+    "D": "changing her job"
+   },
+   "correct": "B",
+   "explanation_tr": "\"a vibrating watch instead of a loud alarm\"."
+  },
+  {
+   "id": "dinle-yr-05",
+   "skill": "listening",
+   "subskill": "inference",
+   "level": "B1",
+   "week_id": "b1-w1",
+   "unit": 1,
+   "passage_id": "dinle-yurt",
+   "position": 5,
+   "exam_only": false,
+   "type": "multiple_choice",
+   "prompt": "What does Naz realise at the end?",
+   "options": {
+    "A": "Kerem was wrong about the problem.",
+    "B": "Her roommate already knows about the problem.",
+    "C": "She may be disturbing her roommate too.",
+    "D": "She should stop studying at night completely."
+   },
+   "correct": "C",
+   "explanation_tr": "Kendisi de bire kadar büyük ışıkla çalışıyor."
+  },
+  {
+   "id": "dinle-ys-01",
+   "skill": "listening",
+   "subskill": "detail",
+   "level": "B2",
+   "week_id": "b2-w4",
+   "unit": 4,
+   "passage_id": "dinle-yapay-seslerin-gelecegi",
+   "position": 1,
+   "exam_only": false,
+   "type": "multiple_choice",
+   "prompt": "According to the lecturer, artificial voices in the past were mainly used in ___.",
+   "options": {
+    "A": "navigation devices and phone menus",
+    "B": "news programmes",
+    "C": "language lessons",
+    "D": "hospitals"
+   },
+   "correct": "A",
+   "explanation_tr": "\"mostly navigation devices and telephone menus\"."
+  },
+  {
+   "id": "dinle-ys-02",
+   "skill": "listening",
+   "subskill": "detail",
+   "level": "B2",
+   "week_id": "b2-w4",
+   "unit": 4,
+   "passage_id": "dinle-yapay-seslerin-gelecegi",
+   "position": 2,
+   "exam_only": false,
+   "type": "multiple_choice",
+   "prompt": "How can the technology help patients who lose their speech?",
+   "options": {
+    "A": "It can choose the right words for them.",
+    "B": "It can cure their illness.",
+    "C": "It can speak in a voice similar to their own.",
+    "D": "It can teach them to speak again."
+   },
+   "correct": "C",
+   "explanation_tr": "Hastalanmadan önce kaydedilen sesle konuşur."
+  },
+  {
+   "id": "dinle-ys-03",
+   "skill": "listening",
+   "subskill": "inference",
+   "level": "B2",
+   "week_id": "b2-w4",
+   "unit": 4,
+   "passage_id": "dinle-yapay-seslerin-gelecegi",
+   "position": 3,
+   "exam_only": false,
+   "type": "multiple_choice",
+   "prompt": "Why are banks reconsidering the use of voice as proof of identity?",
+   "options": {
+    "A": "because voices can now be imitated",
+    "B": "because it does not work for blind people",
+    "C": "because the system is too expensive",
+    "D": "because customers dislike speaking on the phone"
+   },
+   "correct": "A",
+   "explanation_tr": "Ses kopyalanabildiği için güvenilir değil."
+  },
+  {
+   "id": "dinle-ys-04",
+   "skill": "listening",
+   "subskill": "detail",
+   "level": "B2",
+   "week_id": "b2-w4",
+   "unit": 4,
+   "passage_id": "dinle-yapay-seslerin-gelecegi",
+   "position": 4,
+   "exam_only": false,
+   "type": "multiple_choice",
+   "prompt": "What are voice actors worried about?",
+   "options": {
+    "A": "being replaced by younger actors",
+    "B": "reading longer texts",
+    "C": "losing their voices through illness",
+    "D": "their voices being used without permission"
+   },
+   "correct": "D",
+   "explanation_tr": "\"without asking for permission or paying them\"."
+  },
+  {
+   "id": "dinle-ys-05",
+   "skill": "listening",
+   "subskill": "main_idea",
+   "level": "B2",
+   "week_id": "b2-w4",
+   "unit": 4,
+   "passage_id": "dinle-yapay-seslerin-gelecegi",
+   "position": 5,
+   "exam_only": false,
+   "type": "multiple_choice",
+   "prompt": "For the lecturer, the most important issue is ___.",
+   "options": {
+    "A": "which company produces the voice",
+    "B": "how natural the voice sounds",
+    "C": "how much the technology costs",
+    "D": "whether the owner of the voice has agreed"
+   },
+   "correct": "D",
+   "explanation_tr": "\"The key question is consent.\""
+  }
+ ]
+}

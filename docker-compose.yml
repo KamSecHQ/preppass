@@ -1,0 +1,23 @@
+name: preppass
+
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    volumes:
+      - data:/data
+
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    ports:
+      # Yalnızca bu bilgisayardan erişilir. Mikrofon için adres localhost olmalı.
+      - "127.0.0.1:${PREPPASS_PORT:-3000}:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+
+volumes:
+  data:

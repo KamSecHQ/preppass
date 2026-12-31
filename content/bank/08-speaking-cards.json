@@ -1,0 +1,835 @@
+{
+ "schema_version": 1,
+ "source": "PrepPass özgün",
+ "speaking_cards": [
+  {
+   "id": "konus-01",
+   "theme": "Society",
+   "prompt": "Do people in big cities help each other less than people in small towns?",
+   "follow_ups": [
+    "Describe a situation you have seen yourself.",
+    "What makes strangers trust one another?"
+   ],
+   "target_words": [
+    "isolation",
+    "hospitality",
+    "encourage"
+   ],
+   "level": "EXAM",
+   "week_id": "b1-w6",
+   "unit": 5,
+   "prep_seconds": 30,
+   "speak_seconds_min": 120,
+   "speak_seconds_max": 180
+  },
+  {
+   "id": "konus-02",
+   "theme": "Society",
+   "prompt": "What is one unwritten rule in your society that visitors should know about?",
+   "follow_ups": [
+    "Why does this rule exist?",
+    "Is it changing among young people?"
+   ],
+   "target_words": [
+    "appropriate",
+    "offensive",
+    "diversity"
+   ],
+   "level": "EXAM",
+   "week_id": "b2-w3",
+   "unit": 3,
+   "prep_seconds": 30,
+   "speak_seconds_min": 120,
+   "speak_seconds_max": 180
+  },
+  {
+   "id": "konus-03",
+   "theme": "Environment",
+   "prompt": "If you could introduce one environmental law in your country, what would it be?",
+   "follow_ups": [
+    "Who would oppose it?",
+    "How would daily life change?"
+   ],
+   "target_words": [
+    "sustainable",
+    "release",
+    "resource"
+   ],
+   "level": "EXAM",
+   "week_id": "b1-w7",
+   "unit": 6,
+   "prep_seconds": 30,
+   "speak_seconds_min": 120,
+   "speak_seconds_max": 180
+  },
+  {
+   "id": "konus-04",
+   "theme": "Environment",
+   "prompt": "Is it the job of individuals or of companies to protect nature?",
+   "follow_ups": [
+    "Give an example of each.",
+    "What has worked in your city?"
+   ],
+   "target_words": [
+    "contribute",
+    "dump",
+    "carbon footprint"
+   ],
+   "level": "EXAM",
+   "week_id": "b1-w7",
+   "unit": 6,
+   "prep_seconds": 30,
+   "speak_seconds_min": 120,
+   "speak_seconds_max": 180
+  },
+  {
+   "id": "konus-05",
+   "theme": "Education",
+   "prompt": "Should attendance be compulsory at university?",
+   "follow_ups": [
+    "How does it affect motivation?",
+    "What would you do if it were optional?"
+   ],
+   "target_words": [
+    "require",
+    "commitment",
+    "benefit"
+   ],
+   "level": "EXAM",
+   "week_id": "b1-w1",
+   "unit": 1,
+   "prep_seconds": 30,
+   "speak_seconds_min": 120,
+   "speak_seconds_max": 180
+  },
+  {
+   "id": "konus-06",
+   "theme": "Education",
+   "prompt": "What should schools teach that they do not teach today?",
+   "follow_ups": [
+    "Why is it important?",
+    "What could be removed to make time for it?"
+   ],
+   "target_words": [
+    "practical",
+    "emphasize",
+    "capable"
+   ],
+   "level": "EXAM",
+   "week_id": "b2-w4",
+   "unit": 4,
+   "prep_seconds": 30,
+   "speak_seconds_min": 120,
+   "speak_seconds_max": 180
+  },
+  {
+   "id": "konus-07",
+   "theme": "Family",
+   "prompt": "How has the role of grandparents changed in modern families?",
+   "follow_ups": [
+    "Compare your childhood with that of your parents.",
+    "What can older people teach the young?"
+   ],
+   "target_words": [
+    "nurture",
+    "childcare",
+    "attachment"
+   ],
+   "level": "EXAM",
+   "week_id": "b2-w6",
+   "unit": 6,
+   "prep_seconds": 30,
+   "speak_seconds_min": 120,
+   "speak_seconds_max": 180
+  },
+  {
+   "id": "konus-08",
+   "theme": "Family",
+   "prompt": "Is it better to live with your family or alone while studying?",
+   "follow_ups": [
+    "What are the financial reasons?",
+    "Which skills do you gain?"
+   ],
+   "target_words": [
+    "cope",
+    "freedom",
+    "expense"
+   ],
+   "level": "EXAM",
+   "week_id": "b1-w5",
+   "unit": 4,
+   "prep_seconds": 30,
+   "speak_seconds_min": 120,
+   "speak_seconds_max": 180
+  },
+  {
+   "id": "konus-09",
+   "theme": "Sports",
+   "prompt": "Can sport really bring people from different backgrounds together?",
+   "follow_ups": [
+    "Give an example from an event you remember.",
+    "When does it do the opposite?"
+   ],
+   "target_words": [
+    "unite",
+    "fierce",
+    "loyalty"
+   ],
+   "level": "EXAM",
+   "week_id": "b2-w1",
+   "unit": 1,
+   "prep_seconds": 30,
+   "speak_seconds_min": 120,
+   "speak_seconds_max": 180
+  },
+  {
+   "id": "konus-10",
+   "theme": "Sports",
+   "prompt": "Should universities spend more money on sports facilities?",
+   "follow_ups": [
+    "What are the health benefits?",
+    "What might be more urgent?"
+   ],
+   "target_words": [
+    "enhance",
+    "competitive",
+    "prioritize"
+   ],
+   "level": "EXAM",
+   "week_id": "b2-w1",
+   "unit": 1,
+   "prep_seconds": 30,
+   "speak_seconds_min": 120,
+   "speak_seconds_max": 180
+  },
+  {
+   "id": "konus-11",
+   "theme": "Arts",
+   "prompt": "Should entrance to all museums be free?",
+   "follow_ups": [
+    "Who would pay for them instead?",
+    "Would more young people go?"
+   ],
+   "target_words": [
+    "value",
+    "cost",
+    "encourage"
+   ],
+   "level": "EXAM",
+   "week_id": "b1-w4",
+   "unit": 3,
+   "prep_seconds": 30,
+   "speak_seconds_min": 120,
+   "speak_seconds_max": 180
+  },
+  {
+   "id": "konus-12",
+   "theme": "Arts",
+   "prompt": "Describe a song, film or painting that changed how you think.",
+   "follow_ups": [
+    "What did you feel the first time?",
+    "Would you recommend it to others?"
+   ],
+   "target_words": [
+    "expression",
+    "emotional",
+    "remarkable"
+   ],
+   "level": "EXAM",
+   "week_id": "b2-w1",
+   "unit": 1,
+   "prep_seconds": 30,
+   "speak_seconds_min": 120,
+   "speak_seconds_max": 180
+  },
+  {
+   "id": "konus-13",
+   "theme": "Work and Business",
+   "prompt": "Would you rather start your own business or work for a large company?",
+   "follow_ups": [
+    "Which risks worry you?",
+    "What does success mean to you?"
+   ],
+   "target_words": [
+    "start-up",
+    "income",
+    "workload"
+   ],
+   "level": "EXAM",
+   "week_id": "b1-w5",
+   "unit": 4,
+   "prep_seconds": 30,
+   "speak_seconds_min": 120,
+   "speak_seconds_max": 180
+  },
+  {
+   "id": "konus-14",
+   "theme": "Work and Business",
+   "prompt": "Should companies be allowed to contact employees after working hours?",
+   "follow_ups": [
+    "How does it affect family life?",
+    "Are there jobs where it is necessary?"
+   ],
+   "target_words": [
+    "burn out",
+    "demand",
+    "consent"
+   ],
+   "level": "EXAM",
+   "week_id": "b1-w5",
+   "unit": 4,
+   "prep_seconds": 30,
+   "speak_seconds_min": 120,
+   "speak_seconds_max": 180
+  },
+  {
+   "id": "konus-15",
+   "theme": "Travel",
+   "prompt": "Does tourism do more good than harm to local people?",
+   "follow_ups": [
+    "Think of a town you know.",
+    "How could visitors behave better?"
+   ],
+   "target_words": [
+    "resident",
+    "profit",
+    "adverse"
+   ],
+   "level": "EXAM",
+   "week_id": "b2-w3",
+   "unit": 3,
+   "prep_seconds": 30,
+   "speak_seconds_min": 120,
+   "speak_seconds_max": 180
+  },
+  {
+   "id": "konus-16",
+   "theme": "Travel",
+   "prompt": "Is travelling alone a good way to learn about yourself?",
+   "follow_ups": [
+    "What would you find difficult?",
+    "Where would you go first?"
+   ],
+   "target_words": [
+    "broaden",
+    "overcome",
+    "overseas"
+   ],
+   "level": "EXAM",
+   "week_id": "b1-w1",
+   "unit": 1,
+   "prep_seconds": 30,
+   "speak_seconds_min": 120,
+   "speak_seconds_max": 180
+  },
+  {
+   "id": "konus-17",
+   "theme": "Media",
+   "prompt": "How can people tell whether a news story is true?",
+   "follow_ups": [
+    "Which sources do you trust and why?",
+    "Should schools teach this?"
+   ],
+   "target_words": [
+    "disinformation",
+    "misleading",
+    "proof"
+   ],
+   "level": "EXAM",
+   "week_id": "b2-w3",
+   "unit": 3,
+   "prep_seconds": 30,
+   "speak_seconds_min": 120,
+   "speak_seconds_max": 180
+  },
+  {
+   "id": "konus-18",
+   "theme": "Media",
+   "prompt": "Do social media influencers have too much power over young people?",
+   "follow_ups": [
+    "What do they influence most?",
+    "Who should control the content?"
+   ],
+   "target_words": [
+    "idealise",
+    "monitor",
+    "impulse"
+   ],
+   "level": "EXAM",
+   "week_id": "b2-w3",
+   "unit": 3,
+   "prep_seconds": 30,
+   "speak_seconds_min": 120,
+   "speak_seconds_max": 180
+  },
+  {
+   "id": "konus-19",
+   "theme": "Current Affairs",
+   "prompt": "How should countries prepare for natural disasters?",
+   "follow_ups": [
+    "What can individuals do at home?",
+    "What role should schools play?"
+   ],
+   "target_words": [
+    "disaster",
+    "shortage",
+    "coordinate"
+   ],
+   "level": "EXAM",
+   "week_id": "b1-w7",
+   "unit": 6,
+   "prep_seconds": 30,
+   "speak_seconds_min": 120,
+   "speak_seconds_max": 180
+  },
+  {
+   "id": "konus-20",
+   "theme": "Current Affairs",
+   "prompt": "How do rising prices change the way young people live?",
+   "follow_ups": [
+    "What have you given up yourself?",
+    "What could the government do?"
+   ],
+   "target_words": [
+    "struggle",
+    "expense",
+    "hardship"
+   ],
+   "level": "EXAM",
+   "week_id": "b2-w5",
+   "unit": 6,
+   "prep_seconds": 30,
+   "speak_seconds_min": 120,
+   "speak_seconds_max": 180
+  },
+  {
+   "id": "konus-21",
+   "theme": "Language",
+   "prompt": "Will translation apps make language learning unnecessary?",
+   "follow_ups": [
+    "What can an app not translate?",
+    "Would you still learn English?"
+   ],
+   "target_words": [
+    "context",
+    "fluent",
+    "accurately"
+   ],
+   "level": "EXAM",
+   "week_id": "b1-w1",
+   "unit": 1,
+   "prep_seconds": 30,
+   "speak_seconds_min": 120,
+   "speak_seconds_max": 180
+  },
+  {
+   "id": "konus-22",
+   "theme": "Language",
+   "prompt": "Should small languages be protected even if few people speak them?",
+   "follow_ups": [
+    "What is lost when a language dies?",
+    "Whose job is it to protect them?"
+   ],
+   "target_words": [
+    "die out",
+    "identity",
+    "minority"
+   ],
+   "level": "EXAM",
+   "week_id": "b1-w6",
+   "unit": 5,
+   "prep_seconds": 30,
+   "speak_seconds_min": 120,
+   "speak_seconds_max": 180
+  },
+  {
+   "id": "konus-23",
+   "theme": "Advertising",
+   "prompt": "Should advertising aimed at children be banned?",
+   "follow_ups": [
+    "What effect does it have on parents?",
+    "Which products are the most harmful?"
+   ],
+   "target_words": [
+    "prohibit",
+    "urge",
+    "misleading"
+   ],
+   "level": "EXAM",
+   "week_id": "b2-w3",
+   "unit": 3,
+   "prep_seconds": 30,
+   "speak_seconds_min": 120,
+   "speak_seconds_max": 180
+  },
+  {
+   "id": "konus-24",
+   "theme": "Advertising",
+   "prompt": "Describe an advertisement that made you buy something. Why did it work?",
+   "follow_ups": [
+    "Were you satisfied with the product?",
+    "What techniques did it use?"
+   ],
+   "target_words": [
+    "convincing",
+    "attract",
+    "impulse"
+   ],
+   "level": "EXAM",
+   "week_id": "b1-w2",
+   "unit": 2,
+   "prep_seconds": 30,
+   "speak_seconds_min": 120,
+   "speak_seconds_max": 180
+  },
+  {
+   "id": "konus-25",
+   "theme": "Crime",
+   "prompt": "Do long prison sentences reduce crime?",
+   "follow_ups": [
+    "What are the alternatives?",
+    "How can young people be kept away from crime?"
+   ],
+   "target_words": [
+    "sentence",
+    "guilty",
+    "consequence"
+   ],
+   "level": "EXAM",
+   "week_id": "b1-w3",
+   "unit": 2,
+   "prep_seconds": 30,
+   "speak_seconds_min": 120,
+   "speak_seconds_max": 180
+  },
+  {
+   "id": "konus-26",
+   "theme": "Crime",
+   "prompt": "Is online fraud a more serious problem than street crime today?",
+   "follow_ups": [
+    "Who is most at risk?",
+    "How can people protect themselves?"
+   ],
+   "target_words": [
+    "deceive",
+    "victim",
+    "cyber-"
+   ],
+   "level": "EXAM",
+   "week_id": "b2-w7",
+   "unit": null,
+   "prep_seconds": 30,
+   "speak_seconds_min": 120,
+   "speak_seconds_max": 180
+  },
+  {
+   "id": "konus-27",
+   "theme": "Health",
+   "prompt": "Why do many people know what is healthy but not do it?",
+   "follow_ups": [
+    "Give an example from your own life.",
+    "What would help people change?"
+   ],
+   "target_words": [
+    "procrastination",
+    "addict",
+    "overcome"
+   ],
+   "level": "EXAM",
+   "week_id": "b1-w3",
+   "unit": 2,
+   "prep_seconds": 30,
+   "speak_seconds_min": 120,
+   "speak_seconds_max": 180
+  },
+  {
+   "id": "konus-28",
+   "theme": "Health",
+   "prompt": "Should mental health support be free for all students?",
+   "follow_ups": [
+    "How would it change university life?",
+    "Why do some people not ask for help?"
+   ],
+   "target_words": [
+    "counsel",
+    "anxiety",
+    "treatment"
+   ],
+   "level": "EXAM",
+   "week_id": "b2-w2",
+   "unit": 2,
+   "prep_seconds": 30,
+   "speak_seconds_min": 120,
+   "speak_seconds_max": 180
+  },
+  {
+   "id": "konus-29",
+   "theme": "Education",
+   "prompt": "Tell us about the best learning experience you have ever had.",
+   "follow_ups": [
+    "Who was with you?",
+    "What made it effective?"
+   ],
+   "target_words": [
+    "improve",
+    "effective",
+    "pleasure"
+   ],
+   "level": "B1",
+   "week_id": "b1-w1",
+   "unit": 1,
+   "prep_seconds": 30,
+   "speak_seconds_min": 120,
+   "speak_seconds_max": 180
+  },
+  {
+   "id": "konus-30",
+   "theme": "Society",
+   "prompt": "What makes a friendship last for many years?",
+   "follow_ups": [
+    "Can people stay friends after a big argument?"
+   ],
+   "target_words": [
+    "long-term",
+    "attachment",
+    "break up"
+   ],
+   "level": "B1",
+   "week_id": "b1-w2",
+   "unit": 2,
+   "prep_seconds": 30,
+   "speak_seconds_min": 120,
+   "speak_seconds_max": 180
+  },
+  {
+   "id": "konus-31",
+   "theme": "Health",
+   "prompt": "How do you deal with pressure before an important exam?",
+   "follow_ups": [
+    "What does not work for you?"
+   ],
+   "target_words": [
+    "pressure",
+    "deadline",
+    "put off"
+   ],
+   "level": "B1",
+   "week_id": "b1-w3",
+   "unit": 2,
+   "prep_seconds": 30,
+   "speak_seconds_min": 120,
+   "speak_seconds_max": 180
+  },
+  {
+   "id": "konus-32",
+   "theme": "Education",
+   "prompt": "Describe a clever solution to a small everyday problem.",
+   "follow_ups": [
+    "Who came up with it?",
+    "Could it help others?"
+   ],
+   "target_words": [
+    "solution",
+    "practical",
+    "carry out"
+   ],
+   "level": "B1",
+   "week_id": "b1-w4",
+   "unit": 3,
+   "prep_seconds": 30,
+   "speak_seconds_min": 120,
+   "speak_seconds_max": 180
+  },
+  {
+   "id": "konus-33",
+   "theme": "Work and Business",
+   "prompt": "What makes someone a good manager?",
+   "follow_ups": [
+    "Have you ever led a group?"
+   ],
+   "target_words": [
+    "in charge",
+    "reward",
+    "staff"
+   ],
+   "level": "B1",
+   "week_id": "b1-w5",
+   "unit": 4,
+   "prep_seconds": 30,
+   "speak_seconds_min": 120,
+   "speak_seconds_max": 180
+  },
+  {
+   "id": "konus-34",
+   "theme": "Society",
+   "prompt": "How can schools teach children to respect differences?",
+   "follow_ups": [
+    "Give an example of an activity."
+   ],
+   "target_words": [
+    "prejudice",
+    "tolerance",
+    "equal"
+   ],
+   "level": "B1",
+   "week_id": "b1-w6",
+   "unit": 5,
+   "prep_seconds": 30,
+   "speak_seconds_min": 120,
+   "speak_seconds_max": 180
+  },
+  {
+   "id": "konus-35",
+   "theme": "Environment",
+   "prompt": "What would your city look like if there were no cars?",
+   "follow_ups": [
+    "Who would benefit most?",
+    "What problems might appear?"
+   ],
+   "target_words": [
+    "sustainable",
+    "toxic",
+    "pattern"
+   ],
+   "level": "B1",
+   "week_id": "b1-w7",
+   "unit": 6,
+   "prep_seconds": 30,
+   "speak_seconds_min": 120,
+   "speak_seconds_max": 180
+  },
+  {
+   "id": "konus-36",
+   "theme": "Sports",
+   "prompt": "Why do some fans feel a defeat as if it were their own?",
+   "follow_ups": [
+    "Is this a healthy feeling?"
+   ],
+   "target_words": [
+    "devoted",
+    "defeat",
+    "sense"
+   ],
+   "level": "B2",
+   "week_id": "b2-w1",
+   "unit": 1,
+   "prep_seconds": 30,
+   "speak_seconds_min": 120,
+   "speak_seconds_max": 180
+  },
+  {
+   "id": "konus-37",
+   "theme": "Health",
+   "prompt": "Would you remove a bad memory if a doctor could do it safely?",
+   "follow_ups": [
+    "What might you lose with it?"
+   ],
+   "target_words": [
+    "recall",
+    "retain",
+    "distressing"
+   ],
+   "level": "B2",
+   "week_id": "b2-w2",
+   "unit": 2,
+   "prep_seconds": 30,
+   "speak_seconds_min": 120,
+   "speak_seconds_max": 180
+  },
+  {
+   "id": "konus-38",
+   "theme": "Media",
+   "prompt": "Where is the line between free speech and offensive speech?",
+   "follow_ups": [
+    "Who should decide?"
+   ],
+   "target_words": [
+    "censorship",
+    "offensive",
+    "defend"
+   ],
+   "level": "B2",
+   "week_id": "b2-w3",
+   "unit": 3,
+   "prep_seconds": 30,
+   "speak_seconds_min": 120,
+   "speak_seconds_max": 180
+  },
+  {
+   "id": "konus-39",
+   "theme": "Current Affairs",
+   "prompt": "Which task would you never give to a machine?",
+   "follow_ups": [
+    "Why does it need a human?"
+   ],
+   "target_words": [
+    "compassionate",
+    "inevitable",
+    "take over"
+   ],
+   "level": "B2",
+   "week_id": "b2-w4",
+   "unit": 4,
+   "prep_seconds": 30,
+   "speak_seconds_min": 120,
+   "speak_seconds_max": 180
+  },
+  {
+   "id": "konus-40",
+   "theme": "Work and Business",
+   "prompt": "Would you report a colleague who broke the rules to help someone?",
+   "follow_ups": [
+    "What would you consider first?"
+   ],
+   "target_words": [
+    "dilemma",
+    "principle",
+    "trustworthy"
+   ],
+   "level": "B2",
+   "week_id": "b2-w5",
+   "unit": 6,
+   "prep_seconds": 30,
+   "speak_seconds_min": 120,
+   "speak_seconds_max": 180
+  },
+  {
+   "id": "konus-41",
+   "theme": "Health",
+   "prompt": "If you could live for two hundred years, would you want to?",
+   "follow_ups": [
+    "How would work and family change?"
+   ],
+   "target_words": [
+    "lifespan",
+    "privilege",
+    "transcend"
+   ],
+   "level": "B2",
+   "week_id": "b2-w6",
+   "unit": 6,
+   "prep_seconds": 30,
+   "speak_seconds_min": 120,
+   "speak_seconds_max": 180
+  },
+  {
+   "id": "konus-42",
+   "theme": "Society",
+   "prompt": "Which change of the last twenty years has affected your generation most?",
+   "follow_ups": [
+    "Was the change positive?"
+   ],
+   "target_words": [
+    "perception",
+    "represent",
+    "increasingly"
+   ],
+   "level": "B2",
+   "week_id": "b2-w7",
+   "unit": null,
+   "prep_seconds": 30,
+   "speak_seconds_min": 120,
+   "speak_seconds_max": 180
+  }
+ ]
+}

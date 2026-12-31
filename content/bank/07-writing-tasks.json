@@ -1,0 +1,402 @@
+{
+ "schema_version": 1,
+ "source": "PrepPass özgün",
+ "writing_tasks": [
+  {
+   "id": "yaz-tek-basina-ogrenme",
+   "title": "Learning Alone or in a Classroom",
+   "prompt": "Some people prefer to learn a language on their own with apps and videos, while others need a classroom. Which way do you think is more effective? Support your opinion with reasons and examples.",
+   "kind": "opinion essay",
+   "level": "B1",
+   "week_id": "b1-w1",
+   "unit": 1,
+   "duration_minutes": 70,
+   "min_words": 300,
+   "max_words": 350,
+   "rubric": [
+    {
+     "id": "task",
+     "title": "Task achievement",
+     "description_tr": "Soruya tam yanıt, açık bir tez ve konuya bağlılık",
+     "max_points": 5
+    },
+    {
+     "id": "organization",
+     "title": "Organization",
+     "description_tr": "Giriş, gelişme, sonuç; paragraf birliği ve bağlaçlar",
+     "max_points": 5
+    },
+    {
+     "id": "vocabulary",
+     "title": "Vocabulary",
+     "description_tr": "Çeşitli, doğru ve akademik tona uygun sözcükler",
+     "max_points": 5
+    },
+    {
+     "id": "grammar",
+     "title": "Grammar",
+     "description_tr": "Yapıların doğruluğu ve çeşitliliği",
+     "max_points": 5
+    },
+    {
+     "id": "mechanics",
+     "title": "Mechanics",
+     "description_tr": "Yazım, noktalama ve kelime sınırı",
+     "max_points": 5
+    }
+   ]
+  },
+  {
+   "id": "yaz-sinav-kaygisi",
+   "title": "Exam Anxiety",
+   "prompt": "What are the main causes of exam anxiety among university students, and what can be done to reduce it?",
+   "kind": "cause and solution essay",
+   "level": "B1",
+   "week_id": "b1-w3",
+   "unit": 2,
+   "duration_minutes": 70,
+   "min_words": 300,
+   "max_words": 350,
+   "rubric": [
+    {
+     "id": "task",
+     "title": "Task achievement",
+     "description_tr": "Soruya tam yanıt, açık bir tez ve konuya bağlılık",
+     "max_points": 5
+    },
+    {
+     "id": "organization",
+     "title": "Organization",
+     "description_tr": "Giriş, gelişme, sonuç; paragraf birliği ve bağlaçlar",
+     "max_points": 5
+    },
+    {
+     "id": "vocabulary",
+     "title": "Vocabulary",
+     "description_tr": "Çeşitli, doğru ve akademik tona uygun sözcükler",
+     "max_points": 5
+    },
+    {
+     "id": "grammar",
+     "title": "Grammar",
+     "description_tr": "Yapıların doğruluğu ve çeşitliliği",
+     "max_points": 5
+    },
+    {
+     "id": "mechanics",
+     "title": "Mechanics",
+     "description_tr": "Yazım, noktalama ve kelime sınırı",
+     "max_points": 5
+    }
+   ]
+  },
+  {
+   "id": "yaz-ekran-cocuk",
+   "title": "Children and Screens",
+   "prompt": "Discuss the positive and/or negative effects of smartphones on children under the age of twelve.",
+   "kind": "effect essay",
+   "level": "EXAM",
+   "week_id": "b2-w2",
+   "unit": 2,
+   "duration_minutes": 70,
+   "min_words": 300,
+   "max_words": 350,
+   "rubric": [
+    {
+     "id": "task",
+     "title": "Task achievement",
+     "description_tr": "Soruya tam yanıt, açık bir tez ve konuya bağlılık",
+     "max_points": 5
+    },
+    {
+     "id": "organization",
+     "title": "Organization",
+     "description_tr": "Giriş, gelişme, sonuç; paragraf birliği ve bağlaçlar",
+     "max_points": 5
+    },
+    {
+     "id": "vocabulary",
+     "title": "Vocabulary",
+     "description_tr": "Çeşitli, doğru ve akademik tona uygun sözcükler",
+     "max_points": 5
+    },
+    {
+     "id": "grammar",
+     "title": "Grammar",
+     "description_tr": "Yapıların doğruluğu ve çeşitliliği",
+     "max_points": 5
+    },
+    {
+     "id": "mechanics",
+     "title": "Mechanics",
+     "description_tr": "Yazım, noktalama ve kelime sınırı",
+     "max_points": 5
+    }
+   ]
+  },
+  {
+   "id": "yaz-evden-calisma",
+   "title": "Working from Home",
+   "prompt": "Many companies now let their staff work from home. Discuss the advantages and disadvantages of this for employees.",
+   "kind": "advantages and disadvantages essay",
+   "level": "B1",
+   "week_id": "b1-w5",
+   "unit": 4,
+   "duration_minutes": 70,
+   "min_words": 300,
+   "max_words": 350,
+   "rubric": [
+    {
+     "id": "task",
+     "title": "Task achievement",
+     "description_tr": "Soruya tam yanıt, açık bir tez ve konuya bağlılık",
+     "max_points": 5
+    },
+    {
+     "id": "organization",
+     "title": "Organization",
+     "description_tr": "Giriş, gelişme, sonuç; paragraf birliği ve bağlaçlar",
+     "max_points": 5
+    },
+    {
+     "id": "vocabulary",
+     "title": "Vocabulary",
+     "description_tr": "Çeşitli, doğru ve akademik tona uygun sözcükler",
+     "max_points": 5
+    },
+    {
+     "id": "grammar",
+     "title": "Grammar",
+     "description_tr": "Yapıların doğruluğu ve çeşitliliği",
+     "max_points": 5
+    },
+    {
+     "id": "mechanics",
+     "title": "Mechanics",
+     "description_tr": "Yazım, noktalama ve kelime sınırı",
+     "max_points": 5
+    }
+   ]
+  },
+  {
+   "id": "yaz-tek-kullanimlik",
+   "title": "Single-use Plastics",
+   "prompt": "\"Governments should ban all single-use plastic products.\" Do you agree or disagree with this statement?",
+   "kind": "opinion essay",
+   "level": "B1",
+   "week_id": "b1-w7",
+   "unit": 6,
+   "duration_minutes": 70,
+   "min_words": 300,
+   "max_words": 350,
+   "rubric": [
+    {
+     "id": "task",
+     "title": "Task achievement",
+     "description_tr": "Soruya tam yanıt, açık bir tez ve konuya bağlılık",
+     "max_points": 5
+    },
+    {
+     "id": "organization",
+     "title": "Organization",
+     "description_tr": "Giriş, gelişme, sonuç; paragraf birliği ve bağlaçlar",
+     "max_points": 5
+    },
+    {
+     "id": "vocabulary",
+     "title": "Vocabulary",
+     "description_tr": "Çeşitli, doğru ve akademik tona uygun sözcükler",
+     "max_points": 5
+    },
+    {
+     "id": "grammar",
+     "title": "Grammar",
+     "description_tr": "Yapıların doğruluğu ve çeşitliliği",
+     "max_points": 5
+    },
+    {
+     "id": "mechanics",
+     "title": "Mechanics",
+     "description_tr": "Yazım, noktalama ve kelime sınırı",
+     "max_points": 5
+    }
+   ]
+  },
+  {
+   "id": "yaz-sporcu-kazanc",
+   "title": "Athletes and Their Salaries",
+   "prompt": "\"Professional athletes do not deserve to earn more than doctors.\" Do you agree or disagree with this statement?",
+   "kind": "opinion essay",
+   "level": "B2",
+   "week_id": "b2-w1",
+   "unit": 1,
+   "duration_minutes": 70,
+   "min_words": 300,
+   "max_words": 350,
+   "rubric": [
+    {
+     "id": "task",
+     "title": "Task achievement",
+     "description_tr": "Soruya tam yanıt, açık bir tez ve konuya bağlılık",
+     "max_points": 5
+    },
+    {
+     "id": "organization",
+     "title": "Organization",
+     "description_tr": "Giriş, gelişme, sonuç; paragraf birliği ve bağlaçlar",
+     "max_points": 5
+    },
+    {
+     "id": "vocabulary",
+     "title": "Vocabulary",
+     "description_tr": "Çeşitli, doğru ve akademik tona uygun sözcükler",
+     "max_points": 5
+    },
+    {
+     "id": "grammar",
+     "title": "Grammar",
+     "description_tr": "Yapıların doğruluğu ve çeşitliliği",
+     "max_points": 5
+    },
+    {
+     "id": "mechanics",
+     "title": "Mechanics",
+     "description_tr": "Yazım, noktalama ve kelime sınırı",
+     "max_points": 5
+    }
+   ]
+  },
+  {
+   "id": "yaz-yuz-tanima",
+   "title": "Cameras in Public Spaces",
+   "prompt": "While some people believe that cameras with facial recognition make cities safer, others argue that they destroy privacy. Which view do you agree with?",
+   "kind": "opinion essay",
+   "level": "EXAM",
+   "week_id": "b2-w3",
+   "unit": 3,
+   "duration_minutes": 70,
+   "min_words": 300,
+   "max_words": 350,
+   "rubric": [
+    {
+     "id": "task",
+     "title": "Task achievement",
+     "description_tr": "Soruya tam yanıt, açık bir tez ve konuya bağlılık",
+     "max_points": 5
+    },
+    {
+     "id": "organization",
+     "title": "Organization",
+     "description_tr": "Giriş, gelişme, sonuç; paragraf birliği ve bağlaçlar",
+     "max_points": 5
+    },
+    {
+     "id": "vocabulary",
+     "title": "Vocabulary",
+     "description_tr": "Çeşitli, doğru ve akademik tona uygun sözcükler",
+     "max_points": 5
+    },
+    {
+     "id": "grammar",
+     "title": "Grammar",
+     "description_tr": "Yapıların doğruluğu ve çeşitliliği",
+     "max_points": 5
+    },
+    {
+     "id": "mechanics",
+     "title": "Mechanics",
+     "description_tr": "Yazım, noktalama ve kelime sınırı",
+     "max_points": 5
+    }
+   ]
+  },
+  {
+   "id": "yaz-yapay-zeka-odev",
+   "title": "Artificial Intelligence and Homework",
+   "prompt": "Should students be allowed to use artificial intelligence tools when they do their homework? Explain your opinion with reasons and examples.",
+   "kind": "opinion essay",
+   "level": "B2",
+   "week_id": "b2-w4",
+   "unit": 4,
+   "duration_minutes": 70,
+   "min_words": 300,
+   "max_words": 350,
+   "rubric": [
+    {
+     "id": "task",
+     "title": "Task achievement",
+     "description_tr": "Soruya tam yanıt, açık bir tez ve konuya bağlılık",
+     "max_points": 5
+    },
+    {
+     "id": "organization",
+     "title": "Organization",
+     "description_tr": "Giriş, gelişme, sonuç; paragraf birliği ve bağlaçlar",
+     "max_points": 5
+    },
+    {
+     "id": "vocabulary",
+     "title": "Vocabulary",
+     "description_tr": "Çeşitli, doğru ve akademik tona uygun sözcükler",
+     "max_points": 5
+    },
+    {
+     "id": "grammar",
+     "title": "Grammar",
+     "description_tr": "Yapıların doğruluğu ve çeşitliliği",
+     "max_points": 5
+    },
+    {
+     "id": "mechanics",
+     "title": "Mechanics",
+     "description_tr": "Yazım, noktalama ve kelime sınırı",
+     "max_points": 5
+    }
+   ]
+  },
+  {
+   "id": "yaz-zorunlu-gonulluluk",
+   "title": "Compulsory Volunteering",
+   "prompt": "\"Every university student should do voluntary work before graduation.\" Do you agree or disagree with this statement?",
+   "kind": "opinion essay",
+   "level": "EXAM",
+   "week_id": "b2-w5",
+   "unit": 6,
+   "duration_minutes": 70,
+   "min_words": 300,
+   "max_words": 350,
+   "rubric": [
+    {
+     "id": "task",
+     "title": "Task achievement",
+     "description_tr": "Soruya tam yanıt, açık bir tez ve konuya bağlılık",
+     "max_points": 5
+    },
+    {
+     "id": "organization",
+     "title": "Organization",
+     "description_tr": "Giriş, gelişme, sonuç; paragraf birliği ve bağlaçlar",
+     "max_points": 5
+    },
+    {
+     "id": "vocabulary",
+     "title": "Vocabulary",
+     "description_tr": "Çeşitli, doğru ve akademik tona uygun sözcükler",
+     "max_points": 5
+    },
+    {
+     "id": "grammar",
+     "title": "Grammar",
+     "description_tr": "Yapıların doğruluğu ve çeşitliliği",
+     "max_points": 5
+    },
+    {
+     "id": "mechanics",
+     "title": "Mechanics",
+     "description_tr": "Yazım, noktalama ve kelime sınırı",
+     "max_points": 5
+    }
+   ]
+  }
+ ]
+}

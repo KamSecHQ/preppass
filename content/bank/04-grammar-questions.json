@@ -1,0 +1,1817 @@
+{
+ "schema_version": 1,
+ "source": "PrepPass özgün",
+ "questions": [
+  {
+   "id": "b1-w1-g01",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w1",
+   "unit": 1,
+   "topic_id": "present-perfect",
+   "position": 1,
+   "type": "multiple_choice",
+   "prompt": "I ___ my keys, so I can't get into the flat. Can you call the manager?",
+   "options": {
+    "A": "was losing",
+    "B": "have lost",
+    "C": "lose",
+    "D": "am losing"
+   },
+   "correct": "B",
+   "explanation_tr": "Sonucu şu an süren geçmiş olay Present Perfect ister."
+  },
+  {
+   "id": "b1-w1-g02",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w1",
+   "unit": 1,
+   "topic_id": "present-perfect",
+   "position": 2,
+   "type": "multiple_choice",
+   "prompt": "Our neighbours have lived in this building ___ 2015.",
+   "options": {
+    "A": "since",
+    "B": "for",
+    "C": "yet",
+    "D": "ago"
+   },
+   "correct": "A",
+   "explanation_tr": "2015 bir başlangıç noktasıdır: since."
+  },
+  {
+   "id": "b1-w1-g03",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w1",
+   "unit": 1,
+   "topic_id": "present-perfect",
+   "position": 3,
+   "type": "multiple_choice",
+   "prompt": "\"Is Burak at home?\" \"No, he has ___ to the supermarket. He'll be back soon.\"",
+   "options": {
+    "A": "went",
+    "B": "gone",
+    "C": "going",
+    "D": "been"
+   },
+   "correct": "B",
+   "explanation_tr": "Hâlâ orada olduğu için gone. been gidip döndü anlamı verirdi."
+  },
+  {
+   "id": "b1-w1-g04",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w1",
+   "unit": 1,
+   "topic_id": "present-perfect",
+   "position": 4,
+   "type": "multiple_choice",
+   "prompt": "The film hasn't started ___, so we still have time to buy popcorn.",
+   "options": {
+    "A": "ever",
+    "B": "just",
+    "C": "already",
+    "D": "yet"
+   },
+   "correct": "D",
+   "explanation_tr": "Olumsuz cümle sonunda yet kullanılır."
+  },
+  {
+   "id": "b1-w1-g05",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w1",
+   "unit": 1,
+   "topic_id": "present-perfect",
+   "position": 5,
+   "type": "fill_blank",
+   "prompt": "We have known each other ___ ten years.",
+   "blanks": [
+    [
+     "for"
+    ]
+   ],
+   "explanation_tr": "ten years bir süredir: for."
+  },
+  {
+   "id": "b1-w1-g06",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w1",
+   "unit": 1,
+   "topic_id": "present-perfect",
+   "position": 6,
+   "type": "fill_blank",
+   "prompt": "She has just ___ (finish) her homework.",
+   "blanks": [
+    [
+     "finished"
+    ]
+   ],
+   "explanation_tr": "has just + V3: finished."
+  },
+  {
+   "id": "b1-w1-g07",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w1",
+   "unit": 1,
+   "topic_id": "present-perfect-past-simple",
+   "position": 7,
+   "type": "multiple_choice",
+   "prompt": "Ece ___ her first marathon in 2022.",
+   "options": {
+    "A": "ran",
+    "B": "runs",
+    "C": "has been running",
+    "D": "has run"
+   },
+   "correct": "A",
+   "explanation_tr": "in 2022 bitmiş bir zamandır; Past Simple gerekir."
+  },
+  {
+   "id": "b1-w1-g08",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w1",
+   "unit": 1,
+   "topic_id": "present-perfect-past-simple",
+   "position": 8,
+   "type": "multiple_choice",
+   "prompt": "How many cups of coffee ___ so far today?",
+   "options": {
+    "A": "were you drinking",
+    "B": "did you drink",
+    "C": "do you drink",
+    "D": "have you drunk"
+   },
+   "correct": "D",
+   "explanation_tr": "so far today bugüne uzanır: Present Perfect."
+  },
+  {
+   "id": "b1-w1-g09",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w1",
+   "unit": 1,
+   "topic_id": "present-perfect-past-simple",
+   "position": 9,
+   "type": "multiple_choice",
+   "prompt": "I ___ sushi before, so I'm a bit nervous about trying it.",
+   "options": {
+    "A": "have never eaten",
+    "B": "didn't eat",
+    "C": "never ate",
+    "D": "don't eat"
+   },
+   "correct": "A",
+   "explanation_tr": "Yaşam deneyimi: have never + V3."
+  },
+  {
+   "id": "b1-w1-g10",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w1",
+   "unit": 1,
+   "topic_id": "present-perfect-past-simple",
+   "position": 10,
+   "type": "fill_blank",
+   "prompt": "When ___ (you / arrive) at the airport last night?",
+   "blanks": [
+    [
+     "did you arrive"
+    ]
+   ],
+   "explanation_tr": "When ve last night belirli geçmiş zaman gösterir: did you arrive."
+  },
+  {
+   "id": "b1-w1-g11",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w1",
+   "unit": 1,
+   "topic_id": "present-perfect-past-simple",
+   "position": 11,
+   "type": "fill_blank",
+   "prompt": "They ___ (not / decide) where to go yet.",
+   "blanks": [
+    [
+     "haven't decided",
+     "have not decided"
+    ]
+   ],
+   "explanation_tr": "yet Present Perfect olumsuzla kullanılır."
+  },
+  {
+   "id": "b1-w1-g12",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w1",
+   "unit": 1,
+   "topic_id": "pronouns",
+   "position": 12,
+   "type": "multiple_choice",
+   "prompt": "My brother and I cooked the whole meal by ___.",
+   "options": {
+    "A": "themselves",
+    "B": "ourselves",
+    "C": "myself",
+    "D": "us"
+   },
+   "correct": "B",
+   "explanation_tr": "My brother and I = we; dönüşlü zamiri ourselves."
+  },
+  {
+   "id": "b1-w1-g13",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w1",
+   "unit": 1,
+   "topic_id": "pronouns",
+   "position": 13,
+   "type": "multiple_choice",
+   "prompt": "Zeynep called this morning. I told ___ about the new timetable.",
+   "options": {
+    "A": "herself",
+    "B": "she",
+    "C": "hers",
+    "D": "her"
+   },
+   "correct": "D",
+   "explanation_tr": "tell fiilinden sonra nesne zamiri gelir: her."
+  },
+  {
+   "id": "b1-w1-g14",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w1",
+   "unit": 1,
+   "topic_id": "pronouns",
+   "position": 14,
+   "type": "multiple_choice",
+   "prompt": "Be careful with that knife! You might cut ___.",
+   "options": {
+    "A": "your",
+    "B": "yours",
+    "C": "you",
+    "D": "yourself"
+   },
+   "correct": "D",
+   "explanation_tr": "Özne ve nesne aynı kişi: yourself."
+  },
+  {
+   "id": "b1-w1-g15",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w1",
+   "unit": 1,
+   "topic_id": "pronouns",
+   "position": 15,
+   "type": "fill_blank",
+   "prompt": "The cat hurt ___ while it was jumping off the wall.",
+   "blanks": [
+    [
+     "itself"
+    ]
+   ],
+   "explanation_tr": "Hayvan için it kullanılmış; dönüşlü zamiri itself."
+  },
+  {
+   "id": "b1-w2-g01",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w2",
+   "unit": 2,
+   "topic_id": "relative-clauses-b1",
+   "position": 1,
+   "type": "multiple_choice",
+   "prompt": "The woman ___ teaches us chemistry used to work for NASA.",
+   "options": {
+    "A": "which",
+    "B": "who",
+    "C": "where",
+    "D": "whose"
+   },
+   "correct": "B",
+   "explanation_tr": "Nitelenen isim insan ve cümleciğin öznesi: who."
+  },
+  {
+   "id": "b1-w2-g02",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w2",
+   "unit": 2,
+   "topic_id": "relative-clauses-b1",
+   "position": 2,
+   "type": "multiple_choice",
+   "prompt": "I'm looking for a laptop ___ doesn't weigh more than one kilo.",
+   "options": {
+    "A": "which",
+    "B": "who",
+    "C": "where",
+    "D": "whose"
+   },
+   "correct": "A",
+   "explanation_tr": "Nitelenen isim nesne: which."
+  },
+  {
+   "id": "b1-w2-g03",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w2",
+   "unit": 2,
+   "topic_id": "relative-clauses-b1",
+   "position": 3,
+   "type": "multiple_choice",
+   "prompt": "The jacket ___ I bought online arrived with a broken zip.",
+   "options": {
+    "A": "that",
+    "B": "who",
+    "C": "where",
+    "D": "whose"
+   },
+   "correct": "A",
+   "explanation_tr": "Nesne için that kullanılabilir."
+  },
+  {
+   "id": "b1-w2-g04",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w2",
+   "unit": 2,
+   "topic_id": "relative-clauses-b1",
+   "position": 4,
+   "type": "fill_blank",
+   "prompt": "People ___ sleep less than six hours often have trouble concentrating.",
+   "blanks": [
+    [
+     "who",
+     "that"
+    ]
+   ],
+   "explanation_tr": "İnsanı niteleyen özne zamiri: who ya da that."
+  },
+  {
+   "id": "b1-w2-g05",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w2",
+   "unit": 2,
+   "topic_id": "gerunds-infinitives",
+   "position": 5,
+   "type": "multiple_choice",
+   "prompt": "We decided ___ the train instead of flying.",
+   "options": {
+    "A": "take",
+    "B": "to take",
+    "C": "taking",
+    "D": "to taking"
+   },
+   "correct": "B",
+   "explanation_tr": "decide + to + V1."
+  },
+  {
+   "id": "b1-w2-g06",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w2",
+   "unit": 2,
+   "topic_id": "gerunds-infinitives",
+   "position": 6,
+   "type": "multiple_choice",
+   "prompt": "Would you mind ___ the window? It's cold in here.",
+   "options": {
+    "A": "close",
+    "B": "to close",
+    "C": "closing",
+    "D": "to closing"
+   },
+   "correct": "C",
+   "explanation_tr": "mind + -ing."
+  },
+  {
+   "id": "b1-w2-g07",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w2",
+   "unit": 2,
+   "topic_id": "gerunds-infinitives",
+   "position": 7,
+   "type": "multiple_choice",
+   "prompt": "My sister is really good at ___ people laugh.",
+   "options": {
+    "A": "made",
+    "B": "to make",
+    "C": "make",
+    "D": "making"
+   },
+   "correct": "D",
+   "explanation_tr": "Edattan (at) sonra -ing gelir."
+  },
+  {
+   "id": "b1-w2-g08",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w2",
+   "unit": 2,
+   "topic_id": "gerunds-infinitives",
+   "position": 8,
+   "type": "fill_blank",
+   "prompt": "We can't afford ___ (stay) in such an expensive hotel.",
+   "blanks": [
+    [
+     "to stay"
+    ]
+   ],
+   "explanation_tr": "afford + to + V1."
+  },
+  {
+   "id": "b1-w2-g09",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w2",
+   "unit": 2,
+   "topic_id": "gerunds-infinitives",
+   "position": 9,
+   "type": "fill_blank",
+   "prompt": "You should avoid ___ (eat) heavy meals late at night.",
+   "blanks": [
+    [
+     "eating"
+    ]
+   ],
+   "explanation_tr": "avoid + -ing."
+  },
+  {
+   "id": "b1-w3-g01",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w3",
+   "unit": 2,
+   "topic_id": "relative-clauses-b1",
+   "position": 1,
+   "type": "multiple_choice",
+   "prompt": "That's the boy ___ bicycle was stolen in front of the library.",
+   "options": {
+    "A": "that",
+    "B": "whose",
+    "C": "who",
+    "D": "which"
+   },
+   "correct": "B",
+   "explanation_tr": "Bisiklet çocuğa ait; sahiplik için whose."
+  },
+  {
+   "id": "b1-w3-g02",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w3",
+   "unit": 2,
+   "topic_id": "relative-clauses-b1",
+   "position": 2,
+   "type": "multiple_choice",
+   "prompt": "The hotel ___ we stayed had no hot water for two days.",
+   "options": {
+    "A": "which",
+    "B": "whose",
+    "C": "who",
+    "D": "where"
+   },
+   "correct": "D",
+   "explanation_tr": "Cümlecikte eksik öge yok, yer bildiriliyor: where."
+  },
+  {
+   "id": "b1-w3-g03",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w3",
+   "unit": 2,
+   "topic_id": "relative-clauses-b1",
+   "position": 3,
+   "type": "multiple_choice",
+   "prompt": "The hotel ___ we booked had no hot water for two days.",
+   "options": {
+    "A": "whose",
+    "B": "where",
+    "C": "when",
+    "D": "which"
+   },
+   "correct": "D",
+   "explanation_tr": "booked fiilinin nesnesi eksik: which."
+  },
+  {
+   "id": "b1-w3-g04",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w3",
+   "unit": 2,
+   "topic_id": "relative-clauses-b1",
+   "position": 4,
+   "type": "multiple_choice",
+   "prompt": "I'll never forget the day ___ I got my exam results.",
+   "options": {
+    "A": "where",
+    "B": "which",
+    "C": "whose",
+    "D": "when"
+   },
+   "correct": "D",
+   "explanation_tr": "Zaman ismi day ve tam cümle: when."
+  },
+  {
+   "id": "b1-w3-g05",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w3",
+   "unit": 2,
+   "topic_id": "relative-clauses-b1",
+   "position": 5,
+   "type": "fill_blank",
+   "prompt": "Nobody knows the reason ___ the manager resigned.",
+   "blanks": [
+    [
+     "why"
+    ]
+   ],
+   "explanation_tr": "the reason'dan sonra why gelir."
+  },
+  {
+   "id": "b1-w3-g06",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w3",
+   "unit": 2,
+   "topic_id": "gerunds-infinitives",
+   "position": 6,
+   "type": "multiple_choice",
+   "prompt": "I used to ___ my nails, but I stopped last year.",
+   "options": {
+    "A": "bitten",
+    "B": "biting",
+    "C": "bite",
+    "D": "bit"
+   },
+   "correct": "C",
+   "explanation_tr": "used to + V1 geçmiş alışkanlık bildirir."
+  },
+  {
+   "id": "b1-w3-g07",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w3",
+   "unit": 2,
+   "topic_id": "gerunds-infinitives",
+   "position": 7,
+   "type": "multiple_choice",
+   "prompt": "Selim is used to ___ up early because he has worked in a bakery for years.",
+   "options": {
+    "A": "get",
+    "B": "getting",
+    "C": "got",
+    "D": "gets"
+   },
+   "correct": "B",
+   "explanation_tr": "be used to + -ing: alışkın olmak."
+  },
+  {
+   "id": "b1-w3-g08",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w3",
+   "unit": 2,
+   "topic_id": "gerunds-infinitives",
+   "position": 8,
+   "type": "multiple_choice",
+   "prompt": "It is dangerous ___ a motorbike without a helmet.",
+   "options": {
+    "A": "to ride",
+    "B": "riding to",
+    "C": "ride",
+    "D": "rode"
+   },
+   "correct": "A",
+   "explanation_tr": "It is + sıfat + to + V1."
+  },
+  {
+   "id": "b1-w3-g09",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w3",
+   "unit": 2,
+   "topic_id": "gerunds-infinitives",
+   "position": 9,
+   "type": "fill_blank",
+   "prompt": "Have you finished ___ (paint) the kitchen?",
+   "blanks": [
+    [
+     "painting"
+    ]
+   ],
+   "explanation_tr": "finish + -ing."
+  },
+  {
+   "id": "b1-w4-g01",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w4",
+   "unit": 3,
+   "topic_id": "passives",
+   "position": 1,
+   "type": "multiple_choice",
+   "prompt": "Every day thousands of messages ___ to the customer service team.",
+   "options": {
+    "A": "sent",
+    "B": "are sent",
+    "C": "are sending",
+    "D": "send"
+   },
+   "correct": "B",
+   "explanation_tr": "Mesajlar gönderilir; geniş zaman edilgeni are + V3."
+  },
+  {
+   "id": "b1-w4-g02",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w4",
+   "unit": 3,
+   "topic_id": "passives",
+   "position": 2,
+   "type": "multiple_choice",
+   "prompt": "The old theatre ___ by a fire in 1998.",
+   "options": {
+    "A": "is destroyed",
+    "B": "were destroyed",
+    "C": "was destroyed",
+    "D": "destroyed"
+   },
+   "correct": "C",
+   "explanation_tr": "1998 geçmiş, özne tekil: was + V3."
+  },
+  {
+   "id": "b1-w4-g03",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w4",
+   "unit": 3,
+   "topic_id": "passives",
+   "position": 3,
+   "type": "multiple_choice",
+   "prompt": "Where ___ these tomatoes ___?",
+   "options": {
+    "A": "do / grow",
+    "B": "did / grown",
+    "C": "are / grown",
+    "D": "are / growing"
+   },
+   "correct": "C",
+   "explanation_tr": "Edilgen soruda be fiili özneden önce gelir: are these tomatoes grown."
+  },
+  {
+   "id": "b1-w4-g04",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w4",
+   "unit": 3,
+   "topic_id": "passives",
+   "position": 4,
+   "type": "multiple_choice",
+   "prompt": "Which sentence is correct?",
+   "options": {
+    "A": "The windows were cleaned yesterday.",
+    "B": "The windows was cleaned yesterday.",
+    "C": "The windows were clean by yesterday.",
+    "D": "The windows cleaned yesterday."
+   },
+   "correct": "A",
+   "explanation_tr": "Çoğul özne ve geçmiş zaman edilgeni: were cleaned."
+  },
+  {
+   "id": "b1-w4-g05",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w4",
+   "unit": 3,
+   "topic_id": "passives",
+   "position": 5,
+   "type": "fill_blank",
+   "prompt": "Coffee ___ (grow) in Brazil and Colombia.",
+   "blanks": [
+    [
+     "is grown"
+    ]
+   ],
+   "explanation_tr": "Genel gerçek, tekil özne: is grown."
+  },
+  {
+   "id": "b1-w4-g06",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w4",
+   "unit": 3,
+   "topic_id": "passives",
+   "position": 6,
+   "type": "fill_blank",
+   "prompt": "The first email ___ (send) in 1971.",
+   "blanks": [
+    [
+     "was sent"
+    ]
+   ],
+   "explanation_tr": "1971 geçmiş, tekil özne: was sent."
+  },
+  {
+   "id": "b1-w5-g01",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w5",
+   "unit": 4,
+   "topic_id": "passives",
+   "position": 1,
+   "type": "multiple_choice",
+   "prompt": "The exam results ___ on the website tomorrow morning.",
+   "options": {
+    "A": "will be announced",
+    "B": "will announce",
+    "C": "have announced",
+    "D": "are announced by"
+   },
+   "correct": "A",
+   "explanation_tr": "Gelecek zaman edilgeni: will be + V3."
+  },
+  {
+   "id": "b1-w5-g02",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w5",
+   "unit": 4,
+   "topic_id": "passives",
+   "position": 2,
+   "type": "multiple_choice",
+   "prompt": "Mobile phones ___ during the test.",
+   "options": {
+    "A": "must switch off",
+    "B": "must be switched off",
+    "C": "must be switching off",
+    "D": "must switched off"
+   },
+   "correct": "B",
+   "explanation_tr": "Modal edilgen: must be + V3."
+  },
+  {
+   "id": "b1-w5-g03",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w5",
+   "unit": 4,
+   "topic_id": "passives",
+   "position": 3,
+   "type": "multiple_choice",
+   "prompt": "Three new offices ___ since the company was founded.",
+   "options": {
+    "A": "were opened",
+    "B": "have been opened",
+    "C": "have opened by",
+    "D": "are opened"
+   },
+   "correct": "B",
+   "explanation_tr": "since Present Perfect ister; edilgen: have been + V3."
+  },
+  {
+   "id": "b1-w5-g04",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w5",
+   "unit": 4,
+   "topic_id": "passives",
+   "position": 4,
+   "type": "multiple_choice",
+   "prompt": "The road ___ at the moment, so please use the other entrance.",
+   "options": {
+    "A": "has repaired",
+    "B": "repairs",
+    "C": "is being repaired",
+    "D": "is repaired"
+   },
+   "correct": "C",
+   "explanation_tr": "at the moment şimdiki zaman edilgeni: is being + V3."
+  },
+  {
+   "id": "b1-w5-g05",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w5",
+   "unit": 4,
+   "topic_id": "passives",
+   "position": 5,
+   "type": "fill_blank",
+   "prompt": "Your order has already been ___ (deliver).",
+   "blanks": [
+    [
+     "delivered"
+    ]
+   ],
+   "explanation_tr": "has been + V3: delivered."
+  },
+  {
+   "id": "b1-w5-g06",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w5",
+   "unit": 4,
+   "topic_id": "passives",
+   "position": 6,
+   "type": "fill_blank",
+   "prompt": "This medicine should ___ (keep) in the fridge.",
+   "blanks": [
+    [
+     "be kept"
+    ]
+   ],
+   "explanation_tr": "should be + V3: be kept."
+  },
+  {
+   "id": "b1-w6-g01",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w6",
+   "unit": 5,
+   "topic_id": "conditionals-0-1",
+   "position": 1,
+   "type": "multiple_choice",
+   "prompt": "If you ___ ice, it melts.",
+   "options": {
+    "A": "heated",
+    "B": "will heat",
+    "C": "would heat",
+    "D": "heat"
+   },
+   "correct": "D",
+   "explanation_tr": "Zero conditional: iki tarafta da Present Simple."
+  },
+  {
+   "id": "b1-w6-g02",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w6",
+   "unit": 5,
+   "topic_id": "conditionals-0-1",
+   "position": 2,
+   "type": "multiple_choice",
+   "prompt": "If the bus ___ late again, I will take a taxi.",
+   "options": {
+    "A": "is",
+    "B": "was",
+    "C": "will be",
+    "D": "would be"
+   },
+   "correct": "A",
+   "explanation_tr": "First conditional'da if tarafı Present Simple alır."
+  },
+  {
+   "id": "b1-w6-g03",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w6",
+   "unit": 5,
+   "topic_id": "conditionals-0-1",
+   "position": 3,
+   "type": "multiple_choice",
+   "prompt": "You won't improve your pronunciation ___ you practise speaking aloud.",
+   "options": {
+    "A": "unless",
+    "B": "if",
+    "C": "because",
+    "D": "when"
+   },
+   "correct": "A",
+   "explanation_tr": "Çalışmazsan gelişmez: unless = if not."
+  },
+  {
+   "id": "b1-w6-g04",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w6",
+   "unit": 5,
+   "topic_id": "conditionals-0-1",
+   "position": 4,
+   "type": "multiple_choice",
+   "prompt": "What will you do if you ___ the scholarship?",
+   "options": {
+    "A": "won't get",
+    "B": "didn't get",
+    "C": "don't get",
+    "D": "wouldn't get"
+   },
+   "correct": "C",
+   "explanation_tr": "if'ten sonra will kullanılmaz: don't get."
+  },
+  {
+   "id": "b1-w6-g05",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w6",
+   "unit": 5,
+   "topic_id": "conditionals-0-1",
+   "position": 5,
+   "type": "fill_blank",
+   "prompt": "If she calls, I ___ (tell) her the good news.",
+   "blanks": [
+    [
+     "will tell",
+     "'ll tell"
+    ]
+   ],
+   "explanation_tr": "Ana cümle: will + V1."
+  },
+  {
+   "id": "b1-w6-g06",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w6",
+   "unit": 5,
+   "topic_id": "conditionals-0-1",
+   "position": 6,
+   "type": "fill_blank",
+   "prompt": "Bread goes hard if you ___ (not / keep) it in a bag.",
+   "blanks": [
+    [
+     "don't keep",
+     "do not keep"
+    ]
+   ],
+   "explanation_tr": "Genel gerçek; if tarafında Present Simple olumsuz."
+  },
+  {
+   "id": "b1-w7-g01",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w7",
+   "unit": 6,
+   "topic_id": "conditional-2",
+   "position": 1,
+   "type": "multiple_choice",
+   "prompt": "If I ___ a car, I would drive you to the airport, but I don't have one.",
+   "options": {
+    "A": "would have",
+    "B": "will have",
+    "C": "have",
+    "D": "had"
+   },
+   "correct": "D",
+   "explanation_tr": "Şu anki gerçeğe aykırı durum: if + Past Simple."
+  },
+  {
+   "id": "b1-w7-g02",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w7",
+   "unit": 6,
+   "topic_id": "conditional-2",
+   "position": 2,
+   "type": "multiple_choice",
+   "prompt": "If I ___ you, I would apologise immediately.",
+   "options": {
+    "A": "would be",
+    "B": "am",
+    "C": "were",
+    "D": "will be"
+   },
+   "correct": "C",
+   "explanation_tr": "Tavsiye kalıbı: If I were you."
+  },
+  {
+   "id": "b1-w7-g03",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w7",
+   "unit": 6,
+   "topic_id": "conditional-2",
+   "position": 3,
+   "type": "multiple_choice",
+   "prompt": "What ___ if you saw a snake in your tent?",
+   "options": {
+    "A": "will you do",
+    "B": "did you do",
+    "C": "would you do",
+    "D": "do you do"
+   },
+   "correct": "C",
+   "explanation_tr": "Hayalî durumun ana cümlesi: would + V1."
+  },
+  {
+   "id": "b1-w7-g04",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w7",
+   "unit": 6,
+   "topic_id": "conditional-2",
+   "position": 4,
+   "type": "multiple_choice",
+   "prompt": "The café closes at six. If we leave now, we ___ there in time.",
+   "options": {
+    "A": "had got",
+    "B": "got",
+    "C": "would get",
+    "D": "will get"
+   },
+   "correct": "D",
+   "explanation_tr": "Mümkün bir durum: Type 1, will + V1."
+  },
+  {
+   "id": "b1-w7-g05",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w7",
+   "unit": 6,
+   "topic_id": "conditional-2",
+   "position": 5,
+   "type": "fill_blank",
+   "prompt": "If people ___ (use) less plastic, the oceans would be cleaner.",
+   "blanks": [
+    [
+     "used"
+    ]
+   ],
+   "explanation_tr": "would görüldüğüne göre Type 2: used."
+  },
+  {
+   "id": "b1-w7-g06",
+   "skill": "grammar",
+   "level": "B1",
+   "week_id": "b1-w7",
+   "unit": 6,
+   "topic_id": "conditional-2",
+   "position": 6,
+   "type": "fill_blank",
+   "prompt": "If he spoke German, he ___ (apply) for that job.",
+   "blanks": [
+    [
+     "would apply",
+     "'d apply"
+    ]
+   ],
+   "explanation_tr": "Type 2 ana cümle: would + V1."
+  },
+  {
+   "id": "b2-w1-g01",
+   "skill": "grammar",
+   "level": "B2",
+   "week_id": "b2-w1",
+   "unit": 1,
+   "topic_id": "relative-clauses-b2",
+   "position": 1,
+   "type": "multiple_choice",
+   "prompt": "In which sentence can the relative pronoun be omitted?",
+   "options": {
+    "A": "The player who scored is my cousin.",
+    "B": "The fans who arrived late missed the goal.",
+    "C": "The match that we watched lasted three hours.",
+    "D": "The club that won the cup is from İzmir."
+   },
+   "correct": "C",
+   "explanation_tr": "Zamir nesne konumundaysa düşer: we watched (the match). Diğerlerinde özne konumunda."
+  },
+  {
+   "id": "b2-w1-g02",
+   "skill": "grammar",
+   "level": "B2",
+   "week_id": "b2-w1",
+   "unit": 1,
+   "topic_id": "relative-clauses-b2",
+   "position": 2,
+   "type": "multiple_choice",
+   "prompt": "We have reached a point ___ neither team can win.",
+   "options": {
+    "A": "who",
+    "B": "whose",
+    "C": "where",
+    "D": "which"
+   },
+   "correct": "C",
+   "explanation_tr": "point, stage, situation gibi isimlerden sonra where gelir."
+  },
+  {
+   "id": "b2-w1-g03",
+   "skill": "grammar",
+   "level": "B2",
+   "week_id": "b2-w1",
+   "unit": 1,
+   "topic_id": "relative-clauses-b2",
+   "position": 3,
+   "type": "multiple_choice",
+   "prompt": "The runner ___ shoes fell apart still finished second.",
+   "options": {
+    "A": "who",
+    "B": "that",
+    "C": "whose",
+    "D": "which"
+   },
+   "correct": "C",
+   "explanation_tr": "Ayakkabılar koşucuya ait: whose."
+  },
+  {
+   "id": "b2-w1-g04",
+   "skill": "grammar",
+   "level": "B2",
+   "week_id": "b2-w1",
+   "unit": 1,
+   "topic_id": "relative-clauses-b2",
+   "position": 4,
+   "type": "multiple_choice",
+   "prompt": "The stadium ___ holds 60,000 people was built in only two years.",
+   "options": {
+    "A": "which",
+    "B": "when",
+    "C": "whose",
+    "D": "where"
+   },
+   "correct": "A",
+   "explanation_tr": "Cümleciğin öznesi eksik: which. where olamaz."
+  },
+  {
+   "id": "b2-w1-g05",
+   "skill": "grammar",
+   "level": "B2",
+   "week_id": "b2-w1",
+   "unit": 1,
+   "topic_id": "relative-clauses-b2",
+   "position": 5,
+   "type": "fill_blank",
+   "prompt": "Is there any reason ___ the final was moved to another city?",
+   "blanks": [
+    [
+     "why"
+    ]
+   ],
+   "explanation_tr": "reason'dan sonra why gelir."
+  },
+  {
+   "id": "b2-w2-g01",
+   "skill": "grammar",
+   "level": "B2",
+   "week_id": "b2-w2",
+   "unit": 2,
+   "topic_id": "relative-clauses-b2",
+   "position": 1,
+   "type": "multiple_choice",
+   "prompt": "Dr. Aydın, ___ wrote the book on memory, will speak at our school.",
+   "options": {
+    "A": "that",
+    "B": "whom",
+    "C": "which",
+    "D": "who"
+   },
+   "correct": "D",
+   "explanation_tr": "Virgüllü cümlecikte özne ve insan: who. that kullanılmaz."
+  },
+  {
+   "id": "b2-w2-g02",
+   "skill": "grammar",
+   "level": "B2",
+   "week_id": "b2-w2",
+   "unit": 2,
+   "topic_id": "relative-clauses-b2",
+   "position": 2,
+   "type": "multiple_choice",
+   "prompt": "He passed the driving test on his first try, ___ surprised his whole family.",
+   "options": {
+    "A": "what",
+    "B": "which",
+    "C": "that",
+    "D": "who"
+   },
+   "correct": "B",
+   "explanation_tr": "Önceki cümlenin tamamına gönderme: , which."
+  },
+  {
+   "id": "b2-w2-g03",
+   "skill": "grammar",
+   "level": "B2",
+   "week_id": "b2-w2",
+   "unit": 2,
+   "topic_id": "relative-clauses-b2",
+   "position": 3,
+   "type": "multiple_choice",
+   "prompt": "My sister, who lives in Berlin, is a nurse. What do we understand?",
+   "options": {
+    "A": "The speaker lives in Berlin.",
+    "B": "The speaker has several sisters.",
+    "C": "The speaker probably has one sister.",
+    "D": "The sister wants to become a nurse."
+   },
+   "correct": "C",
+   "explanation_tr": "Virgüller bilginin ek olduğunu gösterir; hangi kız kardeş sorusu yoktur."
+  },
+  {
+   "id": "b2-w2-g04",
+   "skill": "grammar",
+   "level": "B2",
+   "week_id": "b2-w2",
+   "unit": 2,
+   "topic_id": "relative-clauses-b2",
+   "position": 4,
+   "type": "multiple_choice",
+   "prompt": "This therapy, ___ many patients have tried, does not work for everyone.",
+   "options": {
+    "A": "which",
+    "B": "who",
+    "C": "that",
+    "D": "where"
+   },
+   "correct": "A",
+   "explanation_tr": "Virgüllü cümlecikte nesne: which. that kullanılmaz."
+  },
+  {
+   "id": "b2-w2-g05",
+   "skill": "grammar",
+   "level": "B2",
+   "week_id": "b2-w2",
+   "unit": 2,
+   "topic_id": "relative-clauses-b2",
+   "position": 5,
+   "type": "fill_blank",
+   "prompt": "Freud, ___ ideas are still discussed today, lived in Vienna.",
+   "blanks": [
+    [
+     "whose"
+    ]
+   ],
+   "explanation_tr": "Fikirler Freud'a ait: whose."
+  },
+  {
+   "id": "b2-w3-g01",
+   "skill": "grammar",
+   "level": "B2",
+   "week_id": "b2-w3",
+   "unit": 3,
+   "topic_id": "noun-clauses",
+   "position": 1,
+   "type": "multiple_choice",
+   "prompt": "___ the minister said yesterday made many people angry.",
+   "options": {
+    "A": "Which",
+    "B": "That",
+    "C": "Whether",
+    "D": "What"
+   },
+   "correct": "D",
+   "explanation_tr": "said fiilinin nesnesi eksik: What."
+  },
+  {
+   "id": "b2-w3-g02",
+   "skill": "grammar",
+   "level": "B2",
+   "week_id": "b2-w3",
+   "unit": 3,
+   "topic_id": "noun-clauses",
+   "position": 2,
+   "type": "multiple_choice",
+   "prompt": "It is clear ___ the new law will not solve the problem.",
+   "options": {
+    "A": "what",
+    "B": "which",
+    "C": "whose",
+    "D": "that"
+   },
+   "correct": "D",
+   "explanation_tr": "Ardından tam cümle geliyor: that."
+  },
+  {
+   "id": "b2-w3-g03",
+   "skill": "grammar",
+   "level": "B2",
+   "week_id": "b2-w3",
+   "unit": 3,
+   "topic_id": "noun-clauses",
+   "position": 3,
+   "type": "multiple_choice",
+   "prompt": "Could you tell me where ___?",
+   "options": {
+    "A": "does the nearest police station be",
+    "B": "the nearest police station is",
+    "C": "the nearest police station",
+    "D": "is the nearest police station"
+   },
+   "correct": "B",
+   "explanation_tr": "Noun clause içinde düz cümle sırası: özne + fiil."
+  },
+  {
+   "id": "b2-w3-g04",
+   "skill": "grammar",
+   "level": "B2",
+   "week_id": "b2-w3",
+   "unit": 3,
+   "topic_id": "noun-clauses",
+   "position": 4,
+   "type": "multiple_choice",
+   "prompt": "The students are still unsure how ___ for the protest.",
+   "options": {
+    "A": "preparing",
+    "B": "do they prepare",
+    "C": "they prepare to",
+    "D": "to prepare"
+   },
+   "correct": "D",
+   "explanation_tr": "Soru sözcüğü + to + V1 kısaltması."
+  },
+  {
+   "id": "b2-w3-g05",
+   "skill": "grammar",
+   "level": "B2",
+   "week_id": "b2-w3",
+   "unit": 3,
+   "topic_id": "noun-clauses",
+   "position": 5,
+   "type": "fill_blank",
+   "prompt": "I don't remember what time ___ (the meeting / start) yesterday.",
+   "blanks": [
+    [
+     "the meeting started"
+    ]
+   ],
+   "explanation_tr": "Soru düzeni kullanılmaz; yesterday geçmiş zaman ister: the meeting started."
+  },
+  {
+   "id": "b2-w4-g01",
+   "skill": "grammar",
+   "level": "B2",
+   "week_id": "b2-w4",
+   "unit": 4,
+   "topic_id": "noun-clauses",
+   "position": 1,
+   "type": "multiple_choice",
+   "prompt": "Scientists do not know ___ machines will ever have feelings.",
+   "options": {
+    "A": "what",
+    "B": "whether",
+    "C": "that if",
+    "D": "which"
+   },
+   "correct": "B",
+   "explanation_tr": "Evet-hayır sorusu: whether."
+  },
+  {
+   "id": "b2-w4-g02",
+   "skill": "grammar",
+   "level": "B2",
+   "week_id": "b2-w4",
+   "unit": 4,
+   "topic_id": "noun-clauses",
+   "position": 2,
+   "type": "multiple_choice",
+   "prompt": "___ designed this chatbot understood human psychology very well.",
+   "options": {
+    "A": "Whoever",
+    "B": "Whatever",
+    "C": "Whenever",
+    "D": "However"
+   },
+   "correct": "A",
+   "explanation_tr": "Kim tasarladıysa: Whoever."
+  },
+  {
+   "id": "b2-w4-g03",
+   "skill": "grammar",
+   "level": "B2",
+   "week_id": "b2-w4",
+   "unit": 4,
+   "topic_id": "noun-clauses",
+   "position": 3,
+   "type": "multiple_choice",
+   "prompt": "We talked about ___ robots should pay taxes.",
+   "options": {
+    "A": "if",
+    "B": "that",
+    "C": "whether",
+    "D": "what"
+   },
+   "correct": "C",
+   "explanation_tr": "Edattan (about) sonra if ve that gelmez; whether gelir."
+  },
+  {
+   "id": "b2-w4-g04",
+   "skill": "grammar",
+   "level": "B2",
+   "week_id": "b2-w4",
+   "unit": 4,
+   "topic_id": "noun-clauses",
+   "position": 4,
+   "type": "multiple_choice",
+   "prompt": "___ hard the programmers try, they cannot remove every error.",
+   "options": {
+    "A": "Whichever",
+    "B": "Whoever",
+    "C": "Whatever",
+    "D": "However"
+   },
+   "correct": "D",
+   "explanation_tr": "However + sıfat/zarf: ne kadar ... olursa olsun."
+  },
+  {
+   "id": "b2-w4-g05",
+   "skill": "grammar",
+   "level": "B2",
+   "week_id": "b2-w4",
+   "unit": 4,
+   "topic_id": "noun-clauses",
+   "position": 5,
+   "type": "fill_blank",
+   "prompt": "I wonder why ___ (the system / crash) last night.",
+   "blanks": [
+    [
+     "the system crashed"
+    ]
+   ],
+   "explanation_tr": "Noun clause düz sıra ve geçmiş zaman: the system crashed."
+  },
+  {
+   "id": "b2-w5-g01",
+   "skill": "grammar",
+   "level": "B2",
+   "week_id": "b2-w5",
+   "unit": 6,
+   "topic_id": "past-perfect",
+   "position": 1,
+   "type": "multiple_choice",
+   "prompt": "By the time the ambulance arrived, a passer-by ___ the injured man.",
+   "options": {
+    "A": "would already help",
+    "B": "already helps",
+    "C": "has already helped",
+    "D": "had already helped"
+   },
+   "correct": "D",
+   "explanation_tr": "Geçmişteki olaydan önce olan: had + V3."
+  },
+  {
+   "id": "b2-w5-g02",
+   "skill": "grammar",
+   "level": "B2",
+   "week_id": "b2-w5",
+   "unit": 6,
+   "topic_id": "past-perfect",
+   "position": 2,
+   "type": "multiple_choice",
+   "prompt": "Lale felt nervous on the plane because she ___ before.",
+   "options": {
+    "A": "was never flying",
+    "B": "had never flown",
+    "C": "never flies",
+    "D": "has never flown"
+   },
+   "correct": "B",
+   "explanation_tr": "Geçmişteki bir ana kadar olan deneyim: had never + V3."
+  },
+  {
+   "id": "b2-w5-g03",
+   "skill": "grammar",
+   "level": "B2",
+   "week_id": "b2-w5",
+   "unit": 6,
+   "topic_id": "past-perfect",
+   "position": 3,
+   "type": "multiple_choice",
+   "prompt": "When we got to the cinema, the film ___, so we missed the first scene.",
+   "options": {
+    "A": "had started",
+    "B": "starts",
+    "C": "was starting to",
+    "D": "has started"
+   },
+   "correct": "A",
+   "explanation_tr": "Film biz varmadan başlamıştı: had started."
+  },
+  {
+   "id": "b2-w5-g04",
+   "skill": "grammar",
+   "level": "B2",
+   "week_id": "b2-w5",
+   "unit": 6,
+   "topic_id": "past-perfect",
+   "position": 4,
+   "type": "fill_blank",
+   "prompt": "He couldn't pay because he ___ (leave) his wallet at home.",
+   "blanks": [
+    [
+     "had left",
+     "'d left"
+    ]
+   ],
+   "explanation_tr": "Cüzdanı evde bırakması daha önce oldu: had left."
+  },
+  {
+   "id": "b2-w5-g05",
+   "skill": "grammar",
+   "level": "B2",
+   "week_id": "b2-w5",
+   "unit": 6,
+   "topic_id": "conditionals-2-3",
+   "position": 5,
+   "type": "multiple_choice",
+   "prompt": "If the company had told the truth, customers ___ it.",
+   "options": {
+    "A": "would forgive",
+    "B": "would have forgiven",
+    "C": "will forgive",
+    "D": "had forgiven"
+   },
+   "correct": "B",
+   "explanation_tr": "Type 3 ana cümle: would have + V3."
+  },
+  {
+   "id": "b2-w5-g06",
+   "skill": "grammar",
+   "level": "B2",
+   "week_id": "b2-w5",
+   "unit": 6,
+   "topic_id": "conditionals-2-3",
+   "position": 6,
+   "type": "multiple_choice",
+   "prompt": "If I ___ about the strike, I would have taken my car.",
+   "options": {
+    "A": "had known",
+    "B": "would know",
+    "C": "have known",
+    "D": "knew"
+   },
+   "correct": "A",
+   "explanation_tr": "Type 3 if tarafı: had + V3."
+  },
+  {
+   "id": "b2-w5-g07",
+   "skill": "grammar",
+   "level": "B2",
+   "week_id": "b2-w5",
+   "unit": 6,
+   "topic_id": "conditionals-2-3",
+   "position": 7,
+   "type": "multiple_choice",
+   "prompt": "If she ___ more honest, people would trust her now.",
+   "options": {
+    "A": "had",
+    "B": "will be",
+    "C": "is",
+    "D": "were"
+   },
+   "correct": "D",
+   "explanation_tr": "now ve would trust şimdiki hayalî durumu gösterir: were."
+  },
+  {
+   "id": "b2-w5-g08",
+   "skill": "grammar",
+   "level": "B2",
+   "week_id": "b2-w5",
+   "unit": 6,
+   "topic_id": "conditionals-2-3",
+   "position": 8,
+   "type": "multiple_choice",
+   "prompt": "\"I didn't study, so I failed.\" Which sentence has the same meaning?",
+   "options": {
+    "A": "If I studied, I wouldn't fail.",
+    "B": "If I had studied, I would have failed.",
+    "C": "If I don't study, I will fail.",
+    "D": "If I had studied, I wouldn't have failed."
+   },
+   "correct": "D",
+   "explanation_tr": "Geçmişin gerçek dışı hâli Type 3 ile ve ters işaretle anlatılır."
+  },
+  {
+   "id": "b2-w5-g09",
+   "skill": "grammar",
+   "level": "B2",
+   "week_id": "b2-w5",
+   "unit": 6,
+   "topic_id": "conditionals-2-3",
+   "position": 9,
+   "type": "fill_blank",
+   "prompt": "We would have won if our captain ___ (not / be) injured.",
+   "blanks": [
+    [
+     "hadn't been",
+     "had not been"
+    ]
+   ],
+   "explanation_tr": "Type 3 if tarafı olumsuz: hadn't been."
+  },
+  {
+   "id": "b2-w6-g01",
+   "skill": "grammar",
+   "level": "B2",
+   "week_id": "b2-w6",
+   "unit": 6,
+   "topic_id": "wish-clauses",
+   "position": 1,
+   "type": "multiple_choice",
+   "prompt": "I wish I ___ how to play the piano. It looks so relaxing.",
+   "options": {
+    "A": "will know",
+    "B": "know",
+    "C": "had known",
+    "D": "knew"
+   },
+   "correct": "D",
+   "explanation_tr": "Şimdiki dilek: wish + Past Simple."
+  },
+  {
+   "id": "b2-w6-g02",
+   "skill": "grammar",
+   "level": "B2",
+   "week_id": "b2-w6",
+   "unit": 6,
+   "topic_id": "wish-clauses",
+   "position": 2,
+   "type": "multiple_choice",
+   "prompt": "Tuna wishes he ___ his old bike. Now he needs it.",
+   "options": {
+    "A": "hadn't sold",
+    "B": "didn't sell",
+    "C": "hasn't sold",
+    "D": "wouldn't sell"
+   },
+   "correct": "A",
+   "explanation_tr": "Geçmişteki pişmanlık: wish + had + V3."
+  },
+  {
+   "id": "b2-w6-g03",
+   "skill": "grammar",
+   "level": "B2",
+   "week_id": "b2-w6",
+   "unit": 6,
+   "topic_id": "wish-clauses",
+   "position": 3,
+   "type": "multiple_choice",
+   "prompt": "I wish my neighbours ___ so much noise at night!",
+   "options": {
+    "A": "hadn't make",
+    "B": "don't make",
+    "C": "wouldn't make",
+    "D": "won't make"
+   },
+   "correct": "C",
+   "explanation_tr": "Başkasının davranışından şikâyet: wish + would."
+  },
+  {
+   "id": "b2-w6-g04",
+   "skill": "grammar",
+   "level": "B2",
+   "week_id": "b2-w6",
+   "unit": 6,
+   "topic_id": "wish-clauses",
+   "position": 4,
+   "type": "multiple_choice",
+   "prompt": "If only I ___ taller! I can't reach the shelf.",
+   "options": {
+    "A": "am",
+    "B": "would be",
+    "C": "had been",
+    "D": "were"
+   },
+   "correct": "D",
+   "explanation_tr": "Şu anki durum: if only + were. Kendimiz için would kullanılmaz."
+  },
+  {
+   "id": "b2-w6-g05",
+   "skill": "grammar",
+   "level": "B2",
+   "week_id": "b2-w6",
+   "unit": 6,
+   "topic_id": "wish-clauses",
+   "position": 5,
+   "type": "fill_blank",
+   "prompt": "She regrets shouting at him. She wishes she ___ (not / shout) at him.",
+   "blanks": [
+    [
+     "hadn't shouted",
+     "had not shouted"
+    ]
+   ],
+   "explanation_tr": "Geçmişteki eylem: hadn't + V3."
+  },
+  {
+   "id": "b2-w7-g01",
+   "skill": "grammar",
+   "level": "B2",
+   "week_id": "b2-w7",
+   "topic_id": "modals-of-deduction",
+   "position": 1,
+   "type": "multiple_choice",
+   "prompt": "The lights are on and I can hear music. Somebody ___ at home.",
+   "options": {
+    "A": "must have",
+    "B": "should have been",
+    "C": "can't be",
+    "D": "must be"
+   },
+   "correct": "D",
+   "explanation_tr": "Güçlü kanıt var: must + V1."
+  },
+  {
+   "id": "b2-w7-g02",
+   "skill": "grammar",
+   "level": "B2",
+   "week_id": "b2-w7",
+   "topic_id": "modals-of-deduction",
+   "position": 2,
+   "type": "multiple_choice",
+   "prompt": "You ___ Professor Ak in the library this morning. She is in Canada this week.",
+   "options": {
+    "A": "should see",
+    "B": "must have seen",
+    "C": "can't have seen",
+    "D": "might see"
+   },
+   "correct": "C",
+   "explanation_tr": "Mümkün olmayan geçmiş: can't have + V3."
+  },
+  {
+   "id": "b2-w7-g03",
+   "skill": "grammar",
+   "level": "B2",
+   "week_id": "b2-w7",
+   "topic_id": "modals-of-deduction",
+   "position": 3,
+   "type": "multiple_choice",
+   "prompt": "I'm not sure where my notes are. I ___ them on the bus.",
+   "options": {
+    "A": "might have left",
+    "B": "can't have left",
+    "C": "should leave",
+    "D": "must leave"
+   },
+   "correct": "A",
+   "explanation_tr": "Emin değilim ifadesi olasılık gösterir: might have + V3."
+  },
+  {
+   "id": "b2-w7-g04",
+   "skill": "grammar",
+   "level": "B2",
+   "week_id": "b2-w7",
+   "topic_id": "modals-of-deduction",
+   "position": 4,
+   "type": "multiple_choice",
+   "prompt": "He ___ hungry already. He finished a huge lunch ten minutes ago.",
+   "options": {
+    "A": "can't be",
+    "B": "must have been",
+    "C": "might have been",
+    "D": "must be"
+   },
+   "correct": "A",
+   "explanation_tr": "Kanıt tersini gösteriyor: can't be."
+  },
+  {
+   "id": "b2-w7-g05",
+   "skill": "grammar",
+   "level": "B2",
+   "week_id": "b2-w7",
+   "topic_id": "modals-of-deduction",
+   "position": 5,
+   "type": "fill_blank",
+   "prompt": "The ground is wet. It must ___ (rain) during the night.",
+   "blanks": [
+    [
+     "have rained"
+    ]
+   ],
+   "explanation_tr": "Geçmişe dair güçlü çıkarım: must have + V3."
+  },
+  {
+   "id": "b2-w7-g06",
+   "skill": "grammar",
+   "level": "B2",
+   "week_id": "b2-w7",
+   "topic_id": "relative-clauses-b2",
+   "position": 6,
+   "type": "multiple_choice",
+   "prompt": "Which sentence is correct?",
+   "options": {
+    "A": "My uncle who he is a judge never talks about work.",
+    "B": "My uncle, that is a judge, never talks about work.",
+    "C": "My uncle, which is a judge, never talks about work.",
+    "D": "My uncle, who is a judge, never talks about work."
+   },
+   "correct": "D",
+   "explanation_tr": "Virgüllü cümlecikte insan için who; that kullanılmaz, özne yinelenmez."
+  },
+  {
+   "id": "b2-w7-g07",
+   "skill": "grammar",
+   "level": "B2",
+   "week_id": "b2-w7",
+   "topic_id": "noun-clauses",
+   "position": 7,
+   "type": "multiple_choice",
+   "prompt": "Nobody could explain ___.",
+   "options": {
+    "A": "why the alarm had gone off",
+    "B": "why did the alarm go off",
+    "C": "why had the alarm gone off",
+    "D": "the alarm why had gone off"
+   },
+   "correct": "A",
+   "explanation_tr": "Noun clause düz cümle sırası ister."
+  }
+ ]
+}

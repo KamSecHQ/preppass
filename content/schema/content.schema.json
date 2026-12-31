@@ -1,0 +1,1184 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "CurriculumWeekIn": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "maxLength": 80,
+          "pattern": "^[a-z0-9][a-z0-9-]*$",
+          "title": "Id",
+          "type": "string"
+        },
+        "level": {
+          "enum": [
+            "B1",
+            "B2"
+          ],
+          "title": "Level",
+          "type": "string"
+        },
+        "week": {
+          "maximum": 52,
+          "minimum": 1,
+          "title": "Week",
+          "type": "integer"
+        },
+        "unit": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Unit"
+        },
+        "unit_title": {
+          "minLength": 1,
+          "title": "Unit Title",
+          "type": "string"
+        },
+        "chapters": {
+          "default": [],
+          "items": {
+            "type": "integer"
+          },
+          "title": "Chapters",
+          "type": "array"
+        },
+        "skills": {
+          "additionalProperties": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "propertyNames": {
+            "enum": [
+              "V",
+              "G",
+              "L",
+              "R",
+              "W",
+              "S"
+            ]
+          },
+          "title": "Skills",
+          "type": "object"
+        },
+        "grammar": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Grammar",
+          "type": "array"
+        },
+        "word_formation": {
+          "default": false,
+          "title": "Word Formation",
+          "type": "boolean"
+        },
+        "target_words": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Target Words",
+          "type": "array"
+        },
+        "exercise_types": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Exercise Types",
+          "type": "array"
+        },
+        "note": {
+          "default": "",
+          "title": "Note",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "level",
+        "week",
+        "unit_title",
+        "skills"
+      ],
+      "title": "CurriculumWeekIn",
+      "type": "object"
+    },
+    "ExamGroup": {
+      "additionalProperties": false,
+      "properties": {
+        "title": {
+          "minLength": 1,
+          "title": "Title",
+          "type": "string"
+        },
+        "instructions": {
+          "default": "",
+          "title": "Instructions",
+          "type": "string"
+        },
+        "passage_id": {
+          "anyOf": [
+            {
+              "maxLength": 80,
+              "pattern": "^[a-z0-9][a-z0-9-]*$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Passage Id"
+        },
+        "question_ids": {
+          "items": {
+            "maxLength": 80,
+            "pattern": "^[a-z0-9][a-z0-9-]*$",
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Question Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "title",
+        "question_ids"
+      ],
+      "title": "ExamGroup",
+      "type": "object"
+    },
+    "ExamIn": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "maxLength": 80,
+          "pattern": "^[a-z0-9][a-z0-9-]*$",
+          "title": "Id",
+          "type": "string"
+        },
+        "title": {
+          "minLength": 1,
+          "title": "Title",
+          "type": "string"
+        },
+        "description_tr": {
+          "default": "",
+          "title": "Description Tr",
+          "type": "string"
+        },
+        "sections": {
+          "items": {
+            "$ref": "#/$defs/ExamSection"
+          },
+          "minItems": 1,
+          "title": "Sections",
+          "type": "array"
+        },
+        "is_sample": {
+          "default": false,
+          "title": "Is Sample",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "sections"
+      ],
+      "title": "ExamIn",
+      "type": "object"
+    },
+    "ExamSection": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "maxLength": 80,
+          "pattern": "^[a-z0-9][a-z0-9-]*$",
+          "title": "Id",
+          "type": "string"
+        },
+        "title": {
+          "minLength": 1,
+          "title": "Title",
+          "type": "string"
+        },
+        "minutes": {
+          "minimum": 1,
+          "title": "Minutes",
+          "type": "integer"
+        },
+        "kind": {
+          "enum": [
+            "questions",
+            "writing"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "groups": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/ExamGroup"
+          },
+          "title": "Groups",
+          "type": "array"
+        },
+        "writing_task_ids": {
+          "default": [],
+          "items": {
+            "maxLength": 80,
+            "pattern": "^[a-z0-9][a-z0-9-]*$",
+            "type": "string"
+          },
+          "title": "Writing Task Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "minutes",
+        "kind"
+      ],
+      "title": "ExamSection",
+      "type": "object"
+    },
+    "GrammarTopicIn": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "maxLength": 80,
+          "pattern": "^[a-z0-9][a-z0-9-]*$",
+          "title": "Id",
+          "type": "string"
+        },
+        "level": {
+          "enum": [
+            "B1",
+            "B2"
+          ],
+          "title": "Level",
+          "type": "string"
+        },
+        "title": {
+          "minLength": 1,
+          "title": "Title",
+          "type": "string"
+        },
+        "title_tr": {
+          "minLength": 1,
+          "title": "Title Tr",
+          "type": "string"
+        },
+        "summary_tr": {
+          "minLength": 1,
+          "title": "Summary Tr",
+          "type": "string"
+        },
+        "sections": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/LessonSection"
+          },
+          "title": "Sections",
+          "type": "array"
+        },
+        "week_ids": {
+          "default": [],
+          "items": {
+            "maxLength": 80,
+            "pattern": "^[a-z0-9][a-z0-9-]*$",
+            "type": "string"
+          },
+          "title": "Week Ids",
+          "type": "array"
+        },
+        "position": {
+          "default": 0,
+          "title": "Position",
+          "type": "integer"
+        },
+        "is_sample": {
+          "default": false,
+          "title": "Is Sample",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "id",
+        "level",
+        "title",
+        "title_tr",
+        "summary_tr"
+      ],
+      "title": "GrammarTopicIn",
+      "type": "object"
+    },
+    "LessonSection": {
+      "additionalProperties": false,
+      "properties": {
+        "heading": {
+          "minLength": 1,
+          "title": "Heading",
+          "type": "string"
+        },
+        "text_tr": {
+          "minLength": 1,
+          "title": "Text Tr",
+          "type": "string"
+        },
+        "examples": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Examples",
+          "type": "array"
+        }
+      },
+      "required": [
+        "heading",
+        "text_tr"
+      ],
+      "title": "LessonSection",
+      "type": "object"
+    },
+    "PassageIn": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "maxLength": 80,
+          "pattern": "^[a-z0-9][a-z0-9-]*$",
+          "title": "Id",
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "reading",
+            "cloze",
+            "listening"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "title": {
+          "minLength": 1,
+          "title": "Title",
+          "type": "string"
+        },
+        "text": {
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        },
+        "level": {
+          "enum": [
+            "B1",
+            "B2",
+            "EXAM"
+          ],
+          "title": "Level",
+          "type": "string"
+        },
+        "week_id": {
+          "anyOf": [
+            {
+              "maxLength": 80,
+              "pattern": "^[a-z0-9][a-z0-9-]*$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Week Id"
+        },
+        "format": {
+          "anyOf": [
+            {
+              "enum": [
+                "while_listening",
+                "note_taking"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Format"
+        },
+        "note_headings": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Note Headings",
+          "type": "array"
+        },
+        "exam_only": {
+          "default": false,
+          "title": "Exam Only",
+          "type": "boolean"
+        },
+        "is_sample": {
+          "default": false,
+          "title": "Is Sample",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "id",
+        "kind",
+        "title",
+        "text",
+        "level"
+      ],
+      "title": "PassageIn",
+      "type": "object"
+    },
+    "QuestionIn": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "maxLength": 80,
+          "pattern": "^[a-z0-9][a-z0-9-]*$",
+          "title": "Id",
+          "type": "string"
+        },
+        "skill": {
+          "enum": [
+            "vocabulary",
+            "grammar",
+            "cloze",
+            "restatement",
+            "reading",
+            "listening"
+          ],
+          "title": "Skill",
+          "type": "string"
+        },
+        "subskill": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Subskill"
+        },
+        "type": {
+          "enum": [
+            "multiple_choice",
+            "fill_blank"
+          ],
+          "title": "Type",
+          "type": "string"
+        },
+        "prompt": {
+          "minLength": 1,
+          "title": "Prompt",
+          "type": "string"
+        },
+        "options": {
+          "anyOf": [
+            {
+              "additionalProperties": {
+                "minLength": 1,
+                "type": "string"
+              },
+              "propertyNames": {
+                "enum": [
+                  "A",
+                  "B",
+                  "C",
+                  "D",
+                  "E"
+                ]
+              },
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Options"
+        },
+        "correct": {
+          "anyOf": [
+            {
+              "enum": [
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Correct"
+        },
+        "blanks": {
+          "anyOf": [
+            {
+              "items": {
+                "items": {
+                  "minLength": 1,
+                  "type": "string"
+                },
+                "minItems": 1,
+                "type": "array"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Her boşluk için kabul edilen yanıtlar, soldan sağa",
+          "title": "Blanks"
+        },
+        "explanation_tr": {
+          "minLength": 1,
+          "title": "Explanation Tr",
+          "type": "string"
+        },
+        "level": {
+          "enum": [
+            "B1",
+            "B2",
+            "EXAM"
+          ],
+          "title": "Level",
+          "type": "string"
+        },
+        "week_id": {
+          "anyOf": [
+            {
+              "maxLength": 80,
+              "pattern": "^[a-z0-9][a-z0-9-]*$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Week Id"
+        },
+        "unit": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Unit"
+        },
+        "topic_id": {
+          "anyOf": [
+            {
+              "maxLength": 80,
+              "pattern": "^[a-z0-9][a-z0-9-]*$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Topic Id"
+        },
+        "passage_id": {
+          "anyOf": [
+            {
+              "maxLength": 80,
+              "pattern": "^[a-z0-9][a-z0-9-]*$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Passage Id"
+        },
+        "position": {
+          "default": 0,
+          "title": "Position",
+          "type": "integer"
+        },
+        "exam_only": {
+          "default": false,
+          "title": "Exam Only",
+          "type": "boolean"
+        },
+        "is_sample": {
+          "default": false,
+          "title": "Is Sample",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "id",
+        "skill",
+        "type",
+        "prompt",
+        "explanation_tr",
+        "level"
+      ],
+      "title": "QuestionIn",
+      "type": "object"
+    },
+    "RubricCriterion": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "maxLength": 80,
+          "pattern": "^[a-z0-9][a-z0-9-]*$",
+          "title": "Id",
+          "type": "string"
+        },
+        "title": {
+          "minLength": 1,
+          "title": "Title",
+          "type": "string"
+        },
+        "description_tr": {
+          "minLength": 1,
+          "title": "Description Tr",
+          "type": "string"
+        },
+        "max_points": {
+          "default": 5,
+          "minimum": 1,
+          "title": "Max Points",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "description_tr"
+      ],
+      "title": "RubricCriterion",
+      "type": "object"
+    },
+    "SpeakingCardIn": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "maxLength": 80,
+          "pattern": "^[a-z0-9][a-z0-9-]*$",
+          "title": "Id",
+          "type": "string"
+        },
+        "theme": {
+          "minLength": 1,
+          "title": "Theme",
+          "type": "string"
+        },
+        "prompt": {
+          "minLength": 1,
+          "title": "Prompt",
+          "type": "string"
+        },
+        "follow_ups": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Follow Ups",
+          "type": "array"
+        },
+        "target_words": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Target Words",
+          "type": "array"
+        },
+        "level": {
+          "enum": [
+            "B1",
+            "B2",
+            "EXAM"
+          ],
+          "title": "Level",
+          "type": "string"
+        },
+        "week_id": {
+          "anyOf": [
+            {
+              "maxLength": 80,
+              "pattern": "^[a-z0-9][a-z0-9-]*$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Week Id"
+        },
+        "unit": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Unit"
+        },
+        "prep_seconds": {
+          "default": 30,
+          "title": "Prep Seconds",
+          "type": "integer"
+        },
+        "speak_seconds_min": {
+          "default": 120,
+          "title": "Speak Seconds Min",
+          "type": "integer"
+        },
+        "speak_seconds_max": {
+          "default": 180,
+          "title": "Speak Seconds Max",
+          "type": "integer"
+        },
+        "is_sample": {
+          "default": false,
+          "title": "Is Sample",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "id",
+        "theme",
+        "prompt",
+        "level"
+      ],
+      "title": "SpeakingCardIn",
+      "type": "object"
+    },
+    "WordFormIn": {
+      "additionalProperties": false,
+      "properties": {
+        "form": {
+          "minLength": 1,
+          "title": "Form",
+          "type": "string"
+        },
+        "pos": {
+          "minLength": 1,
+          "title": "Pos",
+          "type": "string"
+        }
+      },
+      "required": [
+        "form",
+        "pos"
+      ],
+      "title": "WordFormIn",
+      "type": "object"
+    },
+    "WordIn": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "maxLength": 80,
+          "pattern": "^[a-z0-9][a-z0-9-]*$",
+          "title": "Id",
+          "type": "string"
+        },
+        "term": {
+          "minLength": 1,
+          "title": "Term",
+          "type": "string"
+        },
+        "pos": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "title": "Pos",
+          "type": "array"
+        },
+        "definition_en": {
+          "minLength": 1,
+          "title": "Definition En",
+          "type": "string"
+        },
+        "meaning_tr": {
+          "minLength": 1,
+          "title": "Meaning Tr",
+          "type": "string"
+        },
+        "synonyms": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Synonyms",
+          "type": "array"
+        },
+        "antonyms": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Antonyms",
+          "type": "array"
+        },
+        "word_forms": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/WordFormIn"
+          },
+          "title": "Word Forms",
+          "type": "array"
+        },
+        "collocations": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Collocations",
+          "type": "array"
+        },
+        "examples": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Examples",
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "term",
+        "pos",
+        "definition_en",
+        "meaning_tr"
+      ],
+      "title": "WordIn",
+      "type": "object"
+    },
+    "WordListIn": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "maxLength": 80,
+          "pattern": "^[a-z0-9][a-z0-9-]*$",
+          "title": "Id",
+          "type": "string"
+        },
+        "title": {
+          "minLength": 1,
+          "title": "Title",
+          "type": "string"
+        },
+        "level": {
+          "enum": [
+            "B1",
+            "B2"
+          ],
+          "title": "Level",
+          "type": "string"
+        },
+        "week_id": {
+          "anyOf": [
+            {
+              "maxLength": 80,
+              "pattern": "^[a-z0-9][a-z0-9-]*$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Week Id"
+        },
+        "unit": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Unit"
+        },
+        "unit_title": {
+          "minLength": 1,
+          "title": "Unit Title",
+          "type": "string"
+        },
+        "chapter": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Chapter"
+        },
+        "chapter_title": {
+          "default": "",
+          "title": "Chapter Title",
+          "type": "string"
+        },
+        "is_sample": {
+          "default": false,
+          "title": "Is Sample",
+          "type": "boolean"
+        },
+        "words": {
+          "items": {
+            "$ref": "#/$defs/WordIn"
+          },
+          "title": "Words",
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "level",
+        "unit_title",
+        "words"
+      ],
+      "title": "WordListIn",
+      "type": "object"
+    },
+    "WritingTaskIn": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "maxLength": 80,
+          "pattern": "^[a-z0-9][a-z0-9-]*$",
+          "title": "Id",
+          "type": "string"
+        },
+        "title": {
+          "minLength": 1,
+          "title": "Title",
+          "type": "string"
+        },
+        "prompt": {
+          "minLength": 1,
+          "title": "Prompt",
+          "type": "string"
+        },
+        "kind": {
+          "default": "essay",
+          "minLength": 1,
+          "title": "Kind",
+          "type": "string"
+        },
+        "level": {
+          "enum": [
+            "B1",
+            "B2",
+            "EXAM"
+          ],
+          "title": "Level",
+          "type": "string"
+        },
+        "week_id": {
+          "anyOf": [
+            {
+              "maxLength": 80,
+              "pattern": "^[a-z0-9][a-z0-9-]*$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Week Id"
+        },
+        "unit": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Unit"
+        },
+        "duration_minutes": {
+          "default": 70,
+          "title": "Duration Minutes",
+          "type": "integer"
+        },
+        "min_words": {
+          "default": 300,
+          "title": "Min Words",
+          "type": "integer"
+        },
+        "max_words": {
+          "default": 350,
+          "title": "Max Words",
+          "type": "integer"
+        },
+        "rubric": {
+          "items": {
+            "$ref": "#/$defs/RubricCriterion"
+          },
+          "title": "Rubric",
+          "type": "array"
+        },
+        "is_sample": {
+          "default": false,
+          "title": "Is Sample",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "prompt",
+        "level",
+        "rubric"
+      ],
+      "title": "WritingTaskIn",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "$Schema"
+    },
+    "schema_version": {
+      "const": 1,
+      "title": "Schema Version",
+      "type": "integer"
+    },
+    "source": {
+      "default": "",
+      "title": "Source",
+      "type": "string"
+    },
+    "curriculum": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/CurriculumWeekIn"
+      },
+      "title": "Curriculum",
+      "type": "array"
+    },
+    "grammar_topics": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/GrammarTopicIn"
+      },
+      "title": "Grammar Topics",
+      "type": "array"
+    },
+    "passages": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/PassageIn"
+      },
+      "title": "Passages",
+      "type": "array"
+    },
+    "questions": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/QuestionIn"
+      },
+      "title": "Questions",
+      "type": "array"
+    },
+    "word_lists": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/WordListIn"
+      },
+      "title": "Word Lists",
+      "type": "array"
+    },
+    "writing_tasks": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/WritingTaskIn"
+      },
+      "title": "Writing Tasks",
+      "type": "array"
+    },
+    "speaking_cards": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/SpeakingCardIn"
+      },
+      "title": "Speaking Cards",
+      "type": "array"
+    },
+    "exams": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/ExamIn"
+      },
+      "title": "Exams",
+      "type": "array"
+    }
+  },
+  "required": [
+    "schema_version"
+  ],
+  "title": "PrepPass içerik paketi",
+  "type": "object"
+}

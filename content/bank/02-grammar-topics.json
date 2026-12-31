@@ -1,0 +1,497 @@
+{
+ "schema_version": 1,
+ "source": "PrepPass özgün",
+ "grammar_topics": [
+  {
+   "id": "present-perfect",
+   "level": "B1",
+   "title": "Present Perfect",
+   "title_tr": "Yakın geçmiş ve süregelen durumlar",
+   "summary_tr": "Geçmişte başlayıp bugünle bağı süren ya da zamanı belirtilmeyen olayları anlatır.",
+   "week_ids": [
+    "b1-w1"
+   ],
+   "position": 1,
+   "sections": [
+    {
+     "heading": "Yapı",
+     "text_tr": "have / has + fiilin üçüncü hâli (V3). Zamanın ne olduğu değil, sonucun bugüne etkisi önemlidir.",
+     "examples": [
+      "I have lost my student card, so I can't enter the library.",
+      "She hasn't replied to my email yet."
+     ]
+    },
+    {
+     "heading": "already, just, yet",
+     "text_tr": "already: beklenenden önce bitti. just: az önce oldu. yet: soru ve olumsuzda, cümle sonunda kullanılır.",
+     "examples": [
+      "We have just finished the quiz.",
+      "Have you chosen a topic yet?"
+     ]
+    },
+    {
+     "heading": "since ve for",
+     "text_tr": "since başlangıç noktası, for süre belirtir.",
+     "examples": [
+      "He has lived in Beşiktaş since 2023.",
+      "He has lived in Beşiktaş for three years."
+     ]
+    },
+    {
+     "heading": "been ve gone",
+     "text_tr": "been: gidip dönmüş. gone: gitmiş, hâlâ orada.",
+     "examples": [
+      "Selin has been to Rome twice.",
+      "Selin isn't here. She has gone to the bank."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "present-perfect-past-simple",
+   "level": "B1",
+   "title": "Present Perfect vs. Past Simple",
+   "title_tr": "İki zamanı ayırt etme",
+   "summary_tr": "Zaman belliyse Past Simple, zaman belirsizse ya da etki sürüyorsa Present Perfect.",
+   "week_ids": [
+    "b1-w1"
+   ],
+   "position": 2,
+   "sections": [
+    {
+     "heading": "Past Simple",
+     "text_tr": "yesterday, last week, in 2022, ago gibi bitmiş bir zaman varsa V2 kullanılır.",
+     "examples": [
+      "I visited Ankara last weekend.",
+      "They moved here two years ago."
+     ]
+    },
+    {
+     "heading": "Present Perfect",
+     "text_tr": "ever, never, so far, this week gibi bugüne uzanan ifadelerle kullanılır.",
+     "examples": [
+      "I have never visited Ankara.",
+      "We have learned eighty words so far."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pronouns",
+   "level": "B1",
+   "title": "Subject, Object and Reflexive Pronouns",
+   "title_tr": "Zamirler",
+   "summary_tr": "Özne, nesne ve dönüşlü zamirlerin cümledeki yeri.",
+   "week_ids": [
+    "b1-w1"
+   ],
+   "position": 3,
+   "sections": [
+    {
+     "heading": "Özne ve nesne",
+     "text_tr": "Özne zamiri fiilden önce, nesne zamiri fiilden ya da edattan sonra gelir.",
+     "examples": [
+      "They invited us.",
+      "Give the notes to her."
+     ]
+    },
+    {
+     "heading": "Dönüşlü zamirler",
+     "text_tr": "Eylemi yapan ile etkilenen aynıysa myself, yourself, himself... kullanılır. by + reflexive: tek başına.",
+     "examples": [
+      "He taught himself to code.",
+      "I prefer studying by myself."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "relative-clauses-b1",
+   "level": "B1",
+   "title": "Relative Clauses",
+   "title_tr": "Sıfat cümlecikleri",
+   "summary_tr": "Bir ismi niteleyen cümleciği doğru zamirle bağlama.",
+   "week_ids": [
+    "b1-w2",
+    "b1-w3"
+   ],
+   "position": 4,
+   "sections": [
+    {
+     "heading": "who, which, that",
+     "text_tr": "İnsan için who, nesne için which. Tanımlayan cümlecikte ikisinin yerine that kullanılabilir.",
+     "examples": [
+      "The student who sits next to me is from İzmir.",
+      "The app that I downloaded is free."
+     ]
+    },
+    {
+     "heading": "whose, where, when, why",
+     "text_tr": "whose sahiplik, where yer, when zaman, why neden bildirir.",
+     "examples": [
+      "I met a girl whose father is a pilot.",
+      "This is the café where we study."
+     ]
+    },
+    {
+     "heading": "which mi, where mi?",
+     "text_tr": "Cümlecikte özne ya da nesne eksikse which, eksik yoksa where kullanılır.",
+     "examples": [
+      "The city which I love most is İstanbul.",
+      "The city where I grew up is small."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gerunds-infinitives",
+   "level": "B1",
+   "title": "Gerunds and Infinitives",
+   "title_tr": "-ing ve to + fiil",
+   "summary_tr": "Fiilden, sıfattan ya da edattan sonra hangi biçimin geleceği.",
+   "week_ids": [
+    "b1-w2",
+    "b1-w3"
+   ],
+   "position": 5,
+   "sections": [
+    {
+     "heading": "Gerund",
+     "text_tr": "enjoy, avoid, finish, suggest, can't help gibi fiillerden ve tüm edatlardan sonra -ing gelir.",
+     "examples": [
+      "She avoids speaking in public.",
+      "I'm interested in learning Korean."
+     ]
+    },
+    {
+     "heading": "Infinitive",
+     "text_tr": "decide, want, hope, agree, afford gibi fiillerden ve çoğu sıfattan sonra to + V1 gelir.",
+     "examples": [
+      "They decided to stay.",
+      "It is hard to concentrate here."
+     ]
+    },
+    {
+     "heading": "used to",
+     "text_tr": "used to + V1 geçmiş alışkanlık, be used to + -ing alışkın olma bildirir.",
+     "examples": [
+      "I used to live in Bursa.",
+      "I am used to living alone."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "passives",
+   "level": "B1",
+   "title": "Passive Voice",
+   "title_tr": "Edilgen çatı",
+   "summary_tr": "İşi yapan değil, işten etkilenen öne çıkar.",
+   "week_ids": [
+    "b1-w4",
+    "b1-w5"
+   ],
+   "position": 6,
+   "sections": [
+    {
+     "heading": "Yapı",
+     "text_tr": "be + V3. Zamanı be fiili taşır.",
+     "examples": [
+      "The forms are checked every Monday.",
+      "The bridge was built in 1973."
+     ]
+    },
+    {
+     "heading": "Diğer zamanlar",
+     "text_tr": "Perfect: has/have been + V3. Gelecek: will be + V3. Modal: modal + be + V3.",
+     "examples": [
+      "Two flights have been cancelled.",
+      "The results will be announced tomorrow.",
+      "Phones must be turned off."
+     ]
+    },
+    {
+     "heading": "by",
+     "text_tr": "İşi yapan önemliyse by ile eklenir, bilinmiyorsa söylenmez.",
+     "examples": [
+      "The app was designed by two students.",
+      "My bag was stolen."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "conditionals-0-1",
+   "level": "B1",
+   "title": "Zero and First Conditional",
+   "title_tr": "Genel gerçekler ve olası durumlar",
+   "summary_tr": "Her zaman doğru olan ile gelecekte olabilecek durumları ayırma.",
+   "week_ids": [
+    "b1-w6"
+   ],
+   "position": 7,
+   "sections": [
+    {
+     "heading": "Zero Conditional",
+     "text_tr": "If + Present Simple, Present Simple. Genel gerçekler için.",
+     "examples": [
+      "If you mix blue and yellow, you get green."
+     ]
+    },
+    {
+     "heading": "First Conditional",
+     "text_tr": "If + Present Simple, will + V1. if'ten sonra will gelmez.",
+     "examples": [
+      "If it rains, we will cancel the picnic."
+     ]
+    },
+    {
+     "heading": "unless",
+     "text_tr": "unless = if not. Yanındaki fiil olumlu olur.",
+     "examples": [
+      "You won't pass unless you revise."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "conditional-2",
+   "level": "B1",
+   "title": "Second Conditional",
+   "title_tr": "Hayalî durumlar",
+   "summary_tr": "Şu an gerçek olmayan durumlar ve sonuçları.",
+   "week_ids": [
+    "b1-w7"
+   ],
+   "position": 8,
+   "sections": [
+    {
+     "heading": "Yapı",
+     "text_tr": "If + Past Simple, would + V1. be fiili için were tercih edilir.",
+     "examples": [
+      "If I had a garden, I would grow tomatoes.",
+      "If the flat were cheaper, we would rent it."
+     ]
+    },
+    {
+     "heading": "Type 1 mi, Type 2 mi?",
+     "text_tr": "Gerçekleşmesi mümkünse Type 1, hayalî ya da gerçeğe aykırıysa Type 2.",
+     "examples": [
+      "If I find your keys, I will call you.",
+      "If I found a treasure, I would travel the world."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "relative-clauses-b2",
+   "level": "B2",
+   "title": "Defining and Non-defining Relative Clauses",
+   "title_tr": "İleri sıfat cümlecikleri",
+   "summary_tr": "Virgülün anlamı nasıl değiştirdiği ve zamirin ne zaman düştüğü.",
+   "week_ids": [
+    "b2-w1",
+    "b2-w2",
+    "b2-w7"
+   ],
+   "position": 9,
+   "sections": [
+    {
+     "heading": "Zamiri düşürme",
+     "text_tr": "Zamir cümleciğin nesnesiyse düşebilir, öznesiyse düşemez.",
+     "examples": [
+      "The match (that) we watched was boring.",
+      "The player who scored is only 17."
+     ]
+    },
+    {
+     "heading": "Non-defining",
+     "text_tr": "Ek bilgi verir, virgülle ayrılır; that kullanılmaz ve zamir düşmez.",
+     "examples": [
+      "Our coach, who retired last year, still visits us."
+     ]
+    },
+    {
+     "heading": "Yorum bildiren which",
+     "text_tr": "which önceki cümlenin tamamına gönderme yapabilir.",
+     "examples": [
+      "He forgot the tickets, which made everyone angry."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "noun-clauses",
+   "level": "B2",
+   "title": "Noun Clauses",
+   "title_tr": "İsim cümlecikleri",
+   "summary_tr": "Cümlenin öznesi ya da nesnesi olan cümlecikler.",
+   "week_ids": [
+    "b2-w3",
+    "b2-w4",
+    "b2-w7"
+   ],
+   "position": 10,
+   "sections": [
+    {
+     "heading": "that ve what",
+     "text_tr": "that'ten sonra tam cümle gelir. what eksik özne ya da nesnenin yerini tutar.",
+     "examples": [
+      "I believe that privacy matters.",
+      "What he said surprised me."
+     ]
+    },
+    {
+     "heading": "Soru sözcükleri",
+     "text_tr": "Cümlecikte soru düzeni değil, düz cümle düzeni kullanılır.",
+     "examples": [
+      "I don't know where she lives.",
+      "Can you tell me what time it is?"
+     ]
+    },
+    {
+     "heading": "whether / if",
+     "text_tr": "Evet-hayır soruları whether ya da if ile bağlanır. Edattan sonra ve or not ile whether gelir.",
+     "examples": [
+      "We discussed whether we should protest."
+     ]
+    },
+    {
+     "heading": "-ever sözcükleri",
+     "text_tr": "whoever: kim olursa, whatever: ne olursa, however: nasıl olursa.",
+     "examples": [
+      "Whoever arrives first can choose a seat."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "past-perfect",
+   "level": "B2",
+   "title": "Past Perfect",
+   "title_tr": "Geçmişten önceki geçmiş",
+   "summary_tr": "Geçmişteki iki olaydan önce olanı gösterir.",
+   "week_ids": [
+    "b2-w5",
+    "b2-w7"
+   ],
+   "position": 11,
+   "sections": [
+    {
+     "heading": "Yapı",
+     "text_tr": "had + V3. Diğer olay genellikle Past Simple ile verilir.",
+     "examples": [
+      "When we arrived, the lecture had already started."
+     ]
+    },
+    {
+     "heading": "before, after, by the time",
+     "text_tr": "Önce olan olay Past Perfect, sonra olan Past Simple alır.",
+     "examples": [
+      "By the time the police came, the thief had escaped."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "conditionals-2-3",
+   "level": "B2",
+   "title": "Second and Third Conditional",
+   "title_tr": "Gerçek dışı şimdi ve geçmiş",
+   "summary_tr": "Bugüne dair hayal ile geçmişe dair pişmanlık ya da varsayım.",
+   "week_ids": [
+    "b2-w5",
+    "b2-w7"
+   ],
+   "position": 12,
+   "sections": [
+    {
+     "heading": "Third Conditional",
+     "text_tr": "If + had + V3, would have + V3. Geçmiş değiştirilemez.",
+     "examples": [
+      "If they had checked the data, they would have found the error."
+     ]
+    },
+    {
+     "heading": "Karşılaştırma",
+     "text_tr": "Type 2 şimdiye, Type 3 geçmişe aittir.",
+     "examples": [
+      "If I had her number, I would call her.",
+      "If I had had her number, I would have called her."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wish-clauses",
+   "level": "B2",
+   "title": "Wish Clauses and If Only",
+   "title_tr": "Dilek ve pişmanlık",
+   "summary_tr": "wish sonrası fiil bir zaman geriye gider.",
+   "week_ids": [
+    "b2-w6",
+    "b2-w7"
+   ],
+   "position": 13,
+   "sections": [
+    {
+     "heading": "Şimdiki zaman",
+     "text_tr": "wish + Past Simple: şu anki durum farklı olsun.",
+     "examples": [
+      "I wish I spoke Spanish."
+     ]
+    },
+    {
+     "heading": "Geçmiş",
+     "text_tr": "wish + had + V3: geçmişteki bir olaya pişmanlık.",
+     "examples": [
+      "She wishes she had taken the job."
+     ]
+    },
+    {
+     "heading": "would",
+     "text_tr": "Başkasının davranışından şikâyet. Kendimiz için kullanılmaz; durum fiilleriyle kullanılmaz.",
+     "examples": [
+      "I wish you would listen to me."
+     ]
+    },
+    {
+     "heading": "if only",
+     "text_tr": "wish ile aynı yapıyı alır, duygu daha güçlüdür.",
+     "examples": [
+      "If only we had more time!"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "modals-of-deduction",
+   "level": "B2",
+   "title": "Modals of Deduction",
+   "title_tr": "Çıkarım kipleri",
+   "summary_tr": "Kanıta dayanarak ne kadar emin olduğumuzu gösterir.",
+   "week_ids": [
+    "b2-w7"
+   ],
+   "position": 14,
+   "sections": [
+    {
+     "heading": "Şimdiki zaman",
+     "text_tr": "must + V1: neredeyse eminim. might/could + V1: olabilir. can't + V1: olamaz.",
+     "examples": [
+      "She must be tired; she worked all night.",
+      "He can't be at home; the lights are off."
+     ]
+    },
+    {
+     "heading": "Geçmiş",
+     "text_tr": "must have + V3, might have + V3, can't have + V3.",
+     "examples": [
+      "They must have left early.",
+      "You can't have seen Ali; he is abroad."
+     ]
+    }
+   ]
+  }
+ ]
+}

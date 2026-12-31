@@ -1,0 +1,101 @@
+{
+ "schema_version": 1,
+ "source": "PrepPass özgün",
+ "questions": [
+  {
+   "id": "b2-w4-r01",
+   "skill": "restatement",
+   "subskill": "restatement",
+   "level": "B2",
+   "week_id": "b2-w4",
+   "unit": 4,
+   "position": 1,
+   "type": "multiple_choice",
+   "prompt": "Although the software is expensive, many schools prefer it because it saves teachers time.",
+   "options": {
+    "A": "Many schools choose the software despite its high price, as it reduces the time teachers spend.",
+    "B": "The software is expensive because it was designed to save teachers time.",
+    "C": "Teachers prefer cheap software even if it takes more time to use.",
+    "D": "Many schools cannot buy the software because it is too expensive for teachers."
+   },
+   "correct": "A",
+   "explanation_tr": "Karşıtlık (although → despite) ve neden (because → as) korunmalı."
+  },
+  {
+   "id": "b2-w4-r02",
+   "skill": "restatement",
+   "subskill": "restatement",
+   "level": "B2",
+   "week_id": "b2-w4",
+   "unit": 4,
+   "position": 2,
+   "type": "multiple_choice",
+   "prompt": "Hardly anyone in the team expected the robot to complete the task so quickly.",
+   "options": {
+    "A": "Some team members believed the robot would never complete the task.",
+    "B": "Almost nobody in the team thought the robot would finish the task that fast.",
+    "C": "Everyone in the team knew that the robot would work very quickly.",
+    "D": "The team hardly completed the task, although the robot was quick."
+   },
+   "correct": "B",
+   "explanation_tr": "hardly anyone = almost nobody. Hız beklentisi de korunmalı."
+  },
+  {
+   "id": "b2-w4-r03",
+   "skill": "restatement",
+   "subskill": "restatement",
+   "level": "B2",
+   "week_id": "b2-w4",
+   "unit": 4,
+   "position": 3,
+   "type": "multiple_choice",
+   "prompt": "Unless the data is checked by a human, the results should not be published.",
+   "options": {
+    "A": "The results should be published only if a person has checked the data.",
+    "B": "If a human checks the data, the results cannot be published.",
+    "C": "The results should be published before the data is checked by a human.",
+    "D": "The data does not need a human check if the results are published."
+   },
+   "correct": "A",
+   "explanation_tr": "unless = if not; olumlu karşılığı only if ile verilir."
+  },
+  {
+   "id": "b2-w4-r04",
+   "skill": "restatement",
+   "subskill": "restatement",
+   "level": "B2",
+   "week_id": "b2-w4",
+   "unit": 4,
+   "position": 4,
+   "type": "multiple_choice",
+   "prompt": "She would have accepted the offer if the salary had been higher.",
+   "options": {
+    "A": "She accepted the offer because the salary was high.",
+    "B": "She will accept the offer if they increase the salary.",
+    "C": "She turned down the offer because the salary was not high enough.",
+    "D": "She accepted the offer although the salary was low."
+   },
+   "correct": "C",
+   "explanation_tr": "Type 3 gerçekte tersinin olduğunu söyler: teklifi kabul etmedi."
+  },
+  {
+   "id": "b2-w4-r05",
+   "skill": "restatement",
+   "subskill": "restatement",
+   "level": "B2",
+   "week_id": "b2-w4",
+   "unit": 4,
+   "position": 5,
+   "type": "multiple_choice",
+   "prompt": "It is no longer necessary to visit the bank in person to open an account.",
+   "options": {
+    "A": "You can now open an account without going to the bank.",
+    "B": "Banks no longer allow people to open accounts in person.",
+    "C": "You must still go to the bank if you want to open an account.",
+    "D": "It was never necessary to go to the bank to open an account."
+   },
+   "correct": "A",
+   "explanation_tr": "no longer necessary: eskiden gerekliydi, artık değil."
+  }
+ ]
+}

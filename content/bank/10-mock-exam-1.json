@@ -1,0 +1,1474 @@
+{
+ "schema_version": 1,
+ "source": "PrepPass özgün",
+ "passages": [
+  {
+   "id": "d1-cloze-1",
+   "kind": "cloze",
+   "title": "Text A",
+   "text": "For a long time, adults were told that they were too old to learn a new language well. Children, people believed, had a special ability ___(11)___ disappeared in the teenage years. Recent research offers a more hopeful picture. ___(12)___ adults rarely sound exactly like native speakers, they often learn vocabulary and grammar faster than children do. They already know how a language works and can use this knowledge ___(13)___ they meet a new rule. What adults usually lack is time, not talent. A child may spend thousands of hours ___(14)___ to a language before saying a full sentence, while a busy worker has perhaps three hours a week. If adults ___(15)___ the same amount of time, the results might surprise us all.",
+   "level": "EXAM",
+   "week_id": "b1-w1",
+   "format": null,
+   "note_headings": [],
+   "exam_only": true
+  },
+  {
+   "id": "d1-cloze-2",
+   "kind": "cloze",
+   "title": "Text B",
+   "text": "Few people read the long agreements that appear when they install an application. They simply press \"accept\", ___(16)___ means that they may be sharing more than they realise. A free game, for example, might record where its players are, even when the game ___(17)___. Companies say that this information is used to improve their services. Privacy campaigners, ___(18)___, argue that users cannot give real consent to something they do not understand. They would like every agreement ___(19)___ in plain language on a single page. Some countries have already introduced such rules, but it is still unclear ___(20)___ companies will follow them.",
+   "level": "EXAM",
+   "week_id": "b2-w3",
+   "format": null,
+   "note_headings": [],
+   "exam_only": true
+  },
+  {
+   "id": "d1-okuma-1",
+   "kind": "reading",
+   "title": "Passage I",
+   "text": "(1) You are walking through an airport. No one asks for your passport, yet by the time you reach the gate, a camera has compared your face with a picture in a database and confirmed who you are. A decade ago this would have sounded like a scene from a film. Today it is routine in a growing number of cities, and the debate about it has only just begun.\n\n(2) Facial recognition works by turning a face into numbers. A computer measures features such as the distance between the eyes or the shape of the jaw and stores them as a kind of map. When a camera sees a new face, the system draws another map and looks for the closest match. It does not \"recognise\" anyone in the human sense; it merely calculates how likely it is that two images show the same person.\n\n(3) Supporters point to its usefulness. Police officers can search hours of video in minutes, and missing children have been found in crowded stations. Banks and phone makers value it because, unlike a password, a face cannot be forgotten or written on a piece of paper. For travellers, it means shorter queues.\n\n(4) Critics accept that these benefits exist but question the price. Their first objection concerns accuracy. Systems are trained on collections of photographs, and if certain groups appear less often in those collections, the software makes more mistakes with them. An error that merely annoys someone unlocking a phone can be far more serious when it leads the police to the wrong door.\n\n(5) Their second objection would remain even if the technology were perfect. In fact, some argue that a perfect system would be more troubling. In a city where every camera knows every face, it becomes difficult to attend a protest, visit a clinic or simply wander without leaving a record. People who believe they are being watched tend to behave more cautiously, even when they have done nothing wrong. Campaigners describe this quiet pressure as the hidden cost of convenience.\n\n(6) Governments have responded in different ways. Some have banned the use of the technology by the police in public places. Others have allowed it with conditions, such as informing citizens or deleting images after a short time. A third group has introduced it widely with little public discussion. As a result, the same traveller may be protected by strict rules in one country and by none in the next.\n\n(7) What makes the issue unusual is that a face, unlike a phone number, cannot be replaced. If a password is stolen, a new one takes a minute to create. If the map of a face is stolen, its owner has no such option. For this reason, some lawyers argue that such information deserves stronger protection than any other kind of personal data.\n\n(8) It would be naive to expect the technology to vanish; it is cheap, fast and, in many situations, welcome. The more realistic question is who decides how it is used. If that decision is left to the companies that sell the cameras, the answer is unlikely to satisfy everyone. If citizens take part in it, facial recognition may yet become a tool that serves them rather than one that merely observes them.",
+   "level": "EXAM",
+   "week_id": "b2-w4",
+   "format": null,
+   "note_headings": [],
+   "exam_only": true
+  },
+  {
+   "id": "d1-okuma-2",
+   "kind": "reading",
+   "title": "Passage II",
+   "text": "Ask marathon runners about the hardest part of the race, and few will mention the last kilometre. Most talk about the thirtieth. By then the excitement of the start has faded, the crowds are thinner, and the finish is still too far away to imagine. Runners call this point \"the wall\". The body has used up most of its easily available energy, but the feeling is not only physical. Many describe an inner voice that offers excellent reasons to stop. Experienced runners do not try to silence the voice; they give it something smaller to think about. Rather than twelve kilometres, they focus on the next water station, then on the next bridge. Coaches in other fields have borrowed the idea. Students writing a long thesis, for instance, are advised to plan the next page instead of worrying about the next hundred. The distance does not change, but the mind no longer has to carry all of it at once.",
+   "level": "EXAM",
+   "week_id": "b2-w1",
+   "format": null,
+   "note_headings": [],
+   "exam_only": true
+  },
+  {
+   "id": "d1-okuma-3",
+   "kind": "reading",
+   "title": "Passage III",
+   "text": "Two sisters remember the same childhood holiday. One is certain that it rained every day and that they played cards in a tent. The other clearly recalls sunshine, a blue boat and an ice cream seller. Neither is lying. Memory, psychologists tell us, is less like a video recording than like a story that is told again each time we need it. Whenever we recall an event, we rebuild it from pieces, and in the process we may add a detail we heard later or lose one that no longer seems important. This explains why witnesses who saw the same accident can give conflicting accounts and why confidence is a poor guide to accuracy: a person may be completely sure and completely mistaken. It would be wrong, however, to see this flexibility simply as a fault. The same ability that lets us alter the past also allows us to imagine the future, since we build pictures of tomorrow out of pieces of yesterday. A memory that stored everything exactly as it happened might be reliable, but it would leave us with little room for hope, forgiveness or new ideas.",
+   "level": "EXAM",
+   "week_id": "b2-w2",
+   "format": null,
+   "note_headings": [],
+   "exam_only": true
+  },
+  {
+   "id": "d1-dinleme-1",
+   "kind": "listening",
+   "title": "Part A: While Listening",
+   "text": "Interviewer: Welcome to Campus Radio. With me is Derya, who runs the zero-waste project at our university. Derya, how did it all start?\nDerya: With a photograph, actually. After the spring festival I took a picture of the main lawn. There were plastic cups everywhere, thousands of them. I posted it online without any comment, and by the evening four hundred people had shared it.\nInterviewer: And what was the first thing you did?\nDerya: Everyone expected us to put up posters. We didn't. Posters tell people things they already know. Instead, we asked the canteen manager for a list of what was thrown away in one week.\nInterviewer: Were you surprised by the list?\nDerya: Very. We were all ready to fight against plastic, but the biggest item was food, mainly bread and rice. People were taking more than they could eat because the plates were huge.\nInterviewer: So you asked them to take less?\nDerya: No, we asked the canteen to buy smaller plates. Nobody was told to do anything. You could still go back for a second plate, but most people didn't. In two months, food waste went down by a third.\nInterviewer: That's impressive. Did anyone complain?\nDerya: A few basketball players did! They said they were always hungry. So now there is a sign saying \"Second plates welcome\", and they are happy again.\nInterviewer: What about the plastic cups?\nDerya: That has been harder. We offered a discount to students who bring their own cup, but only about one in ten does so. They all say it's a great idea, and then they forget the cup at home. I do it myself sometimes.\nInterviewer: So what's the next step?\nDerya: From September, you will pay a small deposit for a cup and get your money back when you return it. Another university tried this, and almost all the cups came back. I think people don't need more information. They need a system that makes the right choice the easy one.",
+   "level": "EXAM",
+   "week_id": "b1-w7",
+   "format": "while_listening",
+   "note_headings": [],
+   "exam_only": true
+  },
+  {
+   "id": "d1-dinleme-2",
+   "kind": "listening",
+   "title": "Part B: Note-Taking",
+   "text": "Good morning, everyone. Today's lecture is about something most of you know from experience: procrastination, or putting things off. I will first explain what procrastination is and what it is not. Then I will talk about why we do it. After that I will describe the cycle of procrastination, and I will finish with three strategies based on research.\n\nLet us start with a definition. Procrastination means delaying a task although we expect the delay to cause problems. The second half of that sentence is important. If you postpone an essay because your brother is ill, that is not procrastination; that is setting priorities. Nor is it the same as laziness. A lazy person is content to do nothing. A person who procrastinates is often very busy, cleaning the kitchen or answering emails, and feels guilty the whole time.\n\nSo why do we do it? For many years the usual answer was poor time management. People were told to buy a diary. Today many psychologists see it differently. They say that procrastination is mainly about managing emotions, not time. We avoid a task because it makes us feel bored, anxious or unsure of ourselves. When we put it aside, the bad feeling goes away at once, and the brain learns that avoiding works. Perfectionists are at special risk. If your work has to be perfect, starting is frightening, because as long as you have not started, you have not failed.\n\nThis brings me to the cycle, which has four steps. Step one: we face a task, and it causes an unpleasant feeling. Step two: we avoid the task, and we feel relief. Step three: time passes, and relief turns into guilt and stress. Step four: we finish in a hurry at the last minute. Now, here is the trap. If the result is acceptable, we tell ourselves, \"I work best under pressure.\" So the next time, we do exactly the same thing. In fact, studies of students suggest that work done at the last minute generally contains more errors, even when the writer feels satisfied with it.\n\nWhat can we do, then? The first strategy is to make the beginning very small. Do not plan to write the essay; plan to open the document and write one sentence. Once people have begun, they usually continue, since an unfinished task stays in the mind. The second strategy is to decide on a time and a place in advance. \"I will study tomorrow\" is weak. \"I will study at ten o'clock on the second floor of the library\" is much stronger, because you no longer have to make a decision when the moment comes. The third strategy may surprise you: forgive yourself. In one study, students who forgave themselves for delaying their preparation for a first exam started earlier for the second one. Those who were hard on themselves did not. Guilt, it seems, is one more unpleasant feeling to avoid.\n\nBefore I finish, a word of warning. If someone delays almost everything, for months, and it harms their health or relationships, a list of tips is not enough. That person should talk to a counsellor, and our university offers this service free of charge.\n\nTo sum up, procrastination is an emotional habit rather than a character fault, and habits can be changed. Next week we will look at concentration. Please read chapter five, and preferably not on the night before. Thank you.",
+   "level": "EXAM",
+   "week_id": "b1-w3",
+   "format": "note_taking",
+   "note_headings": [
+    "DEFINITION OF PROCRASTINATION (what it is / what it is not)",
+    "WHY PEOPLE PROCRASTINATE",
+    "THE CYCLE OF PROCRASTINATION (4 steps)",
+    "STRATEGIES (1, 2, 3)",
+    "WARNING"
+   ],
+   "exam_only": true
+  }
+ ],
+ "questions": [
+  {
+   "id": "d1-v-01",
+   "skill": "vocabulary",
+   "level": "EXAM",
+   "week_id": "b2-w4",
+   "unit": 4,
+   "position": 1,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "With so many cars on a single road, traffic jams during holidays are practically ___.",
+   "options": {
+    "A": "faithful",
+    "B": "intimate",
+    "C": "intellectual",
+    "D": "inevitable"
+   },
+   "correct": "D",
+   "explanation_tr": "Kaçınılmaz: inevitable. Tek yol ve çok araç ipucudur."
+  },
+  {
+   "id": "d1-v-02",
+   "skill": "vocabulary",
+   "level": "EXAM",
+   "week_id": "b2-w2",
+   "unit": 2,
+   "position": 2,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "The government has promised to ___ the causes of the train accident rather than ignore them.",
+   "options": {
+    "A": "retain",
+    "B": "envy",
+    "C": "confront",
+    "D": "store"
+   },
+   "correct": "C",
+   "explanation_tr": "ignore (görmezden gelmek) karşıtı: confront (yüzleşmek)."
+  },
+  {
+   "id": "d1-v-03",
+   "skill": "vocabulary",
+   "level": "EXAM",
+   "week_id": "b1-w6",
+   "unit": 5,
+   "position": 3,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "The two communities have lived side by side for centuries, showing great ___ for each other's beliefs.",
+   "options": {
+    "A": "violence",
+    "B": "tolerance",
+    "C": "harassment",
+    "D": "revenge"
+   },
+   "correct": "B",
+   "explanation_tr": "Yan yana barış içinde yaşamak hoşgörü gerektirir: tolerance."
+  },
+  {
+   "id": "d1-v-04",
+   "skill": "vocabulary",
+   "level": "EXAM",
+   "week_id": "b1-w4",
+   "unit": 3,
+   "position": 4,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "Before the bridge was opened, engineers had to ___ that it could carry heavy trucks safely.",
+   "options": {
+    "A": "demonstrate",
+    "B": "assign",
+    "C": "respond",
+    "D": "occupy"
+   },
+   "correct": "A",
+   "explanation_tr": "Kanıtla göstermek: demonstrate that."
+  },
+  {
+   "id": "d1-v-05",
+   "skill": "vocabulary",
+   "level": "EXAM",
+   "week_id": "b2-w3",
+   "unit": 3,
+   "position": 5,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "The online shop had to pay a fine because its adverts were ___ and made customers expect a larger product.",
+   "options": {
+    "A": "unofficial",
+    "B": "misleading",
+    "C": "convenient",
+    "D": "anonymous"
+   },
+   "correct": "B",
+   "explanation_tr": "Yanlış beklenti yaratan: misleading."
+  },
+  {
+   "id": "d1-v-06",
+   "skill": "vocabulary",
+   "level": "EXAM",
+   "week_id": "b1-w7",
+   "unit": 6,
+   "position": 6,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "Unless farmers find new sources of water, the region will face a serious food ___ within ten years.",
+   "options": {
+    "A": "pattern",
+    "B": "footprint",
+    "C": "shortage",
+    "D": "release"
+   },
+   "correct": "C",
+   "explanation_tr": "food shortage: gıda kıtlığı."
+  },
+  {
+   "id": "d1-v-07",
+   "skill": "vocabulary",
+   "level": "EXAM",
+   "week_id": "b2-w1",
+   "unit": 1,
+   "position": 7,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "The new lighting system has ___ improved safety in the park; accidents have dropped by half.",
+   "options": {
+    "A": "considerably",
+    "B": "annually",
+    "C": "reluctantly",
+    "D": "repetitively"
+   },
+   "correct": "A",
+   "explanation_tr": "Yarı yarıya düşüş önemli bir iyileşmedir: considerably."
+  },
+  {
+   "id": "d1-v-08",
+   "skill": "vocabulary",
+   "level": "EXAM",
+   "week_id": "b2-w5",
+   "unit": 6,
+   "position": 8,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "Some of the money for the new hospital was ___ to road building, which angered many residents.",
+   "options": {
+    "A": "diverted",
+    "B": "inherited",
+    "C": "prayed",
+    "D": "arisen"
+   },
+   "correct": "A",
+   "explanation_tr": "Kaynağı başka amaca aktarmak: divert something to."
+  },
+  {
+   "id": "d1-v-09",
+   "skill": "vocabulary",
+   "level": "EXAM",
+   "week_id": "b2-w6",
+   "unit": 6,
+   "position": 9,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "The report ___ that the company had known about the problem for years but had kept silent.",
+   "options": {
+    "A": "enabled",
+    "B": "implanted",
+    "C": "revealed",
+    "D": "nurtured"
+   },
+   "correct": "C",
+   "explanation_tr": "Gizli kalanı ortaya çıkarmak: reveal."
+  },
+  {
+   "id": "d1-v-10",
+   "skill": "vocabulary",
+   "level": "EXAM",
+   "week_id": "b1-w5",
+   "unit": 4,
+   "position": 10,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "The owner could not ___ that the kitchen was dirty, since the inspectors had taken photographs.",
+   "options": {
+    "A": "supply",
+    "B": "deny",
+    "C": "launch",
+    "D": "remain"
+   },
+   "correct": "B",
+   "explanation_tr": "Fotoğraf varken inkâr edememek: deny that."
+  },
+  {
+   "id": "d1-ue-11",
+   "skill": "cloze",
+   "level": "EXAM",
+   "week_id": "b1-w1",
+   "unit": 1,
+   "passage_id": "d1-cloze-1",
+   "position": 11,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "Boşluk (11)",
+   "options": {
+    "A": "whose",
+    "B": "where",
+    "C": "that",
+    "D": "who"
+   },
+   "correct": "C",
+   "explanation_tr": "Nitelenen isim ability ve cümleciğin öznesi: that."
+  },
+  {
+   "id": "d1-ue-12",
+   "skill": "cloze",
+   "level": "EXAM",
+   "week_id": "b1-w1",
+   "unit": 1,
+   "passage_id": "d1-cloze-1",
+   "position": 12,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "Boşluk (12)",
+   "options": {
+    "A": "Unless",
+    "B": "Because",
+    "C": "Therefore",
+    "D": "Although"
+   },
+   "correct": "D",
+   "explanation_tr": "İki yargı karşıt: ana dili gibi konuşamasalar da daha hızlı öğreniyorlar."
+  },
+  {
+   "id": "d1-ue-13",
+   "skill": "cloze",
+   "level": "EXAM",
+   "week_id": "b1-w1",
+   "unit": 1,
+   "passage_id": "d1-cloze-1",
+   "position": 13,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "Boşluk (13)",
+   "options": {
+    "A": "whatever",
+    "B": "whoever",
+    "C": "whichever",
+    "D": "whenever"
+   },
+   "correct": "D",
+   "explanation_tr": "\"her karşılaştıklarında\": whenever + cümle."
+  },
+  {
+   "id": "d1-ue-14",
+   "skill": "cloze",
+   "level": "EXAM",
+   "week_id": "b1-w1",
+   "unit": 1,
+   "passage_id": "d1-cloze-1",
+   "position": 14,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "Boşluk (14)",
+   "options": {
+    "A": "listening",
+    "B": "listened",
+    "C": "listen",
+    "D": "to listen"
+   },
+   "correct": "A",
+   "explanation_tr": "spend + süre + -ing."
+  },
+  {
+   "id": "d1-ue-15",
+   "skill": "cloze",
+   "level": "EXAM",
+   "week_id": "b1-w1",
+   "unit": 1,
+   "passage_id": "d1-cloze-1",
+   "position": 15,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "Boşluk (15)",
+   "options": {
+    "A": "had had",
+    "B": "have",
+    "C": "had",
+    "D": "will have"
+   },
+   "correct": "C",
+   "explanation_tr": "might surprise Type 2 yapısını gösterir: had."
+  },
+  {
+   "id": "d1-ue-16",
+   "skill": "cloze",
+   "level": "EXAM",
+   "week_id": "b2-w3",
+   "unit": 3,
+   "passage_id": "d1-cloze-2",
+   "position": 16,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "Boşluk (16)",
+   "options": {
+    "A": "that",
+    "B": "who",
+    "C": "which",
+    "D": "what"
+   },
+   "correct": "C",
+   "explanation_tr": "Virgülden sonra önceki cümlenin tamamına gönderme: which."
+  },
+  {
+   "id": "d1-ue-17",
+   "skill": "cloze",
+   "level": "EXAM",
+   "week_id": "b2-w3",
+   "unit": 3,
+   "passage_id": "d1-cloze-2",
+   "position": 17,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "Boşluk (17)",
+   "options": {
+    "A": "is not being played",
+    "B": "is not playing",
+    "C": "does not play",
+    "D": "has not played"
+   },
+   "correct": "A",
+   "explanation_tr": "Oyun oynanır; şimdiki zaman edilgeni gerekir."
+  },
+  {
+   "id": "d1-ue-18",
+   "skill": "cloze",
+   "level": "EXAM",
+   "week_id": "b2-w3",
+   "unit": 3,
+   "passage_id": "d1-cloze-2",
+   "position": 18,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "Boşluk (18)",
+   "options": {
+    "A": "for instance",
+    "B": "in addition",
+    "C": "however",
+    "D": "therefore"
+   },
+   "correct": "C",
+   "explanation_tr": "Şirketlerin görüşüne karşıt görüş: however."
+  },
+  {
+   "id": "d1-ue-19",
+   "skill": "cloze",
+   "level": "EXAM",
+   "week_id": "b2-w3",
+   "unit": 3,
+   "passage_id": "d1-cloze-2",
+   "position": 19,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "Boşluk (19)",
+   "options": {
+    "A": "to write",
+    "B": "to be written",
+    "C": "wrote",
+    "D": "writing"
+   },
+   "correct": "B",
+   "explanation_tr": "would like + nesne + to be + V3 (edilgen)."
+  },
+  {
+   "id": "d1-ue-20",
+   "skill": "cloze",
+   "level": "EXAM",
+   "week_id": "b2-w3",
+   "unit": 3,
+   "passage_id": "d1-cloze-2",
+   "position": 20,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "Boşluk (20)",
+   "options": {
+    "A": "that",
+    "B": "whether",
+    "C": "what",
+    "D": "unless"
+   },
+   "correct": "B",
+   "explanation_tr": "unclear + evet-hayır belirsizliği: whether."
+  },
+  {
+   "id": "d1-ue-21",
+   "skill": "restatement",
+   "subskill": "restatement",
+   "level": "EXAM",
+   "week_id": "b2-w5",
+   "unit": 6,
+   "position": 21,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "If the coach had not changed the tactics at half-time, the team would have lost.",
+   "options": {
+    "A": "The team did not lose because the coach changed the tactics at half-time.",
+    "B": "The team lost although the coach changed the tactics at half-time.",
+    "C": "The team will lose unless the coach changes the tactics at half-time.",
+    "D": "The coach did not change the tactics, so the team lost the match."
+   },
+   "correct": "A",
+   "explanation_tr": "Type 3 gerçekte tersini söyler: taktik değişti ve takım kaybetmedi."
+  },
+  {
+   "id": "d1-ue-22",
+   "skill": "restatement",
+   "subskill": "restatement",
+   "level": "EXAM",
+   "week_id": "b2-w2",
+   "unit": 2,
+   "position": 22,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "However hard she tried, Defne could not remember the name of her first teacher.",
+   "options": {
+    "A": "Defne found it hard to forget the name of her first teacher.",
+    "B": "Defne remembered her first teacher's name only after trying very hard.",
+    "C": "Defne made a great effort but failed to recall what her first teacher was called.",
+    "D": "Defne did not try very hard to remember the name of her first teacher."
+   },
+   "correct": "C",
+   "explanation_tr": "However hard: ne kadar uğraşırsa uğraşsın. Çaba büyük, sonuç başarısız."
+  },
+  {
+   "id": "d1-ue-23",
+   "skill": "restatement",
+   "subskill": "restatement",
+   "level": "EXAM",
+   "week_id": "b2-w7",
+   "position": 23,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "The museum must have been closed for repairs, because all the lights were off.",
+   "options": {
+    "A": "It is impossible that the museum was closed for repairs, as the lights were off.",
+    "B": "The lights were off, so it is almost certain that the museum was closed for repairs.",
+    "C": "The museum had to be closed because its lights needed to be repaired.",
+    "D": "The museum should have been closed until all the lights were repaired."
+   },
+   "correct": "B",
+   "explanation_tr": "must have + V3 kanıta dayalı güçlü çıkarımdır, zorunluluk değil."
+  },
+  {
+   "id": "d1-ue-24",
+   "skill": "restatement",
+   "subskill": "restatement",
+   "level": "EXAM",
+   "week_id": "b1-w7",
+   "unit": 6,
+   "position": 24,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "Rather than building new roads, the city should invest in public transport.",
+   "options": {
+    "A": "New roads and public transport are equally important for the city.",
+    "B": "It would be better for the city to spend money on public transport than on new roads.",
+    "C": "The city has invested in public transport, so it cannot build new roads.",
+    "D": "The city should build new roads before it invests in public transport."
+   },
+   "correct": "B",
+   "explanation_tr": "Rather than A, should B: B, A'ya tercih edilmeli."
+  },
+  {
+   "id": "d1-ue-25",
+   "skill": "restatement",
+   "subskill": "restatement",
+   "level": "EXAM",
+   "week_id": "b2-w4",
+   "unit": 4,
+   "position": 25,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "Not until the experiment was repeated did the scientists realise their mistake.",
+   "options": {
+    "A": "The scientists did not realise that the experiment had been repeated.",
+    "B": "The scientists noticed their mistake only after they had repeated the experiment.",
+    "C": "The scientists made a mistake when they repeated the experiment.",
+    "D": "The scientists repeated the experiment because they had noticed their mistake."
+   },
+   "correct": "B",
+   "explanation_tr": "Not until ... did: ancak deney yinelendikten sonra fark ettiler."
+  },
+  {
+   "id": "d1-r-26",
+   "skill": "reading",
+   "subskill": "purpose",
+   "level": "EXAM",
+   "week_id": "b2-w4",
+   "unit": 4,
+   "passage_id": "d1-okuma-1",
+   "position": 26,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "In paragraph 1, the writer describes an airport in order to ___.",
+   "options": {
+    "A": "describe a scene from a well-known film",
+    "B": "complain about long queues at airports",
+    "C": "prove that passports are no longer needed",
+    "D": "show that the technology is already part of daily life"
+   },
+   "correct": "D",
+   "explanation_tr": "On yıl önce film sahnesi gibi görünen şey bugün sıradan: \"Today it is routine\"."
+  },
+  {
+   "id": "d1-r-27",
+   "skill": "reading",
+   "subskill": "detail",
+   "level": "EXAM",
+   "week_id": "b2-w4",
+   "unit": 4,
+   "passage_id": "d1-okuma-1",
+   "position": 27,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "According to paragraph 2, a facial recognition system ___.",
+   "options": {
+    "A": "stores only the colour of the eyes",
+    "B": "estimates how similar two images are",
+    "C": "needs a person to confirm each match",
+    "D": "understands people in the same way as humans do"
+   },
+   "correct": "B",
+   "explanation_tr": "\"calculates how likely it is that two images show the same person\"."
+  },
+  {
+   "id": "d1-r-28",
+   "skill": "reading",
+   "subskill": "detail",
+   "level": "EXAM",
+   "week_id": "b2-w4",
+   "unit": 4,
+   "passage_id": "d1-okuma-1",
+   "position": 28,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "Which of the following is NOT mentioned as a benefit in paragraph 3?",
+   "options": {
+    "A": "saving police time",
+    "B": "making queues shorter",
+    "C": "reducing the cost of travel",
+    "D": "finding missing children"
+   },
+   "correct": "C",
+   "explanation_tr": "Kısa kuyruk var ama seyahat maliyetinden söz edilmiyor."
+  },
+  {
+   "id": "d1-r-29",
+   "skill": "reading",
+   "subskill": "reference",
+   "level": "EXAM",
+   "week_id": "b2-w4",
+   "unit": 4,
+   "passage_id": "d1-okuma-1",
+   "position": 29,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "The word \"them\" at the end of the sentence \"the software makes more mistakes with them\" refers to ___.",
+   "options": {
+    "A": "photographs",
+    "B": "certain groups",
+    "C": "systems",
+    "D": "collections"
+   },
+   "correct": "B",
+   "explanation_tr": "Fotoğraflarda daha az yer alan belirli gruplar."
+  },
+  {
+   "id": "d1-r-30",
+   "skill": "reading",
+   "subskill": "inference",
+   "level": "EXAM",
+   "week_id": "b2-w4",
+   "unit": 4,
+   "passage_id": "d1-okuma-1",
+   "position": 30,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "What does the writer imply in paragraph 4?",
+   "options": {
+    "A": "All systems make the same number of mistakes.",
+    "B": "The seriousness of an error depends on where the system is used.",
+    "C": "Phone makers should stop using the technology.",
+    "D": "The police make more mistakes than computers."
+   },
+   "correct": "B",
+   "explanation_tr": "Telefonda can sıkıcı olan hata, poliste çok daha ciddi sonuç doğurur."
+  },
+  {
+   "id": "d1-r-31",
+   "skill": "reading",
+   "subskill": "detail",
+   "level": "EXAM",
+   "week_id": "b2-w4",
+   "unit": 4,
+   "passage_id": "d1-okuma-1",
+   "position": 31,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "According to paragraph 5, some critics think that a perfect system would be worse because ___.",
+   "options": {
+    "A": "people could no longer move around without being recorded",
+    "B": "it would be too expensive for most cities",
+    "C": "people would stop using their phones",
+    "D": "it would make more mistakes with certain groups"
+   },
+   "correct": "A",
+   "explanation_tr": "\"without leaving a record\": sorun hata değil, sürekli izlenme."
+  },
+  {
+   "id": "d1-r-32",
+   "skill": "reading",
+   "subskill": "meaning_in_context",
+   "level": "EXAM",
+   "week_id": "b2-w4",
+   "unit": 4,
+   "passage_id": "d1-okuma-1",
+   "position": 32,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "The word \"cautiously\" in paragraph 5 is closest in meaning to ___.",
+   "options": {
+    "A": "politely",
+    "B": "angrily",
+    "C": "honestly",
+    "D": "carefully"
+   },
+   "correct": "D",
+   "explanation_tr": "İzlendiğini düşünen insan daha temkinli davranır: carefully."
+  },
+  {
+   "id": "d1-r-33",
+   "skill": "reading",
+   "subskill": "detail",
+   "level": "EXAM",
+   "week_id": "b2-w4",
+   "unit": 4,
+   "passage_id": "d1-okuma-1",
+   "position": 33,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "What does paragraph 6 show about governments?",
+   "options": {
+    "A": "They have copied one another's rules.",
+    "B": "They do not agree on how to control the technology.",
+    "C": "They always inform their citizens before using it.",
+    "D": "They have all banned the technology in public places."
+   },
+   "correct": "B",
+   "explanation_tr": "Üç farklı yaklaşım sıralanıyor."
+  },
+  {
+   "id": "d1-r-34",
+   "skill": "reading",
+   "subskill": "detail",
+   "level": "EXAM",
+   "week_id": "b2-w4",
+   "unit": 4,
+   "passage_id": "d1-okuma-1",
+   "position": 34,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "According to paragraph 7, information about a face is different from a password because it ___.",
+   "options": {
+    "A": "is easier to remember",
+    "B": "cannot be changed if it is stolen",
+    "C": "can be created in a minute",
+    "D": "is never stolen"
+   },
+   "correct": "B",
+   "explanation_tr": "\"a face ... cannot be replaced\"."
+  },
+  {
+   "id": "d1-r-35",
+   "skill": "reading",
+   "subskill": "meaning_in_context",
+   "level": "EXAM",
+   "week_id": "b2-w4",
+   "unit": 4,
+   "passage_id": "d1-okuma-1",
+   "position": 35,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "The word \"vanish\" in paragraph 8 is closest in meaning to ___.",
+   "options": {
+    "A": "fail",
+    "B": "improve",
+    "C": "disappear",
+    "D": "spread"
+   },
+   "correct": "C",
+   "explanation_tr": "Yaygın ve ucuz bir teknolojinin ortadan kalkmasını beklemek saflık olur: disappear."
+  },
+  {
+   "id": "d1-r-36",
+   "skill": "reading",
+   "subskill": "attitude",
+   "level": "EXAM",
+   "week_id": "b2-w4",
+   "unit": 4,
+   "passage_id": "d1-okuma-1",
+   "position": 36,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "The writer's attitude towards facial recognition can best be described as ___.",
+   "options": {
+    "A": "completely opposed to it",
+    "B": "enthusiastic and uncritical",
+    "C": "uninterested in the debate",
+    "D": "balanced but concerned about who controls it"
+   },
+   "correct": "D",
+   "explanation_tr": "Yararları kabul ediyor, asıl soruyu denetim üzerinden soruyor."
+  },
+  {
+   "id": "d1-r-37",
+   "skill": "reading",
+   "subskill": "detail",
+   "level": "EXAM",
+   "week_id": "b2-w1",
+   "unit": 1,
+   "passage_id": "d1-okuma-2",
+   "position": 37,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "According to the text, the thirtieth kilometre is difficult partly because ___.",
+   "options": {
+    "A": "there are too many people watching",
+    "B": "the end of the race still seems far away",
+    "C": "runners start too slowly",
+    "D": "there is no water on the road"
+   },
+   "correct": "B",
+   "explanation_tr": "\"the finish is still too far away to imagine\"."
+  },
+  {
+   "id": "d1-r-38",
+   "skill": "reading",
+   "subskill": "detail",
+   "level": "EXAM",
+   "week_id": "b2-w1",
+   "unit": 1,
+   "passage_id": "d1-okuma-2",
+   "position": 38,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "What do experienced runners do when they want to stop?",
+   "options": {
+    "A": "They concentrate on a nearer goal.",
+    "B": "They talk to other runners.",
+    "C": "They run faster to finish early.",
+    "D": "They try not to hear the inner voice."
+   },
+   "correct": "A",
+   "explanation_tr": "Sesi susturmaya çalışmaz, bir sonraki su noktasına odaklanırlar."
+  },
+  {
+   "id": "d1-r-39",
+   "skill": "reading",
+   "subskill": "inference",
+   "level": "EXAM",
+   "week_id": "b2-w1",
+   "unit": 1,
+   "passage_id": "d1-okuma-2",
+   "position": 39,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "The writer mentions students writing a thesis to show that ___.",
+   "options": {
+    "A": "writing is harder than running",
+    "B": "coaches make good teachers",
+    "C": "students should take up running",
+    "D": "the method is useful outside sport too"
+   },
+   "correct": "D",
+   "explanation_tr": "Fikir başka alanlara da aktarılmış."
+  },
+  {
+   "id": "d1-r-40",
+   "skill": "reading",
+   "subskill": "reference",
+   "level": "EXAM",
+   "week_id": "b2-w1",
+   "unit": 1,
+   "passage_id": "d1-okuma-2",
+   "position": 40,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "The word \"it\" in the last sentence refers to ___.",
+   "options": {
+    "A": "the race",
+    "B": "the mind",
+    "C": "the next page",
+    "D": "the distance"
+   },
+   "correct": "D",
+   "explanation_tr": "Zihnin bir seferde taşımak zorunda kalmadığı şey: mesafenin tamamı."
+  },
+  {
+   "id": "d1-r-41",
+   "skill": "reading",
+   "subskill": "main_idea",
+   "level": "EXAM",
+   "week_id": "b2-w2",
+   "unit": 2,
+   "passage_id": "d1-okuma-3",
+   "position": 41,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "The main idea of the text is that ___.",
+   "options": {
+    "A": "people should record important events on video",
+    "B": "sisters rarely agree about the past",
+    "C": "memory is rebuilt each time and this has both costs and benefits",
+    "D": "childhood memories are always false"
+   },
+   "correct": "C",
+   "explanation_tr": "Metin belleğin yeniden kurulduğunu, bunun hem kusur hem yetenek olduğunu anlatıyor."
+  },
+  {
+   "id": "d1-r-42",
+   "skill": "reading",
+   "subskill": "purpose",
+   "level": "EXAM",
+   "week_id": "b2-w2",
+   "unit": 2,
+   "passage_id": "d1-okuma-3",
+   "position": 42,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "Why does the writer mention the two sisters?",
+   "options": {
+    "A": "to give an example of how memories can differ",
+    "B": "to prove that weather affects memory",
+    "C": "to describe a perfect family holiday",
+    "D": "to show that one of them is lying"
+   },
+   "correct": "A",
+   "explanation_tr": "\"Neither is lying\": farklı anılar için örnek."
+  },
+  {
+   "id": "d1-r-43",
+   "skill": "reading",
+   "subskill": "meaning_in_context",
+   "level": "EXAM",
+   "week_id": "b2-w2",
+   "unit": 2,
+   "passage_id": "d1-okuma-3",
+   "position": 43,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "The word \"conflicting\" is closest in meaning to ___.",
+   "options": {
+    "A": "detailed",
+    "B": "contradictory",
+    "C": "violent",
+    "D": "similar"
+   },
+   "correct": "B",
+   "explanation_tr": "Aynı kazayı görüp birbiriyle çelişen ifadeler vermek: contradictory."
+  },
+  {
+   "id": "d1-r-44",
+   "skill": "reading",
+   "subskill": "inference",
+   "level": "EXAM",
+   "week_id": "b2-w2",
+   "unit": 2,
+   "passage_id": "d1-okuma-3",
+   "position": 44,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "It can be inferred from the text that a witness who sounds very sure ___.",
+   "options": {
+    "A": "has a better memory than others",
+    "B": "should not be allowed to speak",
+    "C": "is usually telling a lie",
+    "D": "is not necessarily right"
+   },
+   "correct": "D",
+   "explanation_tr": "\"completely sure and completely mistaken\" olabilir."
+  },
+  {
+   "id": "d1-r-45",
+   "skill": "reading",
+   "subskill": "detail",
+   "level": "EXAM",
+   "week_id": "b2-w2",
+   "unit": 2,
+   "passage_id": "d1-okuma-3",
+   "position": 45,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "According to the text, the flexibility of memory helps us to ___.",
+   "options": {
+    "A": "become more reliable witnesses",
+    "B": "imagine what may happen",
+    "C": "store events exactly",
+    "D": "forget our mistakes completely"
+   },
+   "correct": "B",
+   "explanation_tr": "\"also allows us to imagine the future\"."
+  },
+  {
+   "id": "d1-l-46",
+   "skill": "listening",
+   "subskill": "detail",
+   "level": "EXAM",
+   "week_id": "b1-w7",
+   "unit": 6,
+   "passage_id": "d1-dinleme-1",
+   "position": 46,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "The project started after Derya ___.",
+   "options": {
+    "A": "shared a picture of rubbish on the lawn",
+    "B": "listened to a radio programme",
+    "C": "spoke to four hundred students",
+    "D": "organised the spring festival"
+   },
+   "correct": "A",
+   "explanation_tr": "Festivalden sonra çimlerdeki bardakların fotoğrafını paylaştı."
+  },
+  {
+   "id": "d1-l-47",
+   "skill": "listening",
+   "subskill": "inference",
+   "level": "EXAM",
+   "week_id": "b1-w7",
+   "unit": 6,
+   "passage_id": "d1-dinleme-1",
+   "position": 47,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "Why didn't the team use posters?",
+   "options": {
+    "A": "The university did not allow them.",
+    "B": "They wanted to save paper.",
+    "C": "They didn't have enough money.",
+    "D": "They thought people already knew the message."
+   },
+   "correct": "D",
+   "explanation_tr": "\"Posters tell people things they already know.\""
+  },
+  {
+   "id": "d1-l-48",
+   "skill": "listening",
+   "subskill": "detail",
+   "level": "EXAM",
+   "week_id": "b1-w7",
+   "unit": 6,
+   "passage_id": "d1-dinleme-1",
+   "position": 48,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "What was thrown away the most in the canteen?",
+   "options": {
+    "A": "paper plates",
+    "B": "food",
+    "C": "plastic cups",
+    "D": "bottles"
+   },
+   "correct": "B",
+   "explanation_tr": "\"the biggest item was food, mainly bread and rice\"."
+  },
+  {
+   "id": "d1-l-49",
+   "skill": "listening",
+   "subskill": "detail",
+   "level": "EXAM",
+   "week_id": "b1-w7",
+   "unit": 6,
+   "passage_id": "d1-dinleme-1",
+   "position": 49,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "Food waste decreased because ___.",
+   "options": {
+    "A": "the canteen started using smaller plates",
+    "B": "bread was no longer served",
+    "C": "second plates were not allowed",
+    "D": "students were told to take less"
+   },
+   "correct": "A",
+   "explanation_tr": "Tabaklar küçüldü; kimseye bir şey söylenmedi."
+  },
+  {
+   "id": "d1-l-50",
+   "skill": "listening",
+   "subskill": "detail",
+   "level": "EXAM",
+   "week_id": "b1-w7",
+   "unit": 6,
+   "passage_id": "d1-dinleme-1",
+   "position": 50,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "What does Derya say about students and their own cups?",
+   "options": {
+    "A": "They think the discount is too small.",
+    "B": "They prefer plastic cups.",
+    "C": "They refuse to carry a cup.",
+    "D": "They like the idea but often forget their cups."
+   },
+   "correct": "D",
+   "explanation_tr": "\"They all say it's a great idea, and then they forget\"."
+  },
+  {
+   "id": "d1-l-51",
+   "skill": "listening",
+   "subskill": "main_idea",
+   "level": "EXAM",
+   "week_id": "b1-w7",
+   "unit": 6,
+   "passage_id": "d1-dinleme-1",
+   "position": 51,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "Which statement would Derya most probably agree with?",
+   "options": {
+    "A": "Changing the system works better than giving advice.",
+    "B": "Discounts are the best way to change habits.",
+    "C": "People do not care about the environment.",
+    "D": "Students should be punished for wasting food."
+   },
+   "correct": "A",
+   "explanation_tr": "Son sözleri: doğru seçimi kolaylaştıran bir sistem gerekir."
+  },
+  {
+   "id": "d1-l-52",
+   "skill": "listening",
+   "subskill": "detail",
+   "level": "EXAM",
+   "week_id": "b1-w3",
+   "unit": 2,
+   "passage_id": "d1-dinleme-2",
+   "position": 52,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "Which of the following is an example of procrastination, according to the speaker?",
+   "options": {
+    "A": "postponing an essay to look after an ill relative",
+    "B": "cleaning the kitchen instead of writing an essay that is due soon",
+    "C": "finishing the most urgent task first",
+    "D": "resting all day without feeling guilty"
+   },
+   "correct": "B",
+   "explanation_tr": "Zararını bile bile erteleme; hasta kardeş örneği öncelik belirlemektir."
+  },
+  {
+   "id": "d1-l-53",
+   "skill": "listening",
+   "subskill": "detail",
+   "level": "EXAM",
+   "week_id": "b1-w3",
+   "unit": 2,
+   "passage_id": "d1-dinleme-2",
+   "position": 53,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "The speaker says that people who procrastinate ___.",
+   "options": {
+    "A": "are happy to do nothing",
+    "B": "have fewer responsibilities",
+    "C": "are often busy but feel guilty",
+    "D": "do not own a diary"
+   },
+   "correct": "C",
+   "explanation_tr": "Tembelden farkı: meşguldür ve suçluluk duyar."
+  },
+  {
+   "id": "d1-l-54",
+   "skill": "listening",
+   "subskill": "detail",
+   "level": "EXAM",
+   "week_id": "b1-w3",
+   "unit": 2,
+   "passage_id": "d1-dinleme-2",
+   "position": 54,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "Many psychologists today believe that procrastination is mainly related to ___.",
+   "options": {
+    "A": "dealing with feelings",
+    "B": "having too much work",
+    "C": "a lack of intelligence",
+    "D": "planning time badly"
+   },
+   "correct": "A",
+   "explanation_tr": "\"mainly about managing emotions, not time\"."
+  },
+  {
+   "id": "d1-l-55",
+   "skill": "listening",
+   "subskill": "inference",
+   "level": "EXAM",
+   "week_id": "b1-w3",
+   "unit": 2,
+   "passage_id": "d1-dinleme-2",
+   "position": 55,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "Why are perfectionists at special risk?",
+   "options": {
+    "A": "They work more slowly than other people.",
+    "B": "They enjoy working at the last minute.",
+    "C": "They have more tasks than others.",
+    "D": "They are afraid that their work will not be good enough."
+   },
+   "correct": "D",
+   "explanation_tr": "Başlamadıkça başarısız olunmaz; korku başlamayı engeller."
+  },
+  {
+   "id": "d1-l-56",
+   "skill": "listening",
+   "subskill": "detail",
+   "level": "EXAM",
+   "week_id": "b1-w3",
+   "unit": 2,
+   "passage_id": "d1-dinleme-2",
+   "position": 56,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "At the second step of the cycle, people feel ___.",
+   "options": {
+    "A": "relief",
+    "B": "guilt",
+    "C": "boredom",
+    "D": "stress"
+   },
+   "correct": "A",
+   "explanation_tr": "İkinci adım: kaçınma ve rahatlama."
+  },
+  {
+   "id": "d1-l-57",
+   "skill": "listening",
+   "subskill": "detail",
+   "level": "EXAM",
+   "week_id": "b1-w3",
+   "unit": 2,
+   "passage_id": "d1-dinleme-2",
+   "position": 57,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "What do studies suggest about work done at the last minute?",
+   "options": {
+    "A": "It is more creative.",
+    "B": "It makes writers unhappy with the result.",
+    "C": "It gets higher marks.",
+    "D": "It usually has more mistakes."
+   },
+   "correct": "D",
+   "explanation_tr": "\"generally contains more errors, even when the writer feels satisfied\"."
+  },
+  {
+   "id": "d1-l-58",
+   "skill": "listening",
+   "subskill": "inference",
+   "level": "EXAM",
+   "week_id": "b1-w3",
+   "unit": 2,
+   "passage_id": "d1-dinleme-2",
+   "position": 58,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "Why does the speaker recommend planning a time and a place?",
+   "options": {
+    "A": "because libraries are quieter than homes",
+    "B": "because mornings are better for studying",
+    "C": "because friends can join you",
+    "D": "because there is nothing left to decide later"
+   },
+   "correct": "D",
+   "explanation_tr": "\"you no longer have to make a decision when the moment comes\"."
+  },
+  {
+   "id": "d1-l-59",
+   "skill": "listening",
+   "subskill": "detail",
+   "level": "EXAM",
+   "week_id": "b1-w3",
+   "unit": 2,
+   "passage_id": "d1-dinleme-2",
+   "position": 59,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "In the study mentioned, students who forgave themselves ___.",
+   "options": {
+    "A": "delayed their work even more",
+    "B": "got lower marks in the first exam",
+    "C": "stopped feeling any stress",
+    "D": "began preparing earlier for the next exam"
+   },
+   "correct": "D",
+   "explanation_tr": "İlk sınavı ertelediği için kendini affedenler ikinciye daha erken başladı."
+  },
+  {
+   "id": "d1-l-60",
+   "skill": "listening",
+   "subskill": "detail",
+   "level": "EXAM",
+   "week_id": "b1-w3",
+   "unit": 2,
+   "passage_id": "d1-dinleme-2",
+   "position": 60,
+   "exam_only": true,
+   "type": "multiple_choice",
+   "prompt": "According to the speaker, who should see a counsellor?",
+   "options": {
+    "A": "people who cannot concentrate in lectures",
+    "B": "people whose delays damage their health or relationships",
+    "C": "students who study at night",
+    "D": "anyone who has ever missed a deadline"
+   },
+   "correct": "B",
+   "explanation_tr": "Aylarca süren ve sağlığa zarar veren erteleme için danışman öneriliyor."
+  }
+ ],
+ "exams": [
+  {
+   "id": "deneme-1",
+   "title": "Deneme Sınavı 1",
+   "description_tr": "BAU İngilizce Yeterlik Sınavı yazılı bölümünün biçiminde özgün deneme: 60 çoktan seçmeli soru ve 300-350 kelimelik kompozisyon, 170 dakika.",
+   "sections": [
+    {
+     "id": "okuma",
+     "title": "Vocabulary, Use of English, Reading",
+     "minutes": 70,
+     "kind": "questions",
+     "groups": [
+      {
+       "title": "Vocabulary",
+       "instructions": "Questions 1-10: Choose the best answer to complete each sentence.",
+       "passage_id": null,
+       "question_ids": [
+        "d1-v-01",
+        "d1-v-02",
+        "d1-v-03",
+        "d1-v-04",
+        "d1-v-05",
+        "d1-v-06",
+        "d1-v-07",
+        "d1-v-08",
+        "d1-v-09",
+        "d1-v-10"
+       ]
+      },
+      {
+       "title": "Use of English: Cloze Test A",
+       "instructions": "Questions 11-15: Read the text and choose the best answer for each gap.",
+       "passage_id": "d1-cloze-1",
+       "question_ids": [
+        "d1-ue-11",
+        "d1-ue-12",
+        "d1-ue-13",
+        "d1-ue-14",
+        "d1-ue-15"
+       ]
+      },
+      {
+       "title": "Use of English: Cloze Test B",
+       "instructions": "Questions 16-20: Read the text and choose the best answer for each gap.",
+       "passage_id": "d1-cloze-2",
+       "question_ids": [
+        "d1-ue-16",
+        "d1-ue-17",
+        "d1-ue-18",
+        "d1-ue-19",
+        "d1-ue-20"
+       ]
+      },
+      {
+       "title": "Use of English: Restatement",
+       "instructions": "Questions 21-25: Choose the sentence closest in meaning to the original.",
+       "passage_id": null,
+       "question_ids": [
+        "d1-ue-21",
+        "d1-ue-22",
+        "d1-ue-23",
+        "d1-ue-24",
+        "d1-ue-25"
+       ]
+      },
+      {
+       "title": "Reading I",
+       "instructions": "Questions 26-36: Answer according to the passage.",
+       "passage_id": "d1-okuma-1",
+       "question_ids": [
+        "d1-r-26",
+        "d1-r-27",
+        "d1-r-28",
+        "d1-r-29",
+        "d1-r-30",
+        "d1-r-31",
+        "d1-r-32",
+        "d1-r-33",
+        "d1-r-34",
+        "d1-r-35",
+        "d1-r-36"
+       ]
+      },
+      {
+       "title": "Reading II",
+       "instructions": "Questions 37-40: Answer according to the passage.",
+       "passage_id": "d1-okuma-2",
+       "question_ids": [
+        "d1-r-37",
+        "d1-r-38",
+        "d1-r-39",
+        "d1-r-40"
+       ]
+      },
+      {
+       "title": "Reading III",
+       "instructions": "Questions 41-45: Answer according to the passage.",
+       "passage_id": "d1-okuma-3",
+       "question_ids": [
+        "d1-r-41",
+        "d1-r-42",
+        "d1-r-43",
+        "d1-r-44",
+        "d1-r-45"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dinleme",
+     "title": "Listening",
+     "minutes": 30,
+     "kind": "questions",
+     "groups": [
+      {
+       "title": "While Listening",
+       "instructions": "Questions 46-51: Read the questions first, then follow the interview.",
+       "passage_id": "d1-dinleme-1",
+       "question_ids": [
+        "d1-l-46",
+        "d1-l-47",
+        "d1-l-48",
+        "d1-l-49",
+        "d1-l-50",
+        "d1-l-51"
+       ]
+      },
+      {
+       "title": "Note-Taking",
+       "instructions": "Questions 52-60: Take notes under the headings, then answer using your notes.",
+       "passage_id": "d1-dinleme-2",
+       "question_ids": [
+        "d1-l-52",
+        "d1-l-53",
+        "d1-l-54",
+        "d1-l-55",
+        "d1-l-56",
+        "d1-l-57",
+        "d1-l-58",
+        "d1-l-59",
+        "d1-l-60"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "yazma",
+     "title": "Writing",
+     "minutes": 70,
+     "kind": "writing",
+     "writing_task_ids": [
+      "yaz-ekran-cocuk",
+      "yaz-yuz-tanima",
+      "yaz-zorunlu-gonulluluk"
+     ]
+    }
+   ]
+  }
+ ]
+}
