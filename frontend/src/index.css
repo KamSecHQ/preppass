@@ -164,6 +164,7 @@
   ::before,
   ::after {
     animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
@@ -178,6 +179,25 @@
   to {
     clip-path: circle(130% at 72% 40%);
     scale: 1;
+  }
+}
+
+/* Kalp atışı: iki kısa vuruş, uzun dinlenme */
+.kalp {
+  animation: kalp 2.8s ease-in-out infinite;
+}
+@keyframes kalp {
+  0%,
+  36%,
+  100% {
+    transform: scale(1);
+  }
+  10%,
+  26% {
+    transform: scale(1.07);
+  }
+  18% {
+    transform: scale(1.01);
   }
 }
 

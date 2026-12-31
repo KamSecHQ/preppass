@@ -30,6 +30,20 @@ export const Logo = () => (
   </span>
 )
 
+const HEART = 'M50 88C20 66 6 48 6 30 6 16 17 7 29 7c9 0 17 5 21 13C54 12 62 7 71 7c12 0 23 9 23 23 0 18-14 36-44 58Z'
+
+/** İç içe halkalı ebru kalbi */
+const Love = () => (
+  <figure className="my-auto flex flex-col items-center gap-3 px-3 py-4 text-center">
+    <svg viewBox="0 0 100 95" aria-hidden className="kalp w-24 drop-shadow-[0_10px_18px_rgb(190_18_44/0.35)]">
+      {[['#b80f2e', 1], ['#fbe3dc', 0.8], ['#d81e3f', 0.75], ['#8f0a24', 0.52], ['#f0506a', 0.45], ['#fbe3dc', 0.22], ['#d81e3f', 0.16]].map(([fill, scale], i) => (
+        <path key={i} d={HEART} fill={String(fill)} transform={`translate(50 42) scale(${scale}) translate(-50 -42)`} />
+      ))}
+    </svg>
+    <figcaption className="font-serif text-xl leading-snug font-semibold italic">Karımı çok seviyorum</figcaption>
+  </figure>
+)
+
 function Nav({ onNavigate }: { onNavigate?: () => void }) {
   return (
     <nav aria-label="Ana menü" className="flex flex-col gap-5">
@@ -67,6 +81,7 @@ export function Shell() {
       <aside className="glass sticky top-4 my-4 ml-4 hidden h-[calc(100dvh-2rem)] flex-col gap-8 overflow-y-auto rounded-3xl px-3 py-6 lg:flex">
         <div className="px-3"><Logo /></div>
         <Nav />
+        <Love />
       </aside>
       <header className="glass sticky top-2 z-30 mx-2 mt-2 flex h-14 items-center justify-between rounded-2xl pr-2 pl-4 lg:hidden">
         <Logo />
@@ -75,6 +90,7 @@ export function Shell() {
           <SheetContent side="left" className="px-3 py-6">
             <SheetTitle className="px-3"><Logo /></SheetTitle>
             <Nav onNavigate={() => setOpen(false)} />
+            <Love />
           </SheetContent>
         </Sheet>
       </header>
