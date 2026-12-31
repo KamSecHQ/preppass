@@ -18,7 +18,7 @@ export function ExamList() {
     },
   })
   return (
-    <Page title="Deneme sınavı" intro="Yazılı bölüm 170 dakika sürer ve notun %80'ini oluşturur. Kalan %20 sözlü sınavdır, Speaking bölümünde prova edebilirsin.">
+    <Page art="hatip" title="Deneme sınavı" intro="Yazılı bölüm 170 dakika sürer ve notun %80'ini oluşturur. Kalan %20 sözlü sınavdır, Speaking bölümünde prova edebilirsin.">
       <Loaded query={exams}>
         {(data) => (
           <div className="space-y-6">

@@ -1,0 +1,130 @@
+<!doctype html>
+<meta charset="utf-8" />
+<title>PrepPass ebru üreticisi</title>
+<p>Arayüzdeki görselleri üretir. Bir ada tıkla, WebP olarak iner.</p>
+<ul id="liste"></ul>
+<script>
+// Matematiksel ebru: her piksel, işlemler sondan başa geri alınarak tekneye damlayan ilk boyaya kadar izlenir.
+// Damla: alanı koruyarak çevresini iter. Tarak: çizgiye uzaklıkla azalan kayma. Biz: merkez etrafında burgu.
+const FRAG = `#version 300 es
+precision highp float;
+uniform vec2 size; uniform float seed; uniform int nd, nt, late, ncol, aa;
+uniform vec4 D[240]; uniform vec4 A[64]; uniform vec4 B[64]; uniform vec3 C[12]; uniform vec3 base;
+uniform float depth;
+out vec4 o;
+float h(vec2 p){ p=fract(p*vec2(123.34,456.21)); p+=dot(p,p+45.32+seed); return fract(p.x*p.y); }
+float n(vec2 p){ vec2 i=floor(p),f=fract(p); f=f*f*(3.-2.*f);
+  return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y); }
+float fbm(vec2 p){ float s=0.,a=.5; for(int i=0;i<5;i++){ s+=a*n(p); p=p*2.03+7.1; a*=.5; } return s; }
+bool drop(vec4 d, inout vec2 p, out float t){
+  vec2 v=p-d.xy; float l=length(v); t=l/d.z; if(l<d.z) return true;
+  p=d.xy+v*sqrt(max(0.,1.-d.z*d.z/(l*l))); return false; }
+vec3 ink(int c, float t, vec2 p){
+  vec3 k = c<0 ? base : C[c];
+  float g=fbm(p*9.)-.5, e=smoothstep(.72,1.,t);
+  k*=1.+depth*(g*.55 - e*.16); return mix(k, base, depth*.22*max(0.,g+.12)); }
+vec3 at(vec2 p){
+  float t;
+  for(int i=nd-1;i>=late;i--) if(drop(D[i],p,t)) return ink(int(D[i].w),t,p);
+  for(int i=nt-1;i>=0;i--){ vec4 a=A[i],b=B[i];
+    if(a.x<1.5){ vec2 m=vec2(cos(a.y),sin(a.y)),q=vec2(-m.y,m.x);
+      float s=b.x, x=dot(p,q)-b.y, k=floor(x/s), d=abs(x-(k+.5)*s);
+      float dir = b.w>.5 && mod(k,2.)>.5 ? -1. : 1.;
+      // Hücre kenarında kayma sıfırlanır, zıt yönlü tarak izleri dikişsiz birleşir
+      p-=m*dir*a.z*(pow(b.z,-d/a.w)-pow(b.z,-.5*s/a.w));
+    } else if(a.x<2.5){ vec2 v=p-a.yz; float d=length(v), w=-b.x*exp(-pow(d/a.w,b.y));
+      p=a.yz+mat2(cos(w),sin(w),-sin(w),cos(w))*v;
+    } else { vec2 m=vec2(cos(a.y),sin(a.y)),q=vec2(-m.y,m.x); p-=q*a.z*sin(dot(p,m)*a.w+b.x); } }
+  for(int i=late-1;i>=0;i--) if(drop(D[i],p,t)) return ink(int(D[i].w),t,p);
+  return ink(-1,0.,p); }
+void main(){
+  vec3 s=vec3(0); for(int i=0;i<aa;i++) for(int j=0;j<aa;j++){
+    vec2 f=(gl_FragCoord.xy+(vec2(i,j)+.5)/float(aa)-.5)/size.y; vec3 c=at(f); s+=c*c; }
+  vec3 c=sqrt(s/float(aa*aa));
+  c+= (h(gl_FragCoord.xy*.013)-.5)*.018*depth; o=vec4(c,1); }`
+
+const rng = (s) => () => ((s = (s * 1664525 + 1013904223) >>> 0) / 4294967296)
+const hex = (c) => [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16) / 255)
+const comb = (angle, amp, fall, space, off = 0, zigzag = 0) => [[1, angle, amp, fall], [space, off, 2, zigzag]]
+const swirl = (x, y, r, turn, k = 1.4) => [[2, x, y, r], [turn, k, 0, 0]]
+const wave = (angle, amp, freq, phase) => [[3, angle, amp, freq], [phase, 0, 0, 0]]
+const H = Math.PI / 2
+
+function battal(r, asp, count, min, max, colours, weights) {
+  const out = []
+  for (let i = 0; i < count; i++) {
+    const size = min + (max - min) * Math.pow(r(), 2.4)
+    let pick = r() * weights.reduce((a, b) => a + b), c = 0
+    while ((pick -= weights[c]) > 0) c++
+    out.push([r() * (asp + 0.3) - 0.15, r() * 1.3 - 0.15, size, c])
+  }
+  return out
+}
+const nests = (r, asp, rows, turn) => {
+  const out = [], cell = 1 / rows
+  for (let y = 0; y < rows; y++) for (let x = 0; x < Math.ceil(asp / cell) + 1; x++)
+    out.push(swirl((x + (y % 2) / 2) * cell, (y + 0.5) * cell, cell * 0.36, turn * (0.85 + r() * 0.3), 1.5))
+  return out
+}
+
+// Mürekkepler: çivit, Boğaz, deniz köpüğü, safran, mercan, gece
+const INK = ['#16306f', '#1f6f8f', '#7fbcc0', '#e2a33a', '#d9603f', '#0d1b3e', '#efe6d2']
+const PAPER = '#f1ebdd'
+const ART = {
+  zemin: { size: [3840, 2160], seed: 11, base: '#f3f6f9', depth: 0.22, colours: ['#dfe9f3', '#e6f0f1', '#f7f1e4', '#d5e2ef', '#f8ebe4', '#fafbfc'], weights: [5, 4, 2, 3, 1, 4],
+    drops: (r, a) => battal(r, a, 150, 0.03, 0.26, 0, ART.zemin.weights), tools: () => [wave(0.5, 0.07, 5, 1), comb(0.35, 0.3, 0.09, 0.62, 0.1, 1), swirl(1.42, 0.32, 0.4, 2.6), swirl(0.3, 0.85, 0.34, -2.2), wave(1.9, 0.03, 9, 2)] },
+  'zemin-koyu': { size: [3840, 2160], seed: 11, base: '#0b1020', depth: 0.5, colours: ['#101a36', '#0e2536', '#1b1a2c', '#142248', '#261a24', '#090d1a'], weights: [5, 4, 2, 3, 1, 4],
+    drops: (r, a) => battal(r, a, 150, 0.03, 0.26, 0, ART.zemin.weights), tools: () => ART.zemin.tools() },
+  bogaz: { size: [3840, 2160], seed: 29, base: PAPER, depth: 1, colours: INK, weights: [6, 5, 4, 1.6, 1, 4, 3],
+    drops: (r, a) => battal(r, a, 210, 0.012, 0.2, 0, ART.bogaz.weights), tools: () => [wave(0.2, 0.05, 6, 0), comb(0.12, 0.42, 0.07, 0.36, 0.05, 1), swirl(1.38, 0.56, 0.36, 3.4), swirl(0.42, 0.28, 0.26, -2.8), wave(1.4, 0.025, 8, 1)] },
+  battal: { size: [2400, 1200], seed: 5, base: PAPER, depth: 1, colours: INK, weights: [5, 4, 4, 2, 1.4, 2, 4],
+    drops: (r, a) => battal(r, a, 230, 0.012, 0.17, 0, ART.battal.weights), tools: () => [wave(0.6, 0.012, 9, 1)] },
+  gelgit: { size: [2400, 1200], seed: 8, base: PAPER, depth: 1, colours: INK, weights: [6, 3, 3, 3, 1, 3, 4],
+    drops: (r, a) => battal(r, a, 200, 0.012, 0.13, 0, ART.gelgit.weights), tools: () => [comb(0, 0.8, 0.07, 0.2, 0, 1), comb(H, 0.3, 0.05, 0.17, 0.02, 1)] },
+  tarakli: { size: [2400, 1200], seed: 17, base: PAPER, depth: 1, colours: INK, weights: [4, 6, 4, 1.5, 0.8, 2, 4],
+    drops: (r, a) => battal(r, a, 210, 0.012, 0.14, 0, ART.tarakli.weights), tools: () => [comb(0, 0.6, 0.06, 0.22, 0, 1), comb(H, 0.11, 0.016, 0.062, 0, 0)] },
+  dalga: { size: [2400, 1200], seed: 23, base: PAPER, depth: 1, colours: INK, weights: [3, 5, 7, 1, 1, 2, 4],
+    drops: (r, a) => battal(r, a, 200, 0.012, 0.15, 0, ART.dalga.weights), tools: () => [comb(0, 0.9, 0.08, 0.26, 0, 1), wave(0, 0.07, 7, 0), wave(0.1, 0.02, 21, 1)] },
+  sal: { size: [2400, 1200], seed: 31, base: PAPER, depth: 1, colours: INK, weights: [6, 2, 2, 2, 3, 4, 4],
+    drops: (r, a) => battal(r, a, 200, 0.012, 0.14, 0, ART.sal.weights), tools: () => [comb(0, 0.4, 0.05, 0.2, 0, 1), swirl(0.45, 0.5, 0.3, 3), swirl(1.05, 0.42, 0.3, -3), swirl(1.62, 0.6, 0.3, 3)] },
+  bulbul: { size: [2400, 1200], seed: 41, base: PAPER, depth: 1, colours: INK, weights: [4, 3, 3, 4, 2.4, 3, 4],
+    drops: (r, a) => battal(r, a, 220, 0.012, 0.12, 0, ART.bulbul.weights), tools: (r, a) => nests(r, a, 3, 5.5) },
+  hatip: { size: [2400, 1200], seed: 53, base: PAPER, depth: 1, colours: INK, weights: [2, 3, 6, 0.4, 0.3, 0.8, 6],
+    drops: (r, a) => battal(r, a, 130, 0.012, 0.13, 0, ART.hatip.weights), tools: () => [wave(0.4, 0.02, 7, 0)],
+    late: (r, a) => { const out = [], n = 4; for (let y = 0; y < n; y++) for (let x = 0; x < n * a; x++) { const c = [(x + 0.5) / n, (y + 0.5) / n]
+      const set = r() < 0.34 ? [5, 0, 0] : [[0, 6, 1][x % 3], 6, [3, 4, 1][(x + y) % 3]]
+      ;[0.052, 0.042, 0.03].forEach((s, i) => out.push([...c, s, set[i]])) } return out } },
+}
+
+function render(name, scale = 1) {
+  const a = ART[name], [w, h] = a.size.map((v) => Math.round(v * scale)), asp = w / h, r = rng(a.seed)
+  const early = a.drops(r, asp), tools = a.tools(r, asp), late = a.late?.(r, asp) ?? [], drops = [...early, ...late]
+  const canvas = Object.assign(document.createElement('canvas'), { width: w, height: h })
+  const gl = canvas.getContext('webgl2', { preserveDrawingBuffer: true }), pr = gl.createProgram()
+  for (const [type, src] of [[gl.VERTEX_SHADER, '#version 300 es\nin vec2 p;void main(){gl_Position=vec4(p,0,1);}'], [gl.FRAGMENT_SHADER, FRAG]]) {
+    const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s)
+    if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(s))
+    gl.attachShader(pr, s)
+  }
+  gl.linkProgram(pr); if (!gl.getProgramParameter(pr, gl.LINK_STATUS)) throw new Error(gl.getProgramInfoLog(pr))
+  gl.useProgram(pr)
+  gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer())
+  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW)
+  gl.enableVertexAttribArray(0); gl.bindAttribLocation(pr, 0, 'p'); gl.vertexAttribPointer(gl.getAttribLocation(pr, 'p'), 2, gl.FLOAT, false, 0, 0)
+  const u = (n) => gl.getUniformLocation(pr, n)
+  gl.uniform2f(u('size'), w, h); gl.uniform1f(u('seed'), a.seed); gl.uniform1f(u('depth'), a.depth); gl.uniform1i(u('aa'), 3)
+  gl.uniform1i(u('nd'), drops.length); gl.uniform1i(u('late'), early.length); gl.uniform1i(u('nt'), tools.length)
+  gl.uniform4fv(u('D'), drops.flat()); gl.uniform4fv(u('A'), tools.map((t) => t[0]).flat()); gl.uniform4fv(u('B'), tools.map((t) => t[1]).flat())
+  gl.uniform3fv(u('C'), a.colours.map(hex).flat()); gl.uniform3fv(u('base'), hex(a.base))
+  gl.viewport(0, 0, w, h); gl.enable(gl.SCISSOR_TEST)
+  const px = new Uint8Array(4)
+  for (let y = 0; y < h; y += 240) for (let x = 0; x < w; x += 240) { gl.scissor(x, y, 240, 240); gl.drawArrays(gl.TRIANGLES, 0, 3); gl.readPixels(x, y, 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, px) }
+  return canvas
+}
+for (const name in ART) {
+  const li = document.createElement('li'), b = document.createElement('button')
+  b.textContent = name
+  b.onclick = () => { const l = document.createElement('a'); l.download = `${name}.webp`; l.href = render(name).toDataURL('image/webp', 0.84); l.click() }
+  li.append(b); document.getElementById('liste').append(li)
+}
+</script>

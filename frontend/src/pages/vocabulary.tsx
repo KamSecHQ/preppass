@@ -17,7 +17,7 @@ export function VocabularyList({ level: initial }: { level: 'B1' | 'B2' }) {
   const term = search.trim()
   const found = useQuery({ queryKey: ['word-search', term], enabled: term.length > 1, queryFn: () => api<Word[]>(`/vocabulary/search${query({ q: term })}`) })
   return (
-    <Page title="Vocabulary" intro="Kelimeler seviye, ünite ve chapter sırasıyla. Tekrar zamanlarını aralıklı tekrar belirler."
+    <Page art="battal" title="Vocabulary" intro="Kelimeler seviye, ünite ve chapter sırasıyla. Tekrar zamanlarını aralıklı tekrar belirler."
       actions={<LinkButton size="lg" to={`/vocabulary/tekrar?level=${level}`}>{level} kelimelerini çalış</LinkButton>}>
       <div className="mb-6 flex flex-wrap items-center gap-3">
         <Choice label="Seviye" value={level} onChange={setLevel} options={[{ value: 'B1', label: 'B1' }, { value: 'B2', label: 'B2' }]} />
@@ -193,7 +193,7 @@ function Deck({ initial, restart }: { initial: ReviewCard[]; restart: () => void
         {open && <WordDetails word={card} />}
       </section>
       {rate.error && <div className="mt-4"><ErrorNote error={rate.error} /></div>}
-      <div className="sticky bottom-0 mt-4 bg-background py-3">
+      <div className="glass sticky bottom-3 mt-4 rounded-2xl p-3">
         {open ? (
           <div className="grid grid-cols-4 gap-2" role="group" aria-label="Ne kadar hatırladın?">
             {RATINGS.map(({ rating, label }) => (

@@ -61,6 +61,10 @@ Dolaylı paketler: MIT, BSD, Apache-2.0, PSF-2.0, MIT-CMU; yalnızca geliştirme
 
 Resmî `python:3.13-slim`, `node:26-alpine` ve `nginx:1.29-alpine` imajları. İmaj içindeki yazılımlar kendi lisanslarına tabidir.
 
+## Görseller
+
+Arayüzdeki ebru görselleri (`frontend/public/art/`) hazır görsel değildir; `frontend/art/ebru.html` tarafından hesaplanarak bu proje için üretildi.
+
 ## İçerik
 
 - Sorular, metinler, konu anlatımları, görevler ve Türkçe kelime karşılıkları PrepPass için yazıldı.

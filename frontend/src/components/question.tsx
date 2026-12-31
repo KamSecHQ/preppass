@@ -58,8 +58,8 @@ export function QuestionCard({ question, number, value, onChange, result, childr
               <label key={key} className={cn('flex min-h-11 items-start gap-3 rounded-lg px-2 py-2 has-focus-visible:ring-3 has-focus-visible:ring-ring/50',
                 !locked && 'cursor-pointer hover:bg-accent', right && 'bg-success/10', result && chosen && !right && 'bg-destructive/10')}>
                 <input type="radio" className="sr-only" name={question.id} checked={chosen} disabled={locked} onChange={() => onChange?.([key])} />
-                <span aria-hidden className={cn('grid size-7 shrink-0 place-items-center rounded-full border-[1.5px] border-input text-xs font-semibold transition-colors',
-                  chosen && 'border-primary bg-primary text-primary-foreground',
+                <span aria-hidden className={cn('grid size-7 shrink-0 place-items-center rounded-full border-[1.5px] border-input bg-popover/60 text-xs font-semibold transition-colors',
+                  chosen && 'balon border-primary bg-primary text-primary-foreground',
                   right && 'border-success bg-success text-background', result && chosen && !right && 'border-destructive bg-destructive text-background')}>
                   {right ? <Check className="size-4" /> : result && chosen ? <X className="size-4" /> : key}
                 </span>

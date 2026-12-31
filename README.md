@@ -1,6 +1,8 @@
 # PrepPass
 
-Bahçeşehir Üniversitesi (BAU) İngilizce Yeterlik Sınavı'na hazırlık uygulaması. Tamamen bu bilgisayarda çalışır, dışarıya veri göndermez.
+Bahçeşehir Üniversitesi (BAU) İngilizce Yeterlik Sınavı'na hazırlık uygulaması. Üniversitenin resmî uygulaması değildir.
+
+**Web sürümü:** <https://kamsechq.github.io/preppass/>. Hesap gerekmez; ilerleme, yazılar ve ses kayıtları ziyaretçinin kendi tarayıcısında kalır.
 
 | Bölüm | Ne yapar |
 | --- | --- |
@@ -51,6 +53,14 @@ cd backend && .venv/bin/python -m pytest     # testler
 cd frontend && npm run build && npm run lint # tür denetimi, derleme, lint
 ```
 
+## Web sürümü
+
+`main` dalına her gönderimde `.github/workflows/pages.yml` siteyi GitHub Pages'te yayımlar. Bu sürümde sunucu yoktur: `frontend/src/lib/local.ts`, FastAPI uçlarının aynısını tarayıcıda çalıştırır. Arka uçta bir kural değişirse orada da değiştirilmelidir. Kelime tanımları ve örnekleri `content/web/word-lists.json` dosyasındaki özgün metinlerdir.
+
+```sh
+cd frontend && npm run build:web && npx vite preview
+```
+
 ## İçerik
 
 | Yer | İçerik | Depoda mı? |
@@ -79,8 +89,12 @@ Depo yeni klonlandıysa kelime listeleri boştur. `b1-word-list.pdf` ve `b2-word
 backend/.venv/bin/python backend/scripts/convert_wordlist.py
 ```
 
+## Görseller
+
+`frontend/art/ebru.html` dosyasını Chrome'da açıp bir ada tıklayınca ilgili ebru WebP olarak iner; `frontend/public/art/` altına koy. Renkler ve desenler dosyadaki `INK` ve `ART` tanımlarındadır.
+
 ## Ayarlar
 
 Ortam değişkenleri: `PREPPASS_DATA_DIR`, `PREPPASS_CONTENT_DIR`, `PREPPASS_TIMEZONE` (Europe/Istanbul), `PREPPASS_NEW_WORDS_PER_DAY` (20), `PREPPASS_MAX_RECORDING_MB` (25), `PREPPASS_AUTO_IMPORT` (true).
 
-Uygulama tek kullanıcılıdır ve oturum açma yoktur; bu haliyle ağa açma. Kaynakların lisansları: [CREDITS.md](CREDITS.md).
+Sunuculu (Docker) sürüm tek kullanıcılıdır ve oturum açma yoktur; bu haliyle ağa açma. Kaynakların lisansları: [CREDITS.md](CREDITS.md).

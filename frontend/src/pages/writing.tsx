@@ -14,7 +14,7 @@ export function WritingList() {
   const tasks = useQuery({ queryKey: ['writing-tasks'], queryFn: () => api<WritingTask[]>('/writing/tasks') })
   const submissions = useQuery({ queryKey: ['submissions'], queryFn: () => api<Submission[]>('/writing/submissions') })
   return (
-    <Page title="Writing" intro="Sınavdaki gibi: 70 dakikada 300-350 kelimelik bir essay. Taslağın yazarken kaydedilir.">
+    <Page art="sal" title="Writing" intro="Sınavdaki gibi: 70 dakikada 300-350 kelimelik bir essay. Taslağın yazarken kaydedilir.">
       <Loaded query={tasks}>
         {(data) => (
           <ul className="panel divide-y">

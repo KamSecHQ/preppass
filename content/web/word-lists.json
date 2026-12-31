@@ -1,0 +1,5758 @@
+{
+ "schema_version": 1,
+ "source": "PrepPass özgün tanım ve örnekler; web sürümü kullanır",
+ "word_lists": [
+  {
+   "id": "b1-u1-c1",
+   "title": "Unit 1: Learning, Chapter 1",
+   "level": "B1",
+   "week_id": "b1-w1",
+   "unit": 1,
+   "unit_title": "Learning",
+   "chapter": 1,
+   "chapter_title": "",
+   "words": [
+    {
+     "id": "b1-u1-progress",
+     "term": "progress",
+     "pos": [
+      "noun",
+      "verb"
+     ],
+     "definition_en": "movement towards a goal or a better level",
+     "meaning_tr": "ilerleme; ilerlemek",
+     "examples": [
+      "After three months of daily practice, her progress surprised everyone."
+     ]
+    },
+    {
+     "id": "b1-u1-acquire",
+     "term": "acquire",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to get a skill, a habit or a thing over time",
+     "meaning_tr": "edinmek, kazanmak",
+     "examples": [
+      "Children acquire new sounds much faster than adults."
+     ]
+    },
+    {
+     "id": "b1-u1-bilingual",
+     "term": "bilingual",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "using two languages equally well",
+     "meaning_tr": "iki dilli",
+     "examples": [
+      "Our neighbour is bilingual, so she switches between Turkish and German all day."
+     ]
+    },
+    {
+     "id": "b1-u1-native",
+     "term": "native",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "connected with the place or language you were born into",
+     "meaning_tr": "ana (dil), yerli",
+     "examples": [
+      "Although he lives in Oslo, his native language is Greek."
+     ]
+    },
+    {
+     "id": "b1-u1-derive",
+     "term": "derive",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to come from a particular source",
+     "meaning_tr": "türemek, kaynaklanmak",
+     "examples": [
+      "Many scientific terms derive from Latin."
+     ]
+    },
+    {
+     "id": "b1-u1-fluent",
+     "term": "fluent",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "speaking a language easily and without many pauses",
+     "meaning_tr": "akıcı",
+     "examples": [
+      "You don't have to be perfect to be fluent."
+     ]
+    },
+    {
+     "id": "b1-u1-succeed",
+     "term": "succeed",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to manage to do what you were trying to do",
+     "meaning_tr": "başarmak",
+     "examples": [
+      "If the first plan fails, the second one may succeed."
+     ]
+    },
+    {
+     "id": "b1-u1-explanation",
+     "term": "explanation",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "words that make something clear",
+     "meaning_tr": "açıklama",
+     "examples": [
+      "The guide gave a short explanation of how the machine works."
+     ]
+    },
+    {
+     "id": "b1-u1-revise",
+     "term": "revise",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to study something again before a test",
+     "meaning_tr": "(sınav için) tekrar etmek",
+     "examples": [
+      "I revise my notes on the ferry every morning."
+     ]
+    },
+    {
+     "id": "b1-u1-enroll",
+     "term": "enroll",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to join a course or school officially",
+     "meaning_tr": "kaydolmak",
+     "examples": [
+      "More than fifty people want to enroll in the evening course."
+     ]
+    },
+    {
+     "id": "b1-u1-significant",
+     "term": "significant",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "large or important enough to be noticed",
+     "meaning_tr": "önemli, kayda değer",
+     "examples": [
+      "There was a significant rise in the number of visitors this summer."
+     ]
+    },
+    {
+     "id": "b1-u1-extensive",
+     "term": "extensive",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "covering a wide area or full of detail",
+     "meaning_tr": "geniş, kapsamlı",
+     "examples": [
+      "He made extensive notes during the museum visit."
+     ]
+    },
+    {
+     "id": "b1-u1-expand",
+     "term": "expand",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to become bigger or to make something bigger",
+     "meaning_tr": "genişletmek, büyütmek",
+     "examples": [
+      "The bakery plans to expand into the shop next door."
+     ]
+    },
+    {
+     "id": "b1-u1-pleasure",
+     "term": "pleasure",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a feeling of enjoyment",
+     "meaning_tr": "zevk, keyif",
+     "examples": [
+      "Reading in the garden is my greatest pleasure."
+     ]
+    },
+    {
+     "id": "b1-u1-improve",
+     "term": "improve",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to become better or make something better",
+     "meaning_tr": "geliştirmek, iyileştirmek",
+     "examples": [
+      "Regular sleep can improve your memory."
+     ]
+    },
+    {
+     "id": "b1-u1-involve",
+     "term": "involve",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to have something as a necessary part",
+     "meaning_tr": "içermek, dahil etmek",
+     "examples": [
+      "The job will involve a lot of travelling."
+     ]
+    },
+    {
+     "id": "b1-u1-effective",
+     "term": "effective",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "producing the result you want",
+     "meaning_tr": "etkili",
+     "examples": [
+      "Short breaks are an effective way to stay focused."
+     ]
+    },
+    {
+     "id": "b1-u1-recognize",
+     "term": "recognize",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to see a face or thing and realise you already know it",
+     "meaning_tr": "tanımak",
+     "examples": [
+      "I didn't recognize my old teacher without his beard."
+     ]
+    },
+    {
+     "id": "b1-u1-familiar",
+     "term": "familiar",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "well known to you",
+     "meaning_tr": "tanıdık, aşina",
+     "examples": [
+      "The melody sounded familiar, but I couldn't name the song."
+     ]
+    },
+    {
+     "id": "b1-u1-context",
+     "term": "context",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "the words or situation around something that help explain it",
+     "meaning_tr": "bağlam",
+     "examples": [
+      "Try to guess the meaning of the word from its context."
+     ]
+    },
+    {
+     "id": "b1-u1-require",
+     "term": "require",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to need something",
+     "meaning_tr": "gerektirmek",
+     "examples": [
+      "These plants require very little water."
+     ]
+    },
+    {
+     "id": "b1-u1-adequately",
+     "term": "adequately",
+     "pos": [
+      "adverb"
+     ],
+     "definition_en": "well enough for a particular purpose",
+     "meaning_tr": "yeterli biçimde",
+     "examples": [
+      "The hikers were not adequately dressed for the snow."
+     ]
+    },
+    {
+     "id": "b1-u1-proficient",
+     "term": "proficient",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "skilled because of training and practice",
+     "meaning_tr": "yetkin, usta",
+     "examples": [
+      "She is proficient in three programming languages."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-u1-c2",
+   "title": "Unit 1: Learning, Chapter 2",
+   "level": "B1",
+   "week_id": "b1-w1",
+   "unit": 1,
+   "unit_title": "Learning",
+   "chapter": 2,
+   "chapter_title": "",
+   "words": [
+    {
+     "id": "b1-u1-overseas",
+     "term": "overseas",
+     "pos": [
+      "adverb"
+     ],
+     "definition_en": "in or to a country across the sea",
+     "meaning_tr": "yurt dışında, denizaşırı",
+     "examples": [
+      "My cousin has been working overseas since May."
+     ]
+    },
+    {
+     "id": "b1-u1-gain",
+     "term": "gain",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to get something useful, usually little by little",
+     "meaning_tr": "kazanmak, elde etmek",
+     "examples": [
+      "Volunteers gain valuable experience at the festival."
+     ]
+    },
+    {
+     "id": "b1-u1-broaden",
+     "term": "broaden",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to make something wider or more varied",
+     "meaning_tr": "genişletmek",
+     "examples": [
+      "Meeting people from other cultures can broaden your mind."
+     ]
+    },
+    {
+     "id": "b1-u1-border",
+     "term": "border",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "the line between two countries",
+     "meaning_tr": "sınır",
+     "examples": [
+      "The train stopped for an hour at the border."
+     ]
+    },
+    {
+     "id": "b1-u1-policy",
+     "term": "policy",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a plan of action chosen by a government or organisation",
+     "meaning_tr": "politika, ilke",
+     "examples": [
+      "The café has a strict no-phone policy at weekends."
+     ]
+    },
+    {
+     "id": "b1-u1-distance",
+     "term": "distance",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "how far apart two places are",
+     "meaning_tr": "mesafe, uzaklık",
+     "examples": [
+      "The distance between the two villages is only four kilometres."
+     ]
+    },
+    {
+     "id": "b1-u1-select",
+     "term": "select",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to choose carefully",
+     "meaning_tr": "seçmek",
+     "examples": [
+      "The coach will select eleven players tomorrow."
+     ]
+    },
+    {
+     "id": "b1-u1-find-out",
+     "term": "find out",
+     "pos": [
+      "phrasal verb"
+     ],
+     "definition_en": "to learn a fact you did not know",
+     "meaning_tr": "öğrenmek, ortaya çıkarmak",
+     "examples": [
+      "How did you find out about the surprise party?"
+     ]
+    },
+    {
+     "id": "b1-u1-appropriate",
+     "term": "appropriate",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "suitable for the place, time or people",
+     "meaning_tr": "uygun",
+     "examples": [
+      "Jeans are not appropriate for a formal dinner."
+     ]
+    },
+    {
+     "id": "b1-u1-consider",
+     "term": "consider",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to think carefully about something",
+     "meaning_tr": "düşünmek, göz önünde bulundurmak",
+     "examples": [
+      "Please consider the cost before you decide."
+     ]
+    },
+    {
+     "id": "b1-u1-cope",
+     "term": "cope",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to handle a hard situation without giving up",
+     "meaning_tr": "başa çıkmak",
+     "examples": [
+      "New parents often cope with very little sleep."
+     ]
+    },
+    {
+     "id": "b1-u1-estimate",
+     "term": "estimate",
+     "pos": [
+      "verb",
+      "noun"
+     ],
+     "definition_en": "to make a careful guess about a number or size",
+     "meaning_tr": "tahmin etmek; tahmin",
+     "examples": [
+      "Experts estimate that the bridge is eight hundred years old."
+     ]
+    },
+    {
+     "id": "b1-u1-efficiently",
+     "term": "efficiently",
+     "pos": [
+      "adverb"
+     ],
+     "definition_en": "without wasting time or energy",
+     "meaning_tr": "verimli biçimde",
+     "examples": [
+      "The new system uses electricity more efficiently."
+     ]
+    },
+    {
+     "id": "b1-u1-isolation",
+     "term": "isolation",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "the state of being separated from others",
+     "meaning_tr": "yalıtılmışlık, tecrit",
+     "examples": [
+      "The lighthouse keeper got used to the isolation."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-u2-c1",
+   "title": "Unit 2: The Mind, Chapter 1",
+   "level": "B1",
+   "week_id": "b1-w2",
+   "unit": 2,
+   "unit_title": "The Mind",
+   "chapter": 1,
+   "chapter_title": "",
+   "words": [
+    {
+     "id": "b1-u2-addict",
+     "term": "addict",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a person who cannot stop doing or taking something harmful",
+     "meaning_tr": "bağımlı (kişi)",
+     "examples": [
+      "He calls himself a coffee addict, but he only drinks two cups."
+     ]
+    },
+    {
+     "id": "b1-u2-statement",
+     "term": "statement",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "something that a person says or writes formally",
+     "meaning_tr": "ifade, açıklama",
+     "examples": [
+      "The actor made a short statement to the press."
+     ]
+    },
+    {
+     "id": "b1-u2-threat",
+     "term": "threat",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "something that may cause harm",
+     "meaning_tr": "tehdit",
+     "examples": [
+      "Plastic is a serious threat to sea turtles."
+     ]
+    },
+    {
+     "id": "b1-u2-satisfaction",
+     "term": "satisfaction",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "the good feeling of getting what you wanted",
+     "meaning_tr": "memnuniyet, tatmin",
+     "examples": [
+      "Fixing the old radio gave him great satisfaction."
+     ]
+    },
+    {
+     "id": "b1-u2-realistic",
+     "term": "realistic",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "based on what is really possible",
+     "meaning_tr": "gerçekçi",
+     "examples": [
+      "Set a realistic goal, such as ten new words a day."
+     ]
+    },
+    {
+     "id": "b1-u2-lasting",
+     "term": "lasting",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "continuing for a long time",
+     "meaning_tr": "kalıcı",
+     "examples": [
+      "The trip left a lasting impression on the children."
+     ]
+    },
+    {
+     "id": "b1-u2-activate",
+     "term": "activate",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to make something start working",
+     "meaning_tr": "etkinleştirmek",
+     "examples": [
+      "Press the green button to activate the alarm."
+     ]
+    },
+    {
+     "id": "b1-u2-long-term",
+     "term": "long-term",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "continuing far into the future",
+     "meaning_tr": "uzun vadeli",
+     "examples": [
+      "We need a long-term plan, not a quick repair."
+     ]
+    },
+    {
+     "id": "b1-u2-idealise",
+     "term": "idealise",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to imagine that a person or thing is perfect and ignore the faults",
+     "meaning_tr": "idealleştirmek, gözünde büyütmek",
+     "examples": [
+      "People often idealise the past and forget its problems."
+     ]
+    },
+    {
+     "id": "b1-u2-emotional",
+     "term": "emotional",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "connected with strong feelings",
+     "meaning_tr": "duygusal",
+     "examples": [
+      "Saying goodbye to the team was an emotional moment."
+     ]
+    },
+    {
+     "id": "b1-u2-attachment",
+     "term": "attachment",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a close emotional bond",
+     "meaning_tr": "bağlılık; (e-posta) eki",
+     "examples": [
+      "She has a deep attachment to her grandmother's house."
+     ]
+    },
+    {
+     "id": "b1-u2-attract",
+     "term": "attract",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to make someone interested or come closer",
+     "meaning_tr": "çekmek, cezbetmek",
+     "examples": [
+      "Bright flowers attract bees."
+     ]
+    },
+    {
+     "id": "b1-u2-go-through",
+     "term": "go through",
+     "pos": [
+      "phrasal verb"
+     ],
+     "definition_en": "to experience a difficult period",
+     "meaning_tr": "(zor bir dönem) yaşamak, geçirmek",
+     "examples": [
+      "Friends help us when we go through hard times."
+     ]
+    },
+    {
+     "id": "b1-u2-break-up",
+     "term": "break up",
+     "pos": [
+      "phrasal verb"
+     ],
+     "definition_en": "to stop being a couple",
+     "meaning_tr": "ayrılmak (ilişki)",
+     "examples": [
+      "They decided to break up but remained good friends."
+     ]
+    },
+    {
+     "id": "b1-u2-date",
+     "term": "date",
+     "pos": [
+      "verb",
+      "noun"
+     ],
+     "definition_en": "a planned romantic meeting with someone",
+     "meaning_tr": "randevu; biriyle çıkmak",
+     "examples": [
+      "On their first date they got lost in the old town."
+     ]
+    },
+    {
+     "id": "b1-u2-bother",
+     "term": "bother",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to annoy or worry someone",
+     "meaning_tr": "rahatsız etmek, canını sıkmak",
+     "examples": [
+      "Does the noise from the street bother you?"
+     ]
+    },
+    {
+     "id": "b1-u2-cheat",
+     "term": "cheat",
+     "pos": [
+      "verb",
+      "noun"
+     ],
+     "definition_en": "to act dishonestly to get an advantage",
+     "meaning_tr": "aldatmak",
+     "examples": [
+      "He lost his place because he tried to cheat in the exam."
+     ]
+    },
+    {
+     "id": "b1-u2-dramatic",
+     "term": "dramatic",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "sudden, exciting or exaggerated",
+     "meaning_tr": "abartılı; çarpıcı, ani",
+     "examples": [
+      "There was a dramatic change in the weather overnight."
+     ]
+    },
+    {
+     "id": "b1-u2-unreasonable",
+     "term": "unreasonable",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "not fair or sensible",
+     "meaning_tr": "mantıksız, makul olmayan",
+     "examples": [
+      "Asking for an answer in five minutes is unreasonable."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-u2-c2",
+   "title": "Unit 2: The Mind, Chapter 2",
+   "level": "B1",
+   "week_id": "b1-w3",
+   "unit": 2,
+   "unit_title": "The Mind",
+   "chapter": 2,
+   "chapter_title": "",
+   "words": [
+    {
+     "id": "b1-u2-impulse",
+     "term": "impulse",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a sudden wish to do something without thinking",
+     "meaning_tr": "dürtü, ani istek",
+     "examples": [
+      "On an impulse, I bought a ticket to Izmir."
+     ]
+    },
+    {
+     "id": "b1-u2-proof",
+     "term": "proof",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "facts that show something is true",
+     "meaning_tr": "kanıt",
+     "examples": [
+      "You will need proof of your address."
+     ]
+    },
+    {
+     "id": "b1-u2-verdict",
+     "term": "verdict",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "the decision of a court or jury",
+     "meaning_tr": "jüri/mahkeme kararı",
+     "examples": [
+      "The crowd waited outside to hear the verdict."
+     ]
+    },
+    {
+     "id": "b1-u2-guilty",
+     "term": "guilty",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "responsible for doing something wrong",
+     "meaning_tr": "suçlu",
+     "examples": [
+      "The dog looked guilty next to the broken vase."
+     ]
+    },
+    {
+     "id": "b1-u2-clue",
+     "term": "clue",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "something that helps you solve a problem or mystery",
+     "meaning_tr": "ipucu",
+     "examples": [
+      "A muddy footprint was the only clue."
+     ]
+    },
+    {
+     "id": "b1-u2-crime",
+     "term": "crime",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "an action that breaks the law",
+     "meaning_tr": "suç",
+     "examples": [
+      "Stealing someone's password is a crime."
+     ]
+    },
+    {
+     "id": "b1-u2-arrest",
+     "term": "arrest",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to catch someone and take them to the police station",
+     "meaning_tr": "tutuklamak",
+     "examples": [
+      "Officers arrested two men near the harbour."
+     ]
+    },
+    {
+     "id": "b1-u2-confess",
+     "term": "confess",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to tell others about your own mistake or crime",
+     "meaning_tr": "itiraf etmek",
+     "examples": [
+      "I must confess that I ate the last piece of cake."
+     ]
+    },
+    {
+     "id": "b1-u2-murder",
+     "term": "murder",
+     "pos": [
+      "verb",
+      "noun"
+     ],
+     "definition_en": "the crime of killing someone on purpose",
+     "meaning_tr": "cinayet; öldürmek",
+     "examples": [
+      "The novel begins with a murder on a night train."
+     ]
+    },
+    {
+     "id": "b1-u2-victim",
+     "term": "victim",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a person who is harmed by a crime or an event",
+     "meaning_tr": "kurban, mağdur",
+     "examples": [
+      "Neighbours collected money for the victim of the fire."
+     ]
+    },
+    {
+     "id": "b1-u2-sentence",
+     "term": "sentence",
+     "pos": [
+      "verb",
+      "noun"
+     ],
+     "definition_en": "a punishment given by a court",
+     "meaning_tr": "ceza; mahkûm etmek",
+     "examples": [
+      "The judge gave him a two-year sentence."
+     ]
+    },
+    {
+     "id": "b1-u2-suspect",
+     "term": "suspect",
+     "pos": [
+      "verb",
+      "noun"
+     ],
+     "definition_en": "a person who may have done something wrong",
+     "meaning_tr": "şüphelenmek; şüpheli",
+     "examples": [
+      "The main suspect was at the cinema that evening."
+     ]
+    },
+    {
+     "id": "b1-u2-joy",
+     "term": "joy",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "the feeling of being extremely happy",
+     "meaning_tr": "neşe, sevinç",
+     "examples": [
+      "The children shouted with joy when the snow started."
+     ]
+    },
+    {
+     "id": "b1-u2-torture",
+     "term": "torture",
+     "pos": [
+      "verb",
+      "noun"
+     ],
+     "definition_en": "causing someone terrible pain on purpose",
+     "meaning_tr": "işkence; işkence etmek",
+     "examples": [
+      "International law forbids torture in every situation."
+     ]
+    },
+    {
+     "id": "b1-u2-urge",
+     "term": "urge",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a strong wish that is hard to control",
+     "meaning_tr": "güçlü istek, dürtü",
+     "examples": [
+      "He felt an urge to laugh during the meeting."
+     ]
+    },
+    {
+     "id": "b1-u2-interrupt",
+     "term": "interrupt",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to stop someone while they are speaking or working",
+     "meaning_tr": "sözünü kesmek, bölmek",
+     "examples": [
+      "Please don't interrupt your sister when she is talking."
+     ]
+    },
+    {
+     "id": "b1-u2-self-destructive",
+     "term": "self-destructive",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "harming yourself by your own behaviour",
+     "meaning_tr": "kendine zarar veren",
+     "examples": [
+      "Staying up all night before exams is a self-destructive habit."
+     ]
+    },
+    {
+     "id": "b1-u2-introvert",
+     "term": "introvert",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a quiet person who gets energy from being alone",
+     "meaning_tr": "içe dönük kişi",
+     "examples": [
+      "As an introvert, she prefers small dinners to big parties."
+     ]
+    },
+    {
+     "id": "b1-u2-depression",
+     "term": "depression",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a medical condition of deep, long-lasting sadness",
+     "meaning_tr": "depresyon, çökkünlük",
+     "examples": [
+      "Exercise can support the treatment of depression."
+     ]
+    },
+    {
+     "id": "b1-u2-anxiety",
+     "term": "anxiety",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a strong feeling of worry",
+     "meaning_tr": "kaygı",
+     "examples": [
+      "Slow breathing can reduce anxiety before a speech."
+     ]
+    },
+    {
+     "id": "b1-u2-phobia",
+     "term": "phobia",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a very strong fear of something specific",
+     "meaning_tr": "fobi",
+     "examples": [
+      "Because of his phobia, he never takes the lift."
+     ]
+    },
+    {
+     "id": "b1-u2-puberty",
+     "term": "puberty",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "the time when a child's body becomes an adult's",
+     "meaning_tr": "ergenlik",
+     "examples": [
+      "Voices often change during puberty."
+     ]
+    },
+    {
+     "id": "b1-u2-procrastination",
+     "term": "procrastination",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "the habit of delaying things you should do",
+     "meaning_tr": "erteleme alışkanlığı",
+     "examples": [
+      "Procrastination turned a one-hour task into a one-week problem."
+     ]
+    },
+    {
+     "id": "b1-u2-consequence",
+     "term": "consequence",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a result of an action",
+     "meaning_tr": "sonuç",
+     "examples": [
+      "Every decision has at least one consequence."
+     ]
+    },
+    {
+     "id": "b1-u2-overcome",
+     "term": "overcome",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to defeat or control a difficulty",
+     "meaning_tr": "üstesinden gelmek",
+     "examples": [
+      "It took her years to overcome her fear of flying."
+     ]
+    },
+    {
+     "id": "b1-u2-put-off",
+     "term": "put off",
+     "pos": [
+      "phrasal verb"
+     ],
+     "definition_en": "to move something to a later time",
+     "meaning_tr": "ertelemek",
+     "examples": [
+      "Don't put off your visit to the dentist."
+     ]
+    },
+    {
+     "id": "b1-u2-pressure",
+     "term": "pressure",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "the stress of having too much expected of you",
+     "meaning_tr": "baskı",
+     "examples": [
+      "He works well under pressure."
+     ]
+    },
+    {
+     "id": "b1-u2-suffer",
+     "term": "suffer",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to experience pain or something unpleasant",
+     "meaning_tr": "acı çekmek, muzdarip olmak",
+     "examples": [
+      "Many office workers suffer from back pain."
+     ]
+    },
+    {
+     "id": "b1-u2-self-esteem",
+     "term": "self-esteem",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "the respect and confidence you have for yourself",
+     "meaning_tr": "özsaygı",
+     "examples": [
+      "Learning to swim raised his self-esteem."
+     ]
+    },
+    {
+     "id": "b1-u2-struggle",
+     "term": "struggle",
+     "pos": [
+      "verb",
+      "noun"
+     ],
+     "definition_en": "to try hard to do something difficult",
+     "meaning_tr": "mücadele etmek; mücadele",
+     "examples": [
+      "Small shops struggle to compete with online stores."
+     ]
+    },
+    {
+     "id": "b1-u2-insecure",
+     "term": "insecure",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "not confident about yourself",
+     "meaning_tr": "özgüvensiz",
+     "examples": [
+      "He felt insecure among so many experienced players."
+     ]
+    },
+    {
+     "id": "b1-u2-deadline",
+     "term": "deadline",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "the final moment for handing in or completing work",
+     "meaning_tr": "son teslim tarihi",
+     "examples": [
+      "The deadline for applications is Friday at noon."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-u3-c1",
+   "title": "Unit 3: Ideas, Chapter 1",
+   "level": "B1",
+   "week_id": "b1-w4",
+   "unit": 3,
+   "unit_title": "Ideas",
+   "chapter": 1,
+   "chapter_title": "",
+   "words": [
+    {
+     "id": "b1-u3-solution",
+     "term": "solution",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "the thing that makes a problem go away",
+     "meaning_tr": "çözüm",
+     "examples": [
+      "Sharing a car was the simplest solution."
+     ]
+    },
+    {
+     "id": "b1-u3-logical",
+     "term": "logical",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "based on clear and sensible thinking",
+     "meaning_tr": "mantıklı",
+     "examples": [
+      "There must be a logical reason for the delay."
+     ]
+    },
+    {
+     "id": "b1-u3-experiment",
+     "term": "experiment",
+     "pos": [
+      "verb",
+      "noun"
+     ],
+     "definition_en": "a test done to discover something",
+     "meaning_tr": "deney",
+     "examples": [
+      "The class did an experiment with salt and ice."
+     ]
+    },
+    {
+     "id": "b1-u3-construct",
+     "term": "construct",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to build something large",
+     "meaning_tr": "inşa etmek",
+     "examples": [
+      "Engineers will construct a tunnel under the bay."
+     ]
+    },
+    {
+     "id": "b1-u3-visualize",
+     "term": "visualize",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to form a picture in your mind",
+     "meaning_tr": "gözünde canlandırmak",
+     "examples": [
+      "Athletes often visualize the race before it starts."
+     ]
+    },
+    {
+     "id": "b1-u3-identify",
+     "term": "identify",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to say who or what something is",
+     "meaning_tr": "tanımlamak, belirlemek",
+     "examples": [
+      "Can you identify the bird in this photo?"
+     ]
+    },
+    {
+     "id": "b1-u3-connect",
+     "term": "connect",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to join two things together",
+     "meaning_tr": "bağlamak",
+     "examples": [
+      "A narrow path connects the beach to the village."
+     ]
+    },
+    {
+     "id": "b1-u3-examine",
+     "term": "examine",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to look at something carefully",
+     "meaning_tr": "incelemek",
+     "examples": [
+      "The doctor will examine your knee."
+     ]
+    },
+    {
+     "id": "b1-u3-rational",
+     "term": "rational",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "using clear thinking instead of feelings",
+     "meaning_tr": "akılcı, rasyonel",
+     "examples": [
+      "It is hard to be rational when you are angry."
+     ]
+    },
+    {
+     "id": "b1-u3-accurately",
+     "term": "accurately",
+     "pos": [
+      "adverb"
+     ],
+     "definition_en": "correctly and without mistakes",
+     "meaning_tr": "doğru ve kesin biçimde",
+     "examples": [
+      "The clock no longer shows the time accurately."
+     ]
+    },
+    {
+     "id": "b1-u3-constantly",
+     "term": "constantly",
+     "pos": [
+      "adverb"
+     ],
+     "definition_en": "all the time or very often",
+     "meaning_tr": "sürekli",
+     "examples": [
+      "My phone was constantly ringing this morning."
+     ]
+    },
+    {
+     "id": "b1-u3-judgement",
+     "term": "judgement",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "skill at deciding what is wise",
+     "meaning_tr": "yargı, muhakeme",
+     "examples": [
+      "I trust her judgement on money matters."
+     ]
+    },
+    {
+     "id": "b1-u3-proper",
+     "term": "proper",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "suitable or correct",
+     "meaning_tr": "uygun, düzgün",
+     "examples": [
+      "You need proper shoes for this climb."
+     ]
+    },
+    {
+     "id": "b1-u3-willing",
+     "term": "willing",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "ready and happy to do something",
+     "meaning_tr": "istekli, gönüllü",
+     "examples": [
+      "Are you willing to work at weekends?"
+     ]
+    },
+    {
+     "id": "b1-u3-qualification",
+     "term": "qualification",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "an exam, skill or experience that makes you suitable for a job",
+     "meaning_tr": "nitelik, diploma",
+     "examples": [
+      "A driving licence is the only qualification you need."
+     ]
+    },
+    {
+     "id": "b1-u3-respond",
+     "term": "respond",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to answer or react",
+     "meaning_tr": "yanıt vermek",
+     "examples": [
+      "The company did not respond to my email."
+     ]
+    },
+    {
+     "id": "b1-u3-assign",
+     "term": "assign",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to give someone a task",
+     "meaning_tr": "görevlendirmek, atamak",
+     "examples": [
+      "The editor will assign a topic to each writer."
+     ]
+    },
+    {
+     "id": "b1-u3-coordinate",
+     "term": "coordinate",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to organise people or parts so they work well together",
+     "meaning_tr": "koordine etmek",
+     "examples": [
+      "One person must coordinate the volunteers."
+     ]
+    },
+    {
+     "id": "b1-u3-guide",
+     "term": "guide",
+     "pos": [
+      "verb",
+      "noun"
+     ],
+     "definition_en": "to show someone the way or how to do something",
+     "meaning_tr": "yol göstermek; rehber",
+     "examples": [
+      "A local fisherman guided us through the rocks."
+     ]
+    },
+    {
+     "id": "b1-u3-encourage",
+     "term": "encourage",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to give someone hope or confidence",
+     "meaning_tr": "teşvik etmek",
+     "examples": [
+      "My parents encouraged me to try again."
+     ]
+    },
+    {
+     "id": "b1-u3-collaborate",
+     "term": "collaborate",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to work together on something",
+     "meaning_tr": "iş birliği yapmak",
+     "examples": [
+      "Two universities collaborate on this project."
+     ]
+    },
+    {
+     "id": "b1-u3-manage",
+     "term": "manage",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to control a business, a team or a situation",
+     "meaning_tr": "yönetmek; başarmak",
+     "examples": [
+      "She manages a hotel with sixty rooms."
+     ]
+    },
+    {
+     "id": "b1-u3-candidate",
+     "term": "candidate",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a person who applies for a job or stands in an election",
+     "meaning_tr": "aday",
+     "examples": [
+      "Each candidate had ten minutes to speak."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-u3-c2",
+   "title": "Unit 3: Ideas, Chapter 2",
+   "level": "B1",
+   "week_id": "b1-w4",
+   "unit": 3,
+   "unit_title": "Ideas",
+   "chapter": 2,
+   "chapter_title": "",
+   "words": [
+    {
+     "id": "b1-u3-sacred",
+     "term": "sacred",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "very holy or deserving great respect",
+     "meaning_tr": "kutsal",
+     "examples": [
+      "Visitors take off their shoes in this sacred place."
+     ]
+    },
+    {
+     "id": "b1-u3-practical",
+     "term": "practical",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "useful in real situations",
+     "meaning_tr": "kullanışlı, pratik",
+     "examples": [
+      "A folding chair is a practical gift for campers."
+     ]
+    },
+    {
+     "id": "b1-u3-expense",
+     "term": "expense",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a cost that you have to pay",
+     "meaning_tr": "gider, masraf",
+     "examples": [
+      "Rent is our biggest expense."
+     ]
+    },
+    {
+     "id": "b1-u3-intend",
+     "term": "intend",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to have a plan to do something",
+     "meaning_tr": "niyet etmek",
+     "examples": [
+      "I intend to finish this book tonight."
+     ]
+    },
+    {
+     "id": "b1-u3-burden",
+     "term": "burden",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a heavy load, or a problem that is hard to carry",
+     "meaning_tr": "yük",
+     "examples": [
+      "Paying for two flats was a burden on the family."
+     ]
+    },
+    {
+     "id": "b1-u3-demonstrate",
+     "term": "demonstrate",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to show clearly how something works or that it is true",
+     "meaning_tr": "göstermek, kanıtlamak",
+     "examples": [
+      "The chef will demonstrate how to fold the dough."
+     ]
+    },
+    {
+     "id": "b1-u3-waste",
+     "term": "waste",
+     "pos": [
+      "noun",
+      "verb"
+     ],
+     "definition_en": "a bad use of something valuable",
+     "meaning_tr": "israf; israf etmek",
+     "examples": [
+      "Leaving the lights on is a waste of energy."
+     ]
+    },
+    {
+     "id": "b1-u3-unlikely",
+     "term": "unlikely",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "probably not going to happen",
+     "meaning_tr": "olası olmayan",
+     "examples": [
+      "It is unlikely that the shop will open today."
+     ]
+    },
+    {
+     "id": "b1-u3-administrator",
+     "term": "administrator",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a person who helps run an organisation",
+     "meaning_tr": "yönetici, idareci",
+     "examples": [
+      "The school administrator prepared the new timetable."
+     ]
+    },
+    {
+     "id": "b1-u3-resident",
+     "term": "resident",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a person who lives in a place",
+     "meaning_tr": "sakin, ikamet eden",
+     "examples": [
+      "Every resident received a letter about the roadworks."
+     ]
+    },
+    {
+     "id": "b1-u3-decade",
+     "term": "decade",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "ten years",
+     "meaning_tr": "on yıl",
+     "examples": [
+      "The town has doubled in size in a decade."
+     ]
+    },
+    {
+     "id": "b1-u3-occupy",
+     "term": "occupy",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to live in, use or fill a place",
+     "meaning_tr": "(bir yerde) oturmak, işgal etmek",
+     "examples": [
+      "Three small offices occupy the top floor."
+     ]
+    },
+    {
+     "id": "b1-u3-migrant",
+     "term": "migrant",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a person who moves to another place, often for work",
+     "meaning_tr": "göçmen",
+     "examples": [
+      "The museum tells the story of a migrant from the east coast."
+     ]
+    },
+    {
+     "id": "b1-u3-notice",
+     "term": "notice",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to see or become aware of something",
+     "meaning_tr": "fark etmek",
+     "examples": [
+      "Did you notice the new sign on the door?"
+     ]
+    },
+    {
+     "id": "b1-u3-fact",
+     "term": "fact",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a true thing that can be proved",
+     "meaning_tr": "gerçek, olgu",
+     "examples": [
+      "It is a fact that water expands when it freezes."
+     ]
+    },
+    {
+     "id": "b1-u3-carry-out",
+     "term": "carry out",
+     "pos": [
+      "phrasal verb"
+     ],
+     "definition_en": "to do a planned task",
+     "meaning_tr": "yürütmek, yerine getirmek",
+     "examples": [
+      "Students will carry out a survey on campus."
+     ]
+    },
+    {
+     "id": "b1-u3-trial",
+     "term": "trial",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a test to see if something works well",
+     "meaning_tr": "deneme, test",
+     "examples": [
+      "The city started a six-month trial of electric buses."
+     ]
+    },
+    {
+     "id": "b1-u3-lift",
+     "term": "lift",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to raise something to a higher position",
+     "meaning_tr": "kaldırmak",
+     "examples": [
+      "The box was too heavy to lift."
+     ]
+    },
+    {
+     "id": "b1-u3-disability",
+     "term": "disability",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a condition that makes some activities harder",
+     "meaning_tr": "engellilik",
+     "examples": [
+      "The new entrance is easier for people with a disability."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-u4-c1",
+   "title": "Unit 4: Business, Chapter 1",
+   "level": "B1",
+   "week_id": "b1-w5",
+   "unit": 4,
+   "unit_title": "Business",
+   "chapter": 1,
+   "chapter_title": "",
+   "words": [
+    {
+     "id": "b1-u4-productivity",
+     "term": "productivity",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "the rate at which work gets done",
+     "meaning_tr": "üretkenlik, verimlilik",
+     "examples": [
+      "Quiet mornings increase my productivity."
+     ]
+    },
+    {
+     "id": "b1-u4-conditions",
+     "term": "conditions",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "the things around you that make life or work easy or hard",
+     "meaning_tr": "koşullar, şartlar",
+     "examples": [
+      "The miners asked for safer working conditions."
+     ]
+    },
+    {
+     "id": "b1-u4-benefit",
+     "term": "benefit",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "an extra advantage, such as something a job offers besides pay",
+     "meaning_tr": "yan hak; fayda",
+     "examples": [
+      "Free lunch is one benefit of working here."
+     ]
+    },
+    {
+     "id": "b1-u4-reward",
+     "term": "reward",
+     "pos": [
+      "verb",
+      "noun"
+     ],
+     "definition_en": "something you get for good work or behaviour",
+     "meaning_tr": "ödül; ödüllendirmek",
+     "examples": [
+      "The finder of the lost cat received a reward."
+     ]
+    },
+    {
+     "id": "b1-u4-value",
+     "term": "value",
+     "pos": [
+      "verb",
+      "noun"
+     ],
+     "definition_en": "to see someone or something as precious",
+     "meaning_tr": "değer vermek; değer",
+     "examples": [
+      "I value honesty more than talent."
+     ]
+    },
+    {
+     "id": "b1-u4-consultation",
+     "term": "consultation",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a meeting to get advice or discuss something",
+     "meaning_tr": "danışma, görüşme",
+     "examples": [
+      "The first consultation with the lawyer is free."
+     ]
+    },
+    {
+     "id": "b1-u4-in-charge",
+     "term": "in charge",
+     "pos": [
+      "phrase"
+     ],
+     "definition_en": "being the one who leads and makes the decisions",
+     "meaning_tr": "sorumlu",
+     "examples": [
+      "Who is in charge of the kitchen tonight?"
+     ]
+    },
+    {
+     "id": "b1-u4-profit",
+     "term": "profit",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "money you keep after paying all costs",
+     "meaning_tr": "kâr",
+     "examples": [
+      "The stall made a small profit on its first day."
+     ]
+    },
+    {
+     "id": "b1-u4-share",
+     "term": "share",
+     "pos": [
+      "noun",
+      "verb"
+     ],
+     "definition_en": "a part of something divided between people",
+     "meaning_tr": "pay, hisse",
+     "examples": [
+      "Everyone paid a fair share of the bill."
+     ]
+    },
+    {
+     "id": "b1-u4-income",
+     "term": "income",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "the money a person or business receives regularly",
+     "meaning_tr": "gelir",
+     "examples": [
+      "Tourism is the main source of income on the island."
+     ]
+    },
+    {
+     "id": "b1-u4-staff",
+     "term": "staff",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "all the employees of a company, school or hospital",
+     "meaning_tr": "personel",
+     "examples": [
+      "The hospital staff worked through the holiday."
+     ]
+    },
+    {
+     "id": "b1-u4-interest",
+     "term": "interest",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "something that brings an advantage to a person or group",
+     "meaning_tr": "çıkar, menfaat",
+     "examples": [
+      "The agreement protects the interest of small farmers."
+     ]
+    },
+    {
+     "id": "b1-u4-win-win",
+     "term": "win-win",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "good for everyone involved",
+     "meaning_tr": "iki tarafın da kazandığı",
+     "examples": [
+      "Working from home two days a week was a win-win arrangement."
+     ]
+    },
+    {
+     "id": "b1-u4-demand",
+     "term": "demand",
+     "pos": [
+      "noun",
+      "verb"
+     ],
+     "definition_en": "the need or wish of people to buy something",
+     "meaning_tr": "talep; talep etmek",
+     "examples": [
+      "Demand for bicycles rises every spring."
+     ]
+    },
+    {
+     "id": "b1-u4-cost",
+     "term": "cost",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "the amount of money needed for something",
+     "meaning_tr": "maliyet",
+     "examples": [
+      "The cost of the repair was higher than the price of a new phone."
+     ]
+    },
+    {
+     "id": "b1-u4-sophisticated",
+     "term": "sophisticated",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "advanced and complex",
+     "meaning_tr": "gelişmiş, karmaşık",
+     "examples": [
+      "The lab uses sophisticated cameras to follow tiny insects."
+     ]
+    },
+    {
+     "id": "b1-u4-gradually",
+     "term": "gradually",
+     "pos": [
+      "adverb"
+     ],
+     "definition_en": "slowly, step by step",
+     "meaning_tr": "kademeli olarak, yavaş yavaş",
+     "examples": [
+      "The sky gradually turned pink."
+     ]
+    },
+    {
+     "id": "b1-u4-decrease",
+     "term": "decrease",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to become less or make something less",
+     "meaning_tr": "azalmak, azaltmak",
+     "examples": [
+      "The number of accidents continues to decrease."
+     ]
+    },
+    {
+     "id": "b1-u4-remain",
+     "term": "remain",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to continue to be somewhere or in some state",
+     "meaning_tr": "kalmak, sürdürmek",
+     "examples": [
+      "Please remain seated until the plane stops."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-u4-c2",
+   "title": "Unit 4: Business, Chapter 2",
+   "level": "B1",
+   "week_id": "b1-w5",
+   "unit": 4,
+   "unit_title": "Business",
+   "chapter": 2,
+   "chapter_title": "",
+   "words": [
+    {
+     "id": "b1-u4-start-up",
+     "term": "start-up",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a new, small business",
+     "meaning_tr": "yeni kurulan şirket, girişim",
+     "examples": [
+      "Three classmates founded a start-up in a garage."
+     ]
+    },
+    {
+     "id": "b1-u4-retail",
+     "term": "retail",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "the selling of goods directly to customers",
+     "meaning_tr": "perakende",
+     "examples": [
+      "After ten years in retail, he knows what shoppers want."
+     ]
+    },
+    {
+     "id": "b1-u4-manufacture",
+     "term": "manufacture",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to make goods in a factory",
+     "meaning_tr": "üretmek, imal etmek",
+     "examples": [
+      "They manufacture glass bottles near the river."
+     ]
+    },
+    {
+     "id": "b1-u4-purchase",
+     "term": "purchase",
+     "pos": [
+      "verb",
+      "noun"
+     ],
+     "definition_en": "to pay money and get something",
+     "meaning_tr": "satın almak",
+     "examples": [
+      "You can purchase tickets at the door."
+     ]
+    },
+    {
+     "id": "b1-u4-supply",
+     "term": "supply",
+     "pos": [
+      "verb",
+      "noun"
+     ],
+     "definition_en": "to provide something that is needed",
+     "meaning_tr": "tedarik etmek; arz",
+     "examples": [
+      "Two farms supply the restaurant with vegetables."
+     ]
+    },
+    {
+     "id": "b1-u4-deliver",
+     "term": "deliver",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to take something to a person or place",
+     "meaning_tr": "teslim etmek",
+     "examples": [
+      "They deliver fresh bread before seven."
+     ]
+    },
+    {
+     "id": "b1-u4-co",
+     "term": "co-",
+     "pos": [
+      "prefix"
+     ],
+     "definition_en": "a prefix meaning \"together with\"",
+     "meaning_tr": "ortak-, birlikte (ön ek)",
+     "examples": [
+      "The two sisters are co-owners of the café."
+     ]
+    },
+    {
+     "id": "b1-u4-launch",
+     "term": "launch",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to start selling or doing something new",
+     "meaning_tr": "piyasaya sürmek, başlatmak",
+     "examples": [
+      "The company will launch its first electric scooter in June."
+     ]
+    },
+    {
+     "id": "b1-u4-commerce",
+     "term": "commerce",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "the business of buying and selling",
+     "meaning_tr": "ticaret",
+     "examples": [
+      "The port has been a centre of commerce for centuries."
+     ]
+    },
+    {
+     "id": "b1-u4-growth",
+     "term": "growth",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "the process of getting bigger",
+     "meaning_tr": "büyüme",
+     "examples": [
+      "Rapid growth can be hard for a young company."
+     ]
+    },
+    {
+     "id": "b1-u4-complain",
+     "term": "complain",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to tell someone that you are not happy with something",
+     "meaning_tr": "şikâyet etmek",
+     "examples": [
+      "Several guests complained about the cold water."
+     ]
+    },
+    {
+     "id": "b1-u4-deny",
+     "term": "deny",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to declare that a claim is false",
+     "meaning_tr": "inkâr etmek",
+     "examples": [
+      "The manager denied that anyone would lose their job."
+     ]
+    },
+    {
+     "id": "b1-u4-self",
+     "term": "self-",
+     "pos": [
+      "prefix"
+     ],
+     "definition_en": "a prefix meaning \"by or for yourself\"",
+     "meaning_tr": "kendi kendine, öz- (ön ek)",
+     "examples": [
+      "She is a self-taught guitarist."
+     ]
+    },
+    {
+     "id": "b1-u4-freelance",
+     "term": "freelance",
+     "pos": [
+      "adjective",
+      "adverb"
+     ],
+     "definition_en": "working for different companies instead of one employer",
+     "meaning_tr": "serbest çalışan",
+     "examples": [
+      "He left his office job and became a freelance designer."
+     ]
+    },
+    {
+     "id": "b1-u4-contract",
+     "term": "contract",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a written legal agreement",
+     "meaning_tr": "sözleşme",
+     "examples": [
+      "Read the contract twice before you sign it."
+     ]
+    },
+    {
+     "id": "b1-u4-commitment",
+     "term": "commitment",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a promise or willingness to give time and energy",
+     "meaning_tr": "bağlılık; taahhüt",
+     "examples": [
+      "Learning an instrument is a serious commitment."
+     ]
+    },
+    {
+     "id": "b1-u4-freedom",
+     "term": "freedom",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "the state of being able to do what you want",
+     "meaning_tr": "özgürlük",
+     "examples": [
+      "Her first car gave her a sense of freedom."
+     ]
+    },
+    {
+     "id": "b1-u4-hire",
+     "term": "hire",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to give someone a job",
+     "meaning_tr": "işe almak",
+     "examples": [
+      "The hotel will hire twenty people for the summer."
+     ]
+    },
+    {
+     "id": "b1-u4-workload",
+     "term": "workload",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "all the tasks a person is expected to finish",
+     "meaning_tr": "iş yükü",
+     "examples": [
+      "My workload doubles every December."
+     ]
+    },
+    {
+     "id": "b1-u4-burn-out",
+     "term": "burn out",
+     "pos": [
+      "phrasal verb"
+     ],
+     "definition_en": "to become exhausted from working too hard",
+     "meaning_tr": "tükenmek",
+     "examples": [
+      "If you never rest, you will burn out."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-u5-c1",
+   "title": "Unit 5: Social Issues, Chapter 1",
+   "level": "B1",
+   "week_id": "b1-w6",
+   "unit": 5,
+   "unit_title": "Social Issues",
+   "chapter": 1,
+   "chapter_title": "",
+   "words": [
+    {
+     "id": "b1-u5-prejudice",
+     "term": "prejudice",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "an unfair opinion formed without real knowledge",
+     "meaning_tr": "ön yargı",
+     "examples": [
+      "Sharing a meal can break down prejudice."
+     ]
+    },
+    {
+     "id": "b1-u5-tolerance",
+     "term": "tolerance",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "respect for beliefs and lifestyles you do not share",
+     "meaning_tr": "hoşgörü",
+     "examples": [
+      "The neighbourhood is known for its tolerance."
+     ]
+    },
+    {
+     "id": "b1-u5-race",
+     "term": "race",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a group into which people are divided by physical features such as skin colour",
+     "meaning_tr": "ırk",
+     "examples": [
+      "The form no longer asks about race or religion."
+     ]
+    },
+    {
+     "id": "b1-u5-ethnicity",
+     "term": "ethnicity",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "belonging to a group with a shared culture and history",
+     "meaning_tr": "etnik köken",
+     "examples": [
+      "People of every ethnicity live in this port city."
+     ]
+    },
+    {
+     "id": "b1-u5-gender",
+     "term": "gender",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "the state of being male, female or another identity",
+     "meaning_tr": "cinsiyet",
+     "examples": [
+      "Pay should not depend on gender."
+     ]
+    },
+    {
+     "id": "b1-u5-sexism",
+     "term": "sexism",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "unfair treatment because of someone's sex",
+     "meaning_tr": "cinsiyetçilik",
+     "examples": [
+      "The captain spoke openly about sexism in sport."
+     ]
+    },
+    {
+     "id": "b1-u5-violence",
+     "term": "violence",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "behaviour intended to hurt someone",
+     "meaning_tr": "şiddet",
+     "examples": [
+      "The film was criticised for its violence."
+     ]
+    },
+    {
+     "id": "b1-u5-discrimination",
+     "term": "discrimination",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "treating a person or group unfairly",
+     "meaning_tr": "ayrımcılık",
+     "examples": [
+      "The law protects workers against discrimination."
+     ]
+    },
+    {
+     "id": "b1-u5-diversity",
+     "term": "diversity",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "variety among people or things in one place",
+     "meaning_tr": "çeşitlilik",
+     "examples": [
+      "The diversity of food at the market is amazing."
+     ]
+    },
+    {
+     "id": "b1-u5-hostility",
+     "term": "hostility",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "unfriendly or aggressive behaviour",
+     "meaning_tr": "düşmanlık",
+     "examples": [
+      "The newcomers expected hostility but found friendship."
+     ]
+    },
+    {
+     "id": "b1-u5-hospitality",
+     "term": "hospitality",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "friendly treatment of guests",
+     "meaning_tr": "konukseverlik",
+     "examples": [
+      "We will never forget the villagers' hospitality."
+     ]
+    },
+    {
+     "id": "b1-u5-abuse",
+     "term": "abuse",
+     "pos": [
+      "verb",
+      "noun"
+     ],
+     "definition_en": "cruel treatment of a person or animal",
+     "meaning_tr": "kötü muamele etmek; istismar",
+     "examples": [
+      "The charity rescues horses that have suffered abuse."
+     ]
+    },
+    {
+     "id": "b1-u5-morality",
+     "term": "morality",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a sense of right and wrong",
+     "meaning_tr": "ahlak",
+     "examples": [
+      "The play asks difficult questions about morality."
+     ]
+    },
+    {
+     "id": "b1-u5-evil",
+     "term": "evil",
+     "pos": [
+      "adjective",
+      "noun"
+     ],
+     "definition_en": "very bad or cruel",
+     "meaning_tr": "kötü; kötülük",
+     "examples": [
+      "In the story, an evil king steals the sun."
+     ]
+    },
+    {
+     "id": "b1-u5-instinct",
+     "term": "instinct",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "natural behaviour that you do not have to learn",
+     "meaning_tr": "içgüdü",
+     "examples": [
+      "Birds fly south by instinct."
+     ]
+    },
+    {
+     "id": "b1-u5-reject",
+     "term": "reject",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to refuse to accept something or someone",
+     "meaning_tr": "reddetmek",
+     "examples": [
+      "The committee rejected the plan twice."
+     ]
+    },
+    {
+     "id": "b1-u5-treat",
+     "term": "treat",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to behave towards someone in a particular way",
+     "meaning_tr": "davranmak, muamele etmek",
+     "examples": [
+      "Good managers treat everyone with respect."
+     ]
+    },
+    {
+     "id": "b1-u5-abandon",
+     "term": "abandon",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to leave someone or something and not return",
+     "meaning_tr": "terk etmek",
+     "examples": [
+      "The crew had to abandon the sinking ship."
+     ]
+    },
+    {
+     "id": "b1-u5-creature",
+     "term": "creature",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "any living thing that can move",
+     "meaning_tr": "canlı, yaratık",
+     "examples": [
+      "A strange creature was swimming under the boat."
+     ]
+    },
+    {
+     "id": "b1-u5-revenge",
+     "term": "revenge",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "harm done to someone who has harmed you",
+     "meaning_tr": "intikam",
+     "examples": [
+      "Forgiveness is harder than revenge."
+     ]
+    },
+    {
+     "id": "b1-u5-remind",
+     "term": "remind",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to help someone remember something",
+     "meaning_tr": "hatırlatmak",
+     "examples": [
+      "Remind me to water the plants."
+     ]
+    },
+    {
+     "id": "b1-u5-minority",
+     "term": "minority",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a smaller group within a larger one",
+     "meaning_tr": "azınlık",
+     "examples": [
+      "Only a minority of students voted against the idea."
+     ]
+    },
+    {
+     "id": "b1-u5-dominant",
+     "term": "dominant",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "stronger or more important than others",
+     "meaning_tr": "baskın",
+     "examples": [
+      "Blue is the dominant colour in his paintings."
+     ]
+    },
+    {
+     "id": "b1-u5-stereotype",
+     "term": "stereotype",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a fixed and often wrong idea about a group",
+     "meaning_tr": "kalıp yargı",
+     "examples": [
+      "The comedy plays with the stereotype of the strict librarian."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-u5-c2",
+   "title": "Unit 5: Social Issues, Chapter 2",
+   "level": "B1",
+   "week_id": "b1-w6",
+   "unit": 5,
+   "unit_title": "Social Issues",
+   "chapter": 2,
+   "chapter_title": "",
+   "words": [
+    {
+     "id": "b1-u5-claim",
+     "term": "claim",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to say something is true without giving proof",
+     "meaning_tr": "iddia etmek",
+     "examples": [
+      "The advert claims that the cream works in a day."
+     ]
+    },
+    {
+     "id": "b1-u5-pretend",
+     "term": "pretend",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to act as if something were true",
+     "meaning_tr": "-mış gibi yapmak",
+     "examples": [
+      "The boy pretended to be asleep."
+     ]
+    },
+    {
+     "id": "b1-u5-imply",
+     "term": "imply",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to give a message indirectly",
+     "meaning_tr": "ima etmek",
+     "examples": [
+      "His silence seemed to imply that he agreed."
+     ]
+    },
+    {
+     "id": "b1-u5-ensure",
+     "term": "ensure",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to take steps so that nothing goes wrong",
+     "meaning_tr": "sağlamak, garantilemek",
+     "examples": [
+      "Please ensure that all windows are closed."
+     ]
+    },
+    {
+     "id": "b1-u5-identity",
+     "term": "identity",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "who a person is, or what makes a group different",
+     "meaning_tr": "kimlik",
+     "examples": [
+      "Language is an important part of our identity."
+     ]
+    },
+    {
+     "id": "b1-u5-harassment",
+     "term": "harassment",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "repeated behaviour that upsets or frightens someone",
+     "meaning_tr": "taciz",
+     "examples": [
+      "The company has clear rules against harassment."
+     ]
+    },
+    {
+     "id": "b1-u5-tackle",
+     "term": "tackle",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to try to solve a problem",
+     "meaning_tr": "(sorunu) ele almak, çözmeye çalışmak",
+     "examples": [
+      "The mayor promised to tackle traffic first."
+     ]
+    },
+    {
+     "id": "b1-u5-equal",
+     "term": "equal",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "the same in value, amount or rights",
+     "meaning_tr": "eşit",
+     "examples": [
+      "Cut the cake into eight equal pieces."
+     ]
+    },
+    {
+     "id": "b1-u5-obviously",
+     "term": "obviously",
+     "pos": [
+      "adverb"
+     ],
+     "definition_en": "clearly, so that anyone can notice",
+     "meaning_tr": "açıkça, belli ki",
+     "examples": [
+      "She was obviously tired after the long flight."
+     ]
+    },
+    {
+     "id": "b1-u5-femicide",
+     "term": "femicide",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "murder of a woman because of her gender",
+     "meaning_tr": "kadın cinayeti",
+     "examples": [
+      "Activists demand stronger laws to prevent femicide."
+     ]
+    },
+    {
+     "id": "b1-u5-escape",
+     "term": "escape",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to get away from a place or danger",
+     "meaning_tr": "kaçmak",
+     "examples": [
+      "A parrot managed to escape from the zoo."
+     ]
+    },
+    {
+     "id": "b1-u5-vicious-cycle",
+     "term": "vicious cycle",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a situation in which one problem causes another, which makes the first worse",
+     "meaning_tr": "kısır döngü",
+     "examples": [
+      "Poor sleep and stress form a vicious cycle."
+     ]
+    },
+    {
+     "id": "b1-u5-global",
+     "term": "global",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "affecting every part of the planet",
+     "meaning_tr": "küresel",
+     "examples": [
+      "Clean water is a global issue."
+     ]
+    },
+    {
+     "id": "b1-u5-childcare",
+     "term": "childcare",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "the care of children while parents work",
+     "meaning_tr": "çocuk bakımı",
+     "examples": [
+      "Affordable childcare helps parents return to work."
+     ]
+    },
+    {
+     "id": "b1-u5-rate",
+     "term": "rate",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "how often something happens, or its level",
+     "meaning_tr": "oran",
+     "examples": [
+      "The rate of unemployment fell slightly."
+     ]
+    },
+    {
+     "id": "b1-u5-borrow",
+     "term": "borrow",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to take something and give it back later",
+     "meaning_tr": "ödünç almak",
+     "examples": [
+      "Can I borrow your umbrella until tomorrow?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-u6-c1",
+   "title": "Unit 6: The Environment, Chapter 1",
+   "level": "B1",
+   "week_id": "b1-w7",
+   "unit": 6,
+   "unit_title": "The Environment",
+   "chapter": 1,
+   "chapter_title": "",
+   "words": [
+    {
+     "id": "b1-u6-resource",
+     "term": "resource",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "something useful that can be used when needed",
+     "meaning_tr": "kaynak",
+     "examples": [
+      "Fresh water is a precious resource in the desert."
+     ]
+    },
+    {
+     "id": "b1-u6-fossil-fuel",
+     "term": "fossil fuel",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a fuel such as coal, oil or gas formed over millions of years",
+     "meaning_tr": "fosil yakıt",
+     "examples": [
+      "Coal is the dirtiest fossil fuel."
+     ]
+    },
+    {
+     "id": "b1-u6-greenhouse-gas",
+     "term": "greenhouse gas",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a gas that keeps heat near the Earth",
+     "meaning_tr": "sera gazı",
+     "examples": [
+      "Cows produce methane, a powerful greenhouse gas."
+     ]
+    },
+    {
+     "id": "b1-u6-ice-cap",
+     "term": "ice cap",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a thick layer of ice covering a large area",
+     "meaning_tr": "buz örtüsü",
+     "examples": [
+      "Scientists measure the ice cap from space."
+     ]
+    },
+    {
+     "id": "b1-u6-disaster",
+     "term": "disaster",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "an event that causes great damage",
+     "meaning_tr": "felaket",
+     "examples": [
+      "The village was rebuilt after the disaster."
+     ]
+    },
+    {
+     "id": "b1-u6-flood",
+     "term": "flood",
+     "pos": [
+      "noun",
+      "verb"
+     ],
+     "definition_en": "water that rises and covers streets, fields or homes",
+     "meaning_tr": "sel",
+     "examples": [
+      "The flood reached the second step of the school."
+     ]
+    },
+    {
+     "id": "b1-u6-wildfire",
+     "term": "wildfire",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a fire that spreads quickly through nature",
+     "meaning_tr": "orman yangını",
+     "examples": [
+      "Strong winds pushed the wildfire towards the coast."
+     ]
+    },
+    {
+     "id": "b1-u6-drought",
+     "term": "drought",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a long period with little or no rain",
+     "meaning_tr": "kuraklık",
+     "examples": [
+      "The lake disappeared during the drought."
+     ]
+    },
+    {
+     "id": "b1-u6-species",
+     "term": "species",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a group of similar animals or plants",
+     "meaning_tr": "tür (canlı)",
+     "examples": [
+      "A new species of frog was found in the valley."
+     ]
+    },
+    {
+     "id": "b1-u6-shortage",
+     "term": "shortage",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a lack of something people need",
+     "meaning_tr": "kıtlık, eksiklik",
+     "examples": [
+      "A shortage of teachers closed two classes."
+     ]
+    },
+    {
+     "id": "b1-u6-famine",
+     "term": "famine",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a serious lack of food for many people",
+     "meaning_tr": "kıtlık (açlık)",
+     "examples": [
+      "Failed harvests led to famine in the region."
+     ]
+    },
+    {
+     "id": "b1-u6-refugee",
+     "term": "refugee",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "someone who has fled their home country to find safety",
+     "meaning_tr": "mülteci",
+     "examples": [
+      "The young refugee now teaches music here."
+     ]
+    },
+    {
+     "id": "b1-u6-die-out",
+     "term": "die out",
+     "pos": [
+      "phrasal verb"
+     ],
+     "definition_en": "to disappear completely over time",
+     "meaning_tr": "nesli tükenmek",
+     "examples": [
+      "Without protection, these tigers will die out."
+     ]
+    },
+    {
+     "id": "b1-u6-trap",
+     "term": "trap",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to catch or keep something so it cannot leave",
+     "meaning_tr": "hapsetmek, tutmak",
+     "examples": [
+      "Thick clouds trap warm air near the ground."
+     ]
+    },
+    {
+     "id": "b1-u6-pattern",
+     "term": "pattern",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a form or order that repeats",
+     "meaning_tr": "düzen, örüntü",
+     "examples": [
+      "Researchers noticed a pattern in the whales' movements."
+     ]
+    },
+    {
+     "id": "b1-u6-extinction",
+     "term": "extinction",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "the state of no longer existing as a species",
+     "meaning_tr": "nesil tükenmesi",
+     "examples": [
+      "Dodos were hunted to extinction."
+     ]
+    },
+    {
+     "id": "b1-u6-sustainable",
+     "term": "sustainable",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "able to continue without harming the environment",
+     "meaning_tr": "sürdürülebilir",
+     "examples": [
+      "Bamboo is a sustainable building material."
+     ]
+    },
+    {
+     "id": "b1-u6-release",
+     "term": "release",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to let something out or go free",
+     "meaning_tr": "salmak, yaymak",
+     "examples": [
+      "Forest fires release huge amounts of smoke."
+     ]
+    },
+    {
+     "id": "b1-u6-carbon-footprint",
+     "term": "carbon footprint",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a measure of the greenhouse gases caused by one person or activity",
+     "meaning_tr": "karbon ayak izi",
+     "examples": [
+      "Taking the train lowers your carbon footprint."
+     ]
+    },
+    {
+     "id": "b1-u6-contribute",
+     "term": "contribute",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to help cause or give something",
+     "meaning_tr": "katkıda bulunmak, yol açmak",
+     "examples": [
+      "Old engines contribute to air pollution."
+     ]
+    },
+    {
+     "id": "b1-u6-dump",
+     "term": "dump",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to leave rubbish in a place where it should not be",
+     "meaning_tr": "(çöp) boşaltmak, atmak",
+     "examples": [
+      "Someone dumped an old sofa by the road."
+     ]
+    },
+    {
+     "id": "b1-u6-plant-based",
+     "term": "plant-based",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "made only or mainly from plants",
+     "meaning_tr": "bitki bazlı",
+     "examples": [
+      "The canteen offers a plant-based meal every day."
+     ]
+    },
+    {
+     "id": "b1-u6-pointless",
+     "term": "pointless",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "having no purpose or use",
+     "meaning_tr": "anlamsız, boşuna",
+     "examples": [
+      "Arguing about the score is pointless now."
+     ]
+    },
+    {
+     "id": "b1-u6-mass-production",
+     "term": "mass-production",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "making large numbers of the same thing by machine",
+     "meaning_tr": "seri üretim",
+     "examples": [
+      "Mass production made cars cheaper."
+     ]
+    },
+    {
+     "id": "b1-u6-toxic",
+     "term": "toxic",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "poisonous",
+     "meaning_tr": "zehirli",
+     "examples": [
+      "Never mix these cleaners, because the gas is toxic."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-u1-c1",
+   "title": "Unit 1: Sport, Chapter 1",
+   "level": "B2",
+   "week_id": "b2-w1",
+   "unit": 1,
+   "unit_title": "Sport",
+   "chapter": 1,
+   "chapter_title": "Fandom",
+   "words": [
+    {
+     "id": "b2-u1-sense",
+     "term": "sense",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a feeling or understanding of something",
+     "meaning_tr": "duygu, his",
+     "examples": [
+      "The old photographs gave me a sense of the city's past."
+     ]
+    },
+    {
+     "id": "b2-u1-cheer-on",
+     "term": "cheer on",
+     "pos": [
+      "phrasal verb"
+     ],
+     "definition_en": "to shout support for someone in a competition",
+     "meaning_tr": "tezahüratla desteklemek",
+     "examples": [
+      "Hundreds of people came to cheer on the runners."
+     ]
+    },
+    {
+     "id": "b2-u1-devoted",
+     "term": "devoted",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "giving a lot of love, time or attention",
+     "meaning_tr": "kendini adamış, düşkün",
+     "examples": [
+      "He is a devoted reader of detective stories."
+     ]
+    },
+    {
+     "id": "b2-u1-defeat",
+     "term": "defeat",
+     "pos": [
+      "noun",
+      "verb"
+     ],
+     "definition_en": "the fact of losing a game, fight or election",
+     "meaning_tr": "yenilgi; yenmek",
+     "examples": [
+      "The team learned a great deal from its defeat."
+     ]
+    },
+    {
+     "id": "b2-u1-hatred",
+     "term": "hatred",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "intense dislike",
+     "meaning_tr": "nefret",
+     "examples": [
+      "The speech was full of anger but not hatred."
+     ]
+    },
+    {
+     "id": "b2-u1-loyalty",
+     "term": "loyalty",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "firm support for a person, group or idea",
+     "meaning_tr": "sadakat",
+     "examples": [
+      "Customers showed their loyalty during the crisis."
+     ]
+    },
+    {
+     "id": "b2-u1-unite",
+     "term": "unite",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to come together or bring people together",
+     "meaning_tr": "birleşmek, birleştirmek",
+     "examples": [
+      "Music can unite people who share no common language."
+     ]
+    },
+    {
+     "id": "b2-u1-fierce",
+     "term": "fierce",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "strong, intense or aggressive",
+     "meaning_tr": "şiddetli, kıyasıya",
+     "examples": [
+      "There is fierce competition for places on the course."
+     ]
+    },
+    {
+     "id": "b2-u1-transform",
+     "term": "transform",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to change something completely",
+     "meaning_tr": "dönüştürmek",
+     "examples": [
+      "A coat of paint can transform a dark room."
+     ]
+    },
+    {
+     "id": "b2-u1-associate",
+     "term": "associate",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to connect two things in your mind",
+     "meaning_tr": "ilişkilendirmek",
+     "examples": [
+      "I always associate the smell of pine with holidays."
+     ]
+    },
+    {
+     "id": "b2-u1-incident",
+     "term": "incident",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "an unusual or unpleasant event",
+     "meaning_tr": "olay",
+     "examples": [
+      "The guard wrote a report about the incident."
+     ]
+    },
+    {
+     "id": "b2-u1-occasion",
+     "term": "occasion",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a special event or a particular time",
+     "meaning_tr": "özel gün, vesile",
+     "examples": [
+      "She keeps that dress for a special occasion."
+     ]
+    },
+    {
+     "id": "b2-u1-suspend",
+     "term": "suspend",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to stop something for a time",
+     "meaning_tr": "askıya almak, durdurmak",
+     "examples": [
+      "The ferry company had to suspend its services because of fog."
+     ]
+    },
+    {
+     "id": "b2-u1-anticipation",
+     "term": "anticipation",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "excitement about something that is going to happen",
+     "meaning_tr": "beklenti, sabırsızlıkla bekleme",
+     "examples": [
+      "The hall was silent with anticipation."
+     ]
+    },
+    {
+     "id": "b2-u1-chant",
+     "term": "chant",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to repeat words loudly together in rhythm",
+     "meaning_tr": "hep bir ağızdan söylemek, tempo tutmak",
+     "examples": [
+      "The crowd began to chant the goalkeeper's name."
+     ]
+    },
+    {
+     "id": "b2-u1-roots",
+     "term": "roots",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "the place or culture that a person or thing comes from",
+     "meaning_tr": "kökler, köken",
+     "examples": [
+      "Jazz has its roots in several musical traditions."
+     ]
+    },
+    {
+     "id": "b2-u1-existence",
+     "term": "existence",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "the fact of being real or alive",
+     "meaning_tr": "varlık, var oluş",
+     "examples": [
+      "Few people knew of the tunnel's existence."
+     ]
+    },
+    {
+     "id": "b2-u1-evolution",
+     "term": "evolution",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "slow development over a long time",
+     "meaning_tr": "evrim, gelişim",
+     "examples": [
+      "The exhibition follows the evolution of the telephone."
+     ]
+    },
+    {
+     "id": "b2-u1-meaningless",
+     "term": "meaningless",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "having no sense or importance",
+     "meaning_tr": "anlamsız",
+     "examples": [
+      "Without examples, the rule seemed meaningless."
+     ]
+    },
+    {
+     "id": "b2-u1-tribe",
+     "term": "tribe",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a group of people sharing a culture, often living together traditionally",
+     "meaning_tr": "kabile",
+     "examples": [
+      "Each tribe had its own way of building boats."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-u1-c2",
+   "title": "Unit 1: Sport, Chapter 2",
+   "level": "B2",
+   "week_id": "b2-w1",
+   "unit": 1,
+   "unit_title": "Sport",
+   "chapter": 2,
+   "chapter_title": "Esports",
+   "words": [
+    {
+     "id": "b2-u1-spectator",
+     "term": "spectator",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a person who watches an event",
+     "meaning_tr": "seyirci",
+     "examples": [
+      "One spectator caught the ball in his hat."
+     ]
+    },
+    {
+     "id": "b2-u1-highly",
+     "term": "highly",
+     "pos": [
+      "adverb"
+     ],
+     "definition_en": "very, or to a high degree",
+     "meaning_tr": "son derece",
+     "examples": [
+      "The course is highly recommended by former students."
+     ]
+    },
+    {
+     "id": "b2-u1-annual",
+     "term": "annual",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "taking place every twelve months",
+     "meaning_tr": "yıllık",
+     "examples": [
+      "The annual book fair opens on Saturday."
+     ]
+    },
+    {
+     "id": "b2-u1-venue",
+     "term": "venue",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "the place where an event is held",
+     "meaning_tr": "etkinlik mekânı",
+     "examples": [
+      "The organisers changed the venue at the last minute."
+     ]
+    },
+    {
+     "id": "b2-u1-genuine",
+     "term": "genuine",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "real or sincere",
+     "meaning_tr": "gerçek, samimi",
+     "examples": [
+      "Her apology sounded genuine."
+     ]
+    },
+    {
+     "id": "b2-u1-insist",
+     "term": "insist",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to say firmly that something is true or must happen",
+     "meaning_tr": "ısrar etmek",
+     "examples": [
+      "My aunt insists on paying for lunch."
+     ]
+    },
+    {
+     "id": "b2-u1-enhance",
+     "term": "enhance",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to improve the quality of something",
+     "meaning_tr": "geliştirmek, artırmak",
+     "examples": [
+      "Good lighting can enhance any photograph."
+     ]
+    },
+    {
+     "id": "b2-u1-admit",
+     "term": "admit",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to allow someone to enter, or to agree that something is true",
+     "meaning_tr": "içeri almak; kabul/itiraf etmek",
+     "examples": [
+      "The theatre does not admit people after the play begins."
+     ]
+    },
+    {
+     "id": "b2-u1-determine",
+     "term": "determine",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to decide or be the reason for something",
+     "meaning_tr": "belirlemek",
+     "examples": [
+      "The weather will determine the date of the launch."
+     ]
+    },
+    {
+     "id": "b2-u1-relatively",
+     "term": "relatively",
+     "pos": [
+      "adverb"
+     ],
+     "definition_en": "compared with other things",
+     "meaning_tr": "nispeten",
+     "examples": [
+      "The flat is relatively cheap for this area."
+     ]
+    },
+    {
+     "id": "b2-u1-accusation",
+     "term": "accusation",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a statement that someone has done something wrong",
+     "meaning_tr": "suçlama",
+     "examples": [
+      "He answered every accusation calmly."
+     ]
+    },
+    {
+     "id": "b2-u1-detect",
+     "term": "detect",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to discover something that is hard to notice",
+     "meaning_tr": "saptamak, fark etmek",
+     "examples": [
+      "Dogs can detect smells that humans miss."
+     ]
+    },
+    {
+     "id": "b2-u1-classify",
+     "term": "classify",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to put things into groups by type",
+     "meaning_tr": "sınıflandırmak",
+     "examples": [
+      "Botanists classify plants by their flowers."
+     ]
+    },
+    {
+     "id": "b2-u1-considerably",
+     "term": "considerably",
+     "pos": [
+      "adverb"
+     ],
+     "definition_en": "by a large amount",
+     "meaning_tr": "önemli ölçüde",
+     "examples": [
+      "Fuel is considerably more expensive this year."
+     ]
+    },
+    {
+     "id": "b2-u1-opponent",
+     "term": "opponent",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a person you compete against",
+     "meaning_tr": "rakip; karşıt",
+     "examples": [
+      "Her opponent in the final was only sixteen."
+     ]
+    },
+    {
+     "id": "b2-u1-peak",
+     "term": "peak",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "at the highest or busiest level",
+     "meaning_tr": "zirve, en üst nokta",
+     "examples": [
+      "Avoid the metro at peak hours."
+     ]
+    },
+    {
+     "id": "b2-u1-issue",
+     "term": "issue",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to give something officially",
+     "meaning_tr": "(resmî olarak) vermek, düzenlemek",
+     "examples": [
+      "The embassy issued a new passport within a week."
+     ]
+    },
+    {
+     "id": "b2-u1-competitive",
+     "term": "competitive",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "involving or liking competition",
+     "meaning_tr": "rekabetçi",
+     "examples": [
+      "He gets very competitive during board games."
+     ]
+    },
+    {
+     "id": "b2-u1-expression",
+     "term": "expression",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a way of showing feelings or ideas",
+     "meaning_tr": "ifade",
+     "examples": [
+      "Dance is a form of expression."
+     ]
+    },
+    {
+     "id": "b2-u1-hazard",
+     "term": "hazard",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "something that may be dangerous",
+     "meaning_tr": "tehlike",
+     "examples": [
+      "Loose cables are a hazard in any office."
+     ]
+    },
+    {
+     "id": "b2-u1-specialize",
+     "term": "specialize",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to study or work mainly in one area",
+     "meaning_tr": "uzmanlaşmak",
+     "examples": [
+      "The clinic specializes in sports injuries."
+     ]
+    },
+    {
+     "id": "b2-u1-excessive",
+     "term": "excessive",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "more than is reasonable",
+     "meaning_tr": "aşırı",
+     "examples": [
+      "Excessive noise after midnight is not allowed."
+     ]
+    },
+    {
+     "id": "b2-u1-repetitive",
+     "term": "repetitive",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "boring because the same action comes again and again",
+     "meaning_tr": "tekrara dayalı, tekdüze",
+     "examples": [
+      "Robots are ideal for repetitive work."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-u2-c1",
+   "title": "Unit 2: Psychology, Chapter 1",
+   "level": "B2",
+   "week_id": "b2-w2",
+   "unit": 2,
+   "unit_title": "Psychology",
+   "chapter": 1,
+   "chapter_title": "Memory",
+   "words": [
+    {
+     "id": "b2-u2-recall",
+     "term": "recall",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to bring something back into your mind",
+     "meaning_tr": "hatırlamak",
+     "examples": [
+      "I can't recall where I parked the car."
+     ]
+    },
+    {
+     "id": "b2-u2-faulty",
+     "term": "faulty",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "having a mistake or broken part",
+     "meaning_tr": "kusurlu, arızalı",
+     "examples": [
+      "A faulty switch caused the power cut."
+     ]
+    },
+    {
+     "id": "b2-u2-disorder",
+     "term": "disorder",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a health problem, or a lack of order",
+     "meaning_tr": "bozukluk, rahatsızlık; düzensizlik",
+     "examples": [
+      "The clinic treats every kind of sleep disorder."
+     ]
+    },
+    {
+     "id": "b2-u2-retain",
+     "term": "retain",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to keep something",
+     "meaning_tr": "korumak, akılda tutmak",
+     "examples": [
+      "Clay pots retain heat for hours."
+     ]
+    },
+    {
+     "id": "b2-u2-alter",
+     "term": "alter",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to change something, often slightly",
+     "meaning_tr": "değiştirmek",
+     "examples": [
+      "The tailor altered the sleeves of the jacket."
+     ]
+    },
+    {
+     "id": "b2-u2-circumstance",
+     "term": "circumstance",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a fact or condition that affects a situation",
+     "meaning_tr": "koşul, durum",
+     "examples": [
+      "Under no circumstance should you open this door."
+     ]
+    },
+    {
+     "id": "b2-u2-fade",
+     "term": "fade (also fade away)",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to disappear slowly or lose colour",
+     "meaning_tr": "yavaş yavaş kaybolmak, solmak",
+     "examples": [
+      "The writing on the wall began to fade."
+     ]
+    },
+    {
+     "id": "b2-u2-store",
+     "term": "store",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to keep something for later use",
+     "meaning_tr": "saklamak, depolamak",
+     "examples": [
+      "The brain stores faces and names separately."
+     ]
+    },
+    {
+     "id": "b2-u2-subjective",
+     "term": "subjective",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "based on personal feelings, not facts",
+     "meaning_tr": "öznel",
+     "examples": [
+      "Taste in music is highly subjective."
+     ]
+    },
+    {
+     "id": "b2-u2-raise",
+     "term": "raise",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to mention something for discussion",
+     "meaning_tr": "(konu) gündeme getirmek",
+     "examples": [
+      "Several parents raised the question of safety."
+     ]
+    },
+    {
+     "id": "b2-u2-phenomenon",
+     "term": "phenomenon",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "something that happens and can be observed",
+     "meaning_tr": "olgu, fenomen",
+     "examples": [
+      "The northern lights are a natural phenomenon."
+     ]
+    },
+    {
+     "id": "b2-u2-navigate",
+     "term": "navigate",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to find your way",
+     "meaning_tr": "yön bulmak",
+     "examples": [
+      "Sailors once navigated by the stars."
+     ]
+    },
+    {
+     "id": "b2-u2-prioritize",
+     "term": "prioritize",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to decide what is most important and do it first",
+     "meaning_tr": "öncelik vermek",
+     "examples": [
+      "Nurses must prioritize the most urgent patients."
+     ]
+    },
+    {
+     "id": "b2-u2-superior",
+     "term": "superior",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "better than others",
+     "meaning_tr": "üstün",
+     "examples": [
+      "The older recording has superior sound."
+     ]
+    },
+    {
+     "id": "b2-u2-concern",
+     "term": "concern",
+     "pos": [
+      "noun",
+      "verb"
+     ],
+     "definition_en": "a feeling of worry, or something that worries you",
+     "meaning_tr": "endişe, kaygı",
+     "examples": [
+      "Residents expressed concern about the new road."
+     ]
+    },
+    {
+     "id": "b2-u2-envy",
+     "term": "envy",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to wish you had what someone else has",
+     "meaning_tr": "imrenmek, kıskanmak",
+     "examples": [
+      "I envy people who can sleep on planes."
+     ]
+    },
+    {
+     "id": "b2-u2-attention",
+     "term": "attention",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "the act of watching, listening or thinking carefully",
+     "meaning_tr": "dikkat",
+     "examples": [
+      "The magician held the children's attention for an hour."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-u2-c2",
+   "title": "Unit 2: Psychology, Chapter 2",
+   "level": "B2",
+   "week_id": "b2-w2",
+   "unit": 2,
+   "unit_title": "Psychology",
+   "chapter": 2,
+   "chapter_title": "Anxiety",
+   "words": [
+    {
+     "id": "b2-u2-uneasy",
+     "term": "uneasy",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "slightly worried or uncomfortable",
+     "meaning_tr": "huzursuz",
+     "examples": [
+      "The empty street made her uneasy."
+     ]
+    },
+    {
+     "id": "b2-u2-uncertain",
+     "term": "uncertain",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "not sure or not known",
+     "meaning_tr": "emin olmayan, belirsiz",
+     "examples": [
+      "The future of the old cinema is uncertain."
+     ]
+    },
+    {
+     "id": "b2-u2-alert",
+     "term": "alert",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "awake and ready to notice things",
+     "meaning_tr": "tetikte, uyanık",
+     "examples": [
+      "Drivers must stay alert on wet roads."
+     ]
+    },
+    {
+     "id": "b2-u2-nervous",
+     "term": "nervous",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "worried or slightly afraid",
+     "meaning_tr": "gergin, heyecanlı",
+     "examples": [
+      "He was so nervous that he forgot his own phone number."
+     ]
+    },
+    {
+     "id": "b2-u2-treatment",
+     "term": "treatment",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "medical care for an illness or injury",
+     "meaning_tr": "tedavi",
+     "examples": [
+      "The treatment lasts about six weeks."
+     ]
+    },
+    {
+     "id": "b2-u2-distressing",
+     "term": "distressing",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "causing sadness, shock or worry",
+     "meaning_tr": "üzücü, sarsıcı",
+     "examples": [
+      "Some viewers may find these images distressing."
+     ]
+    },
+    {
+     "id": "b2-u2-seek",
+     "term": "seek",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to look for or ask for something",
+     "meaning_tr": "aramak, (yardım) istemek",
+     "examples": [
+      "You should seek advice before investing money."
+     ]
+    },
+    {
+     "id": "b2-u2-adverse",
+     "term": "adverse",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "harmful or negative",
+     "meaning_tr": "olumsuz, zararlı",
+     "examples": [
+      "The flight was cancelled due to adverse weather."
+     ]
+    },
+    {
+     "id": "b2-u2-widespread",
+     "term": "widespread",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "existing in many places or among many people",
+     "meaning_tr": "yaygın",
+     "examples": [
+      "There is widespread support for the new park."
+     ]
+    },
+    {
+     "id": "b2-u2-increasingly",
+     "term": "increasingly",
+     "pos": [
+      "adverb"
+     ],
+     "definition_en": "more and more",
+     "meaning_tr": "giderek artan biçimde",
+     "examples": [
+      "It is increasingly difficult to find a quiet beach."
+     ]
+    },
+    {
+     "id": "b2-u2-reaction",
+     "term": "reaction",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "what you do or feel because of something",
+     "meaning_tr": "tepki",
+     "examples": [
+      "What was her reaction to the news?"
+     ]
+    },
+    {
+     "id": "b2-u2-persist",
+     "term": "persist",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to go on and not stop",
+     "meaning_tr": "sürmek, devam etmek",
+     "examples": [
+      "If the pain persists, call your doctor."
+     ]
+    },
+    {
+     "id": "b2-u2-confront",
+     "term": "confront",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to face a problem or person directly",
+     "meaning_tr": "yüzleşmek",
+     "examples": [
+      "At last he confronted his fear of heights."
+     ]
+    },
+    {
+     "id": "b2-u2-extent",
+     "term": "extent",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "the size or degree of something",
+     "meaning_tr": "ölçü, boyut",
+     "examples": [
+      "Nobody understood the extent of the problem at first."
+     ]
+    },
+    {
+     "id": "b2-u2-counsel",
+     "term": "counsel",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to give professional advice or support",
+     "meaning_tr": "danışmanlık yapmak",
+     "examples": [
+      "She counsels teenagers after school."
+     ]
+    },
+    {
+     "id": "b2-u2-recover",
+     "term": "recover",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to get well again",
+     "meaning_tr": "iyileşmek",
+     "examples": [
+      "It took him a month to recover from the operation."
+     ]
+    },
+    {
+     "id": "b2-u2-medication",
+     "term": "medication",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "medicine used to treat an illness",
+     "meaning_tr": "ilaç (tedavisi)",
+     "examples": [
+      "Take this medication after meals."
+     ]
+    },
+    {
+     "id": "b2-u2-cut-down",
+     "term": "cut down",
+     "pos": [
+      "phrasal verb"
+     ],
+     "definition_en": "to reduce how much you eat, use or do",
+     "meaning_tr": "azaltmak",
+     "examples": [
+      "I am trying to cut down on sugar."
+     ]
+    },
+    {
+     "id": "b2-u2-refer-sb-to-sb",
+     "term": "refer sb to sb",
+     "pos": [
+      "phrasal verb"
+     ],
+     "definition_en": "to send someone to a specialist or another person who can help",
+     "meaning_tr": "birini (uzmana) yönlendirmek",
+     "examples": [
+      "The dentist referred Ali to a surgeon."
+     ]
+    },
+    {
+     "id": "b2-u2-diagnosis",
+     "term": "diagnosis",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "the identification of an illness",
+     "meaning_tr": "tanı, teşhis",
+     "examples": [
+      "An early diagnosis can save lives."
+     ]
+    },
+    {
+     "id": "b2-u2-care",
+     "term": "care",
+     "pos": [
+      "noun",
+      "verb"
+     ],
+     "definition_en": "the act of looking after someone",
+     "meaning_tr": "bakım; bakmak",
+     "examples": [
+      "The kittens need special care for two weeks."
+     ]
+    },
+    {
+     "id": "b2-u2-overwhelming",
+     "term": "overwhelming",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "so strong or great that it is hard to deal with",
+     "meaning_tr": "bunaltıcı, çok güçlü",
+     "examples": [
+      "The number of choices was overwhelming."
+     ]
+    },
+    {
+     "id": "b2-u2-meditation",
+     "term": "meditation",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "the practice of calming the mind through quiet focus",
+     "meaning_tr": "meditasyon",
+     "examples": [
+      "Ten minutes of meditation starts her day."
+     ]
+    },
+    {
+     "id": "b2-u2-tense",
+     "term": "tense",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "nervous and unable to relax",
+     "meaning_tr": "gergin",
+     "examples": [
+      "The atmosphere in the waiting room was tense."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-u3-c1",
+   "title": "Unit 3: Social Issues, Chapter 1",
+   "level": "B2",
+   "week_id": "b2-w3",
+   "unit": 3,
+   "unit_title": "Social Issues",
+   "chapter": 1,
+   "chapter_title": "Free Speech",
+   "words": [
+    {
+     "id": "b2-u3-censorship",
+     "term": "censorship",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "the control or removal of information by an authority",
+     "meaning_tr": "sansür",
+     "examples": [
+      "The journalist wrote a book about censorship."
+     ]
+    },
+    {
+     "id": "b2-u3-hate-speech",
+     "term": "hate speech",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "public words that attack a group of people",
+     "meaning_tr": "nefret söylemi",
+     "examples": [
+      "The website removes hate speech within a day."
+     ]
+    },
+    {
+     "id": "b2-u3-bullying",
+     "term": "bullying",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "repeatedly hurting or frightening a weaker person",
+     "meaning_tr": "zorbalık",
+     "examples": [
+      "The school started a campaign against bullying."
+     ]
+    },
+    {
+     "id": "b2-u3-offensive",
+     "term": "offensive",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "insulting, so that others feel hurt",
+     "meaning_tr": "kırıcı, saldırgan",
+     "examples": [
+      "He apologised for his offensive joke."
+     ]
+    },
+    {
+     "id": "b2-u3-misleading",
+     "term": "misleading",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "giving a wrong idea",
+     "meaning_tr": "yanıltıcı",
+     "examples": [
+      "The headline was misleading, although the article was correct."
+     ]
+    },
+    {
+     "id": "b2-u3-disinformation",
+     "term": "disinformation",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "false information spread on purpose",
+     "meaning_tr": "dezenformasyon, kasıtlı yanlış bilgi",
+     "examples": [
+      "Disinformation travels fast during a crisis."
+     ]
+    },
+    {
+     "id": "b2-u3-anonymous",
+     "term": "anonymous",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "with a name that is not known or given",
+     "meaning_tr": "anonim, kimliği belirsiz",
+     "examples": [
+      "An anonymous donor paid for the new roof."
+     ]
+    },
+    {
+     "id": "b2-u3-prohibit",
+     "term": "prohibit",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to say officially that something is not allowed",
+     "meaning_tr": "yasaklamak",
+     "examples": [
+      "The rules prohibit fires on the beach."
+     ]
+    },
+    {
+     "id": "b2-u3-monitor",
+     "term": "monitor",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to watch something regularly over time",
+     "meaning_tr": "izlemek, gözlemlemek",
+     "examples": [
+      "Sensors monitor the temperature of the greenhouse."
+     ]
+    },
+    {
+     "id": "b2-u3-complicated",
+     "term": "complicated",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "difficult because it has many parts",
+     "meaning_tr": "karmaşık",
+     "examples": [
+      "The instructions were too complicated to follow."
+     ]
+    },
+    {
+     "id": "b2-u3-advocate",
+     "term": "advocate",
+     "pos": [
+      "noun",
+      "verb"
+     ],
+     "definition_en": "a person who publicly supports an idea",
+     "meaning_tr": "savunucu; savunmak",
+     "examples": [
+      "She is an advocate of free public transport."
+     ]
+    },
+    {
+     "id": "b2-u3-election",
+     "term": "election",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "an event in which people vote to choose someone",
+     "meaning_tr": "seçim",
+     "examples": [
+      "The student council election is next Tuesday."
+     ]
+    },
+    {
+     "id": "b2-u3-vote",
+     "term": "vote",
+     "pos": [
+      "verb",
+      "noun"
+     ],
+     "definition_en": "to choose someone or something officially in an election",
+     "meaning_tr": "oy vermek; oy",
+     "examples": [
+      "Citizens can vote from the age of eighteen."
+     ]
+    },
+    {
+     "id": "b2-u3-riot",
+     "term": "riot",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "violent behaviour by a crowd in public",
+     "meaning_tr": "ayaklanma, isyan",
+     "examples": [
+      "Shops closed early because of the riot."
+     ]
+    },
+    {
+     "id": "b2-u3-extremist",
+     "term": "extremist",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a person with very strong and unreasonable political or religious views",
+     "meaning_tr": "aşırılık yanlısı",
+     "examples": [
+      "The group rejected the extremist and his ideas."
+     ]
+    },
+    {
+     "id": "b2-u3-defend",
+     "term": "defend",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to protect or speak in support of someone",
+     "meaning_tr": "savunmak",
+     "examples": [
+      "Her lawyer defended her with great skill."
+     ]
+    },
+    {
+     "id": "b2-u3-liberal",
+     "term": "liberal",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "accepting different opinions and ways of living",
+     "meaning_tr": "özgürlükçü, liberal",
+     "examples": [
+      "He grew up in a liberal family where everything was discussed."
+     ]
+    },
+    {
+     "id": "b2-u3-oppress",
+     "term": "oppress",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to treat people cruelly and limit their freedom",
+     "meaning_tr": "baskı altında tutmak, ezmek",
+     "examples": [
+      "The poem is about a ruler who oppresses his people."
+     ]
+    },
+    {
+     "id": "b2-u3-unofficial",
+     "term": "unofficial",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "not approved by someone in authority",
+     "meaning_tr": "gayriresmî",
+     "examples": [
+      "According to unofficial results, the bridge project was accepted."
+     ]
+    },
+    {
+     "id": "b2-u3-disapprove",
+     "term": "disapprove",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to think that something is wrong or bad",
+     "meaning_tr": "onaylamamak",
+     "examples": [
+      "My grandfather disapproves of phones at the table."
+     ]
+    },
+    {
+     "id": "b2-u3-protest",
+     "term": "protest",
+     "pos": [
+      "verb",
+      "noun"
+     ],
+     "definition_en": "to show publicly that you are against something",
+     "meaning_tr": "protesto etmek; protesto",
+     "examples": [
+      "Farmers protested in front of the ministry."
+     ]
+    },
+    {
+     "id": "b2-u3-speak-out",
+     "term": "speak out",
+     "pos": [
+      "phrasal verb"
+     ],
+     "definition_en": "to say publicly what you think about something wrong",
+     "meaning_tr": "açıkça karşı çıkmak, sesini yükseltmek",
+     "examples": [
+      "It takes courage to speak out against injustice."
+     ]
+    },
+    {
+     "id": "b2-u3-range",
+     "term": "range",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a variety of things of the same type",
+     "meaning_tr": "yelpaze, çeşitlilik",
+     "examples": [
+      "The shop sells a wide range of teas."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-u3-c2",
+   "title": "Unit 3: Social Issues, Chapter 2",
+   "level": "B2",
+   "week_id": "b2-w3",
+   "unit": 3,
+   "unit_title": "Social Issues",
+   "chapter": 2,
+   "chapter_title": "Privacy",
+   "words": [
+    {
+     "id": "b2-u3-privacy",
+     "term": "privacy",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "the right to keep your life and information to yourself",
+     "meaning_tr": "mahremiyet, gizlilik",
+     "examples": [
+      "Thick curtains give the family some privacy."
+     ]
+    },
+    {
+     "id": "b2-u3-invade",
+     "term": "invade",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to enter without permission",
+     "meaning_tr": "ihlal etmek; işgal etmek",
+     "examples": [
+      "Photographers often invade the lives of famous people."
+     ]
+    },
+    {
+     "id": "b2-u3-leak",
+     "term": "leak",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to let secret information become public",
+     "meaning_tr": "sızdırmak",
+     "examples": [
+      "Someone leaked the ending of the series."
+     ]
+    },
+    {
+     "id": "b2-u3-record",
+     "term": "record",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "written or stored information about something",
+     "meaning_tr": "kayıt",
+     "examples": [
+      "The clinic keeps a record of every visit."
+     ]
+    },
+    {
+     "id": "b2-u3-consent",
+     "term": "consent",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a clear \"yes\" given before something is done",
+     "meaning_tr": "rıza, onay",
+     "examples": [
+      "You cannot publish the photo without her consent."
+     ]
+    },
+    {
+     "id": "b2-u3-abuse",
+     "term": "abuse",
+     "pos": [
+      "verb",
+      "noun"
+     ],
+     "definition_en": "to use something in a wrong or harmful way",
+     "meaning_tr": "kötüye kullanmak; istismar",
+     "examples": [
+      "A good leader does not abuse power."
+     ]
+    },
+    {
+     "id": "b2-u3-act",
+     "term": "act",
+     "pos": [
+      "noun",
+      "verb"
+     ],
+     "definition_en": "something that a person does",
+     "meaning_tr": "eylem; davranmak",
+     "examples": [
+      "Returning the wallet was an act of kindness."
+     ]
+    },
+    {
+     "id": "b2-u3-track",
+     "term": "track",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to follow the movement or progress of something",
+     "meaning_tr": "takip etmek",
+     "examples": [
+      "You can track your parcel online."
+     ]
+    },
+    {
+     "id": "b2-u3-sacrifice",
+     "term": "sacrifice",
+     "pos": [
+      "verb",
+      "noun"
+     ],
+     "definition_en": "to give up something important for another purpose",
+     "meaning_tr": "feda etmek; fedakârlık",
+     "examples": [
+      "He sacrificed his weekends to finish the boat."
+     ]
+    },
+    {
+     "id": "b2-u3-spy-on",
+     "term": "spy on",
+     "pos": [
+      "phrasal verb"
+     ],
+     "definition_en": "to watch someone secretly",
+     "meaning_tr": "gizlice gözetlemek",
+     "examples": [
+      "The app was used to spy on employees."
+     ]
+    },
+    {
+     "id": "b2-u3-investigate",
+     "term": "investigate",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to try to find out the truth about something",
+     "meaning_tr": "araştırmak, soruşturmak",
+     "examples": [
+      "A team will investigate the cause of the fire."
+     ]
+    },
+    {
+     "id": "b2-u3-interfere-with",
+     "term": "interfere with",
+     "pos": [
+      "phrasal verb"
+     ],
+     "definition_en": "to get in the way of something",
+     "meaning_tr": "engellemek, müdahale etmek",
+     "examples": [
+      "Bright screens can interfere with sleep."
+     ]
+    },
+    {
+     "id": "b2-u3-surveillance",
+     "term": "surveillance",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "careful watching of a person or place",
+     "meaning_tr": "gözetim",
+     "examples": [
+      "The car park is under video surveillance."
+     ]
+    },
+    {
+     "id": "b2-u3-vast",
+     "term": "vast",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "extremely large",
+     "meaning_tr": "çok geniş, muazzam",
+     "examples": [
+      "A vast desert lies beyond the mountains."
+     ]
+    },
+    {
+     "id": "b2-u3-convincing",
+     "term": "convincing",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "making you believe that something is true",
+     "meaning_tr": "ikna edici",
+     "examples": [
+      "She gave a convincing reason for being late."
+     ]
+    },
+    {
+     "id": "b2-u3-convenience",
+     "term": "convenience",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "the state of being easy and useful",
+     "meaning_tr": "kolaylık, rahatlık",
+     "examples": [
+      "Many people pay more for convenience."
+     ]
+    },
+    {
+     "id": "b2-u3-cyber",
+     "term": "cyber-",
+     "pos": [
+      "prefix"
+     ],
+     "definition_en": "a prefix meaning \"related to computers and the internet\"",
+     "meaning_tr": "siber- (ön ek)",
+     "examples": [
+      "The bank trains its staff to stop cyberattacks."
+     ]
+    },
+    {
+     "id": "b2-u3-contradiction",
+     "term": "contradiction",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a situation where two ideas cannot both be true",
+     "meaning_tr": "çelişki",
+     "examples": [
+      "There is a contradiction between his words and his actions."
+     ]
+    },
+    {
+     "id": "b2-u3-network",
+     "term": "network",
+     "pos": [
+      "noun",
+      "verb"
+     ],
+     "definition_en": "a group of connected people or things",
+     "meaning_tr": "ağ, bağlantı ağı",
+     "examples": [
+      "A network of volunteers feeds the street cats."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-u4-c1",
+   "title": "Unit 4: Artificial Intelligence, Chapter 1",
+   "level": "B2",
+   "week_id": "b2-w4",
+   "unit": 4,
+   "unit_title": "Artificial Intelligence",
+   "chapter": 1,
+   "chapter_title": "The Future",
+   "words": [
+    {
+     "id": "b2-u4-intelligence",
+     "term": "intelligence",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "the power to learn and solve problems",
+     "meaning_tr": "zekâ",
+     "examples": [
+      "Crows show surprising intelligence."
+     ]
+    },
+    {
+     "id": "b2-u4-generate",
+     "term": "generate",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to make something, such as power, money or ideas",
+     "meaning_tr": "üretmek, oluşturmak",
+     "examples": [
+      "The wind farm generates power for two towns."
+     ]
+    },
+    {
+     "id": "b2-u4-breakthrough",
+     "term": "breakthrough",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "an important discovery or development",
+     "meaning_tr": "çığır açan buluş",
+     "examples": [
+      "The new battery is a breakthrough for electric planes."
+     ]
+    },
+    {
+     "id": "b2-u4-smooth",
+     "term": "smooth",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "happening without problems, or having an even surface",
+     "meaning_tr": "sorunsuz, pürüzsüz",
+     "examples": [
+      "The move to the new office was smooth."
+     ]
+    },
+    {
+     "id": "b2-u4-term",
+     "term": "term",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a word or phrase with a specific meaning",
+     "meaning_tr": "terim",
+     "examples": [
+      "\"Photosynthesis\" is a term from biology."
+     ]
+    },
+    {
+     "id": "b2-u4-match",
+     "term": "match",
+     "pos": [
+      "verb",
+      "noun"
+     ],
+     "definition_en": "to be equal to or go well with something",
+     "meaning_tr": "denk olmak, eşleşmek",
+     "examples": [
+      "No machine can match her skill with wood."
+     ]
+    },
+    {
+     "id": "b2-u4-intellectual",
+     "term": "intellectual",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "related to thinking and understanding",
+     "meaning_tr": "zihinsel, entelektüel",
+     "examples": [
+      "Chess is an intellectual challenge."
+     ]
+    },
+    {
+     "id": "b2-u4-concept",
+     "term": "concept",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "an idea or principle",
+     "meaning_tr": "kavram",
+     "examples": [
+      "The concept of zero changed mathematics."
+     ]
+    },
+    {
+     "id": "b2-u4-take-over",
+     "term": "take over",
+     "pos": [
+      "phrasal verb"
+     ],
+     "definition_en": "to get control of something",
+     "meaning_tr": "kontrolü ele geçirmek, devralmak",
+     "examples": [
+      "A larger firm wants to take over the newspaper."
+     ]
+    },
+    {
+     "id": "b2-u4-take-advantage-of",
+     "term": "take advantage of",
+     "pos": [
+      "phrase"
+     ],
+     "definition_en": "to use an opportunity well",
+     "meaning_tr": "yararlanmak",
+     "examples": [
+      "Take advantage of the sunshine and go for a walk."
+     ]
+    },
+    {
+     "id": "b2-u4-balanced",
+     "term": "balanced",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "fair to all sides",
+     "meaning_tr": "dengeli",
+     "examples": [
+      "The magazine is known for its balanced reporting."
+     ]
+    },
+    {
+     "id": "b2-u4-content",
+     "term": "content",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "the ideas or material in a text, film or website",
+     "meaning_tr": "içerik",
+     "examples": [
+      "The content of the talk was better than the slides."
+     ]
+    },
+    {
+     "id": "b2-u4-operate",
+     "term": "operate",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to work or make a machine work",
+     "meaning_tr": "çalışmak, çalıştırmak",
+     "examples": [
+      "You need training to operate this crane."
+     ]
+    },
+    {
+     "id": "b2-u4-discover",
+     "term": "discover",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to find something for the first time",
+     "meaning_tr": "keşfetmek",
+     "examples": [
+      "Divers discovered a ship from the third century."
+     ]
+    },
+    {
+     "id": "b2-u4-accomplish",
+     "term": "accomplish",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to complete a task or reach a goal",
+     "meaning_tr": "başarmak, tamamlamak",
+     "examples": [
+      "We accomplished more in a day than in the whole week before."
+     ]
+    },
+    {
+     "id": "b2-u4-compassionate",
+     "term": "compassionate",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "feeling or showing sympathy for people who suffer",
+     "meaning_tr": "şefkatli, merhametli",
+     "examples": [
+      "A compassionate nurse sat with him all night."
+     ]
+    },
+    {
+     "id": "b2-u4-tremendous",
+     "term": "tremendous",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "very great in amount or degree",
+     "meaning_tr": "muazzam",
+     "examples": [
+      "The concert was a tremendous success."
+     ]
+    },
+    {
+     "id": "b2-u4-division",
+     "term": "division",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a separation or disagreement between groups",
+     "meaning_tr": "bölünme, ayrılık",
+     "examples": [
+      "The plan caused division within the party."
+     ]
+    },
+    {
+     "id": "b2-u4-emphasize",
+     "term": "emphasize",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to give extra importance to a point",
+     "meaning_tr": "vurgulamak",
+     "examples": [
+      "The trainer emphasized the need for rest."
+     ]
+    },
+    {
+     "id": "b2-u4-spread",
+     "term": "spread",
+     "pos": [
+      "noun",
+      "verb"
+     ],
+     "definition_en": "to reach more places or people",
+     "meaning_tr": "yayılma; yaymak",
+     "examples": [
+      "The rumour spread through the office by lunchtime."
+     ]
+    },
+    {
+     "id": "b2-u4-capable",
+     "term": "capable",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "able to do a thing well",
+     "meaning_tr": "yetenekli, muktedir",
+     "examples": [
+      "This small car is capable of long journeys."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-u4-c2",
+   "title": "Unit 4: Artificial Intelligence, Chapter 2",
+   "level": "B2",
+   "week_id": "b2-w4",
+   "unit": 4,
+   "unit_title": "Artificial Intelligence",
+   "chapter": 2,
+   "chapter_title": "Consciousness",
+   "words": [
+    {
+     "id": "b2-u4-consciousness",
+     "term": "consciousness",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "awareness of yourself and your surroundings",
+     "meaning_tr": "bilinç",
+     "examples": [
+      "He lost consciousness for a few seconds after the fall."
+     ]
+    },
+    {
+     "id": "b2-u4-companion",
+     "term": "companion",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a person or animal you spend time with",
+     "meaning_tr": "yoldaş, eşlikçi",
+     "examples": [
+      "A small dog was her only companion on the journey."
+     ]
+    },
+    {
+     "id": "b2-u4-faithful",
+     "term": "faithful",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "loyal and able to be trusted",
+     "meaning_tr": "sadık; dindar",
+     "examples": [
+      "The café has many faithful customers."
+     ]
+    },
+    {
+     "id": "b2-u4-inevitable",
+     "term": "inevitable",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "certain to happen",
+     "meaning_tr": "kaçınılmaz",
+     "examples": [
+      "With so little sleep, mistakes were inevitable."
+     ]
+    },
+    {
+     "id": "b2-u4-virtual",
+     "term": "virtual",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "existing on a screen, not physically",
+     "meaning_tr": "sanal",
+     "examples": [
+      "They held a virtual meeting instead of flying to Rome."
+     ]
+    },
+    {
+     "id": "b2-u4-intimate",
+     "term": "intimate",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "very close and personal",
+     "meaning_tr": "yakın, samimi",
+     "examples": [
+      "The singer prefers small, intimate concerts."
+     ]
+    },
+    {
+     "id": "b2-u4-considerate",
+     "term": "considerate",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "careful not to upset or trouble others",
+     "meaning_tr": "düşünceli",
+     "examples": [
+      "A considerate neighbour left us a note before the party."
+     ]
+    },
+    {
+     "id": "b2-u4-sentient",
+     "term": "sentient",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "able to feel and experience things",
+     "meaning_tr": "duyguları olan, hissedebilen",
+     "examples": [
+      "Most people agree that dogs are sentient beings."
+     ]
+    },
+    {
+     "id": "b2-u4-display",
+     "term": "display",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to show something",
+     "meaning_tr": "göstermek, sergilemek",
+     "examples": [
+      "The gallery will display her early drawings."
+     ]
+    },
+    {
+     "id": "b2-u4-cruel",
+     "term": "cruel",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "causing pain or suffering without caring",
+     "meaning_tr": "zalim",
+     "examples": [
+      "It is cruel to leave a dog in a hot car."
+     ]
+    },
+    {
+     "id": "b2-u4-erase",
+     "term": "erase",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to delete or rub out",
+     "meaning_tr": "silmek",
+     "examples": [
+      "A virus erased all the files on the disk."
+     ]
+    },
+    {
+     "id": "b2-u4-declare",
+     "term": "declare",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to announce something officially",
+     "meaning_tr": "ilan etmek, beyan etmek",
+     "examples": [
+      "The judges declared the race a tie."
+     ]
+    },
+    {
+     "id": "b2-u4-occur",
+     "term": "occur",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to happen",
+     "meaning_tr": "meydana gelmek",
+     "examples": [
+      "Most accidents occur at home."
+     ]
+    },
+    {
+     "id": "b2-u4-branch",
+     "term": "branch",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a part of a larger subject or organisation",
+     "meaning_tr": "dal, kol",
+     "examples": [
+      "Genetics is a branch of biology."
+     ]
+    },
+    {
+     "id": "b2-u4-approach",
+     "term": "approach",
+     "pos": [
+      "noun",
+      "verb"
+     ],
+     "definition_en": "a way of dealing with something",
+     "meaning_tr": "yaklaşım; yaklaşmak",
+     "examples": [
+      "We need a fresh approach to this problem."
+     ]
+    },
+    {
+     "id": "b2-u4-assess",
+     "term": "assess",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to judge the quality or level of something",
+     "meaning_tr": "değerlendirmek",
+     "examples": [
+      "An engineer came to assess the damage."
+     ]
+    },
+    {
+     "id": "b2-u4-competence",
+     "term": "competence",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "enough skill and knowledge for a task",
+     "meaning_tr": "yeterlik, beceri",
+     "examples": [
+      "Nobody doubted his competence as a pilot."
+     ]
+    },
+    {
+     "id": "b2-u4-like",
+     "term": "-like",
+     "pos": [
+      "suffix"
+     ],
+     "definition_en": "a suffix meaning \"similar to\"",
+     "meaning_tr": "-gibi, -e benzer (son ek)",
+     "examples": [
+      "The drone made a soft, birdlike sound."
+     ]
+    },
+    {
+     "id": "b2-u4-remarkable",
+     "term": "remarkable",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "unusual and worth noticing",
+     "meaning_tr": "dikkate değer",
+     "examples": [
+      "She has a remarkable memory for faces."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-u6-c1",
+   "title": "Unit 6: Ethics, Chapter 1",
+   "level": "B2",
+   "week_id": "b2-w5",
+   "unit": 6,
+   "unit_title": "Ethics",
+   "chapter": 1,
+   "chapter_title": "Ethical Dilemmas",
+   "words": [
+    {
+     "id": "b2-u6-ethics",
+     "term": "ethics",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "ideas about right and wrong behaviour",
+     "meaning_tr": "etik, ahlak ilkeleri",
+     "examples": [
+      "Medical students take a course in ethics."
+     ]
+    },
+    {
+     "id": "b2-u6-arise",
+     "term": "arise",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to begin to exist or appear",
+     "meaning_tr": "ortaya çıkmak",
+     "examples": [
+      "Problems arise when nobody reads the plan."
+     ]
+    },
+    {
+     "id": "b2-u6-dilemma",
+     "term": "dilemma",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a difficult choice between two options",
+     "meaning_tr": "ikilem",
+     "examples": [
+      "He faced a dilemma: tell the truth or keep his promise."
+     ]
+    },
+    {
+     "id": "b2-u6-trustworthy",
+     "term": "trustworthy",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "deserving to be trusted",
+     "meaning_tr": "güvenilir",
+     "examples": [
+      "Is this website a trustworthy source?"
+     ]
+    },
+    {
+     "id": "b2-u6-maximise",
+     "term": "maximise",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to make something as great as possible",
+     "meaning_tr": "en üst düzeye çıkarmak",
+     "examples": [
+      "Large windows maximise the light in the room."
+     ]
+    },
+    {
+     "id": "b2-u6-principle",
+     "term": "principle",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a rule or belief that guides behaviour",
+     "meaning_tr": "ilke",
+     "examples": [
+      "She refused the gift as a matter of principle."
+     ]
+    },
+    {
+     "id": "b2-u6-divert",
+     "term": "divert",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to make something go in a different direction",
+     "meaning_tr": "yönünü değiştirmek; başka amaca aktarmak",
+     "examples": [
+      "Police diverted the traffic around the square."
+     ]
+    },
+    {
+     "id": "b2-u6-duty",
+     "term": "duty",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a moral or professional responsibility",
+     "meaning_tr": "görev, yükümlülük",
+     "examples": [
+      "It is a lifeguard's duty to watch the water."
+     ]
+    },
+    {
+     "id": "b2-u6-utility",
+     "term": "utility",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "the usefulness of something",
+     "meaning_tr": "fayda, kullanışlılık",
+     "examples": [
+      "The utility of the tool is clear to any gardener."
+     ]
+    },
+    {
+     "id": "b2-u6-consistent",
+     "term": "consistent",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "always behaving or happening in the same way",
+     "meaning_tr": "tutarlı",
+     "examples": [
+      "Her marks have been consistent all year."
+     ]
+    },
+    {
+     "id": "b2-u6-break-down",
+     "term": "break down",
+     "pos": [
+      "phrasal verb"
+     ],
+     "definition_en": "to stop working or fail",
+     "meaning_tr": "başarısız olmak, çökmek",
+     "examples": [
+      "Talks between the two sides may break down again."
+     ]
+    },
+    {
+     "id": "b2-u6-concerned-with",
+     "term": "concerned with",
+     "pos": [
+      "idiom"
+     ],
+     "definition_en": "about or interested in something",
+     "meaning_tr": "ile ilgili",
+     "examples": [
+      "The article is concerned with the history of tea."
+     ]
+    },
+    {
+     "id": "b2-u6-hypocrite",
+     "term": "hypocrite",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a person whose actions do not match the beliefs they claim",
+     "meaning_tr": "ikiyüzlü",
+     "examples": [
+      "I would be a hypocrite if I told you to drive slowly."
+     ]
+    },
+    {
+     "id": "b2-u6-union",
+     "term": "union",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "an organisation that protects workers' rights",
+     "meaning_tr": "sendika",
+     "examples": [
+      "The union asked for longer breaks."
+     ]
+    },
+    {
+     "id": "b2-u6-strike",
+     "term": "strike",
+     "pos": [
+      "noun",
+      "verb"
+     ],
+     "definition_en": "a period when workers refuse to work as a protest",
+     "meaning_tr": "grev; grev yapmak",
+     "examples": [
+      "The bus drivers' strike lasted three days."
+     ]
+    },
+    {
+     "id": "b2-u6-worse-off",
+     "term": "worse off",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "in a poorer or more difficult situation than before",
+     "meaning_tr": "daha kötü durumda",
+     "examples": [
+      "Higher rents left many families worse off."
+     ]
+    },
+    {
+     "id": "b2-u6-assault",
+     "term": "assault",
+     "pos": [
+      "noun",
+      "verb"
+     ],
+     "definition_en": "a violent attack",
+     "meaning_tr": "saldırı; saldırmak",
+     "examples": [
+      "He was charged with assault after the fight."
+     ]
+    },
+    {
+     "id": "b2-u6-sweatshop",
+     "term": "sweatshop",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a factory with long hours, very low pay and unsafe rooms",
+     "meaning_tr": "kötü koşullarda işçi çalıştırılan atölye",
+     "examples": [
+      "The shirts had been made in a sweatshop."
+     ]
+    },
+    {
+     "id": "b2-u6-prayer",
+     "term": "prayer",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "words spoken to God, or the act of praying",
+     "meaning_tr": "dua",
+     "examples": [
+      "The old man closed his eyes in prayer."
+     ]
+    },
+    {
+     "id": "b2-u6-get-away-with",
+     "term": "get away with",
+     "pos": [
+      "phrasal verb"
+     ],
+     "definition_en": "to do something wrong without being punished",
+     "meaning_tr": "yanına kâr kalmak",
+     "examples": [
+      "You won't get away with copying the essay."
+     ]
+    },
+    {
+     "id": "b2-u6-lawmaker",
+     "term": "lawmaker",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a person who makes laws",
+     "meaning_tr": "yasa koyucu",
+     "examples": [
+      "One lawmaker voted against her own party."
+     ]
+    },
+    {
+     "id": "b2-u6-hardship",
+     "term": "hardship",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a condition of difficulty or lack of money",
+     "meaning_tr": "zorluk, sıkıntı",
+     "examples": [
+      "The family survived years of hardship."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-u6-c2",
+   "title": "Unit 6: Ethics, Chapter 2",
+   "level": "B2",
+   "week_id": "b2-w6",
+   "unit": 6,
+   "unit_title": "Ethics",
+   "chapter": 2,
+   "chapter_title": "Transhumanism",
+   "words": [
+    {
+     "id": "b2-u6-trans",
+     "term": "trans-",
+     "pos": [
+      "prefix"
+     ],
+     "definition_en": "a prefix meaning \"across\" or \"beyond\"",
+     "meaning_tr": "ötesinde, karşı tarafına (ön ek)",
+     "examples": [
+      "They sailed on a transatlantic ship."
+     ]
+    },
+    {
+     "id": "b2-u6-post",
+     "term": "post-",
+     "pos": [
+      "prefix"
+     ],
+     "definition_en": "a prefix meaning \"after\"",
+     "meaning_tr": "sonrası (ön ek)",
+     "examples": [
+      "The city changed quickly in the postwar years."
+     ]
+    },
+    {
+     "id": "b2-u6-well",
+     "term": "well-",
+     "pos": [
+      "prefix"
+     ],
+     "definition_en": "a prefix meaning \"in a good or thorough way\"",
+     "meaning_tr": "iyi, çokça (ön ek)",
+     "examples": [
+      "It was a well-planned trip."
+     ]
+    },
+    {
+     "id": "b2-u6-gene",
+     "term": "gene",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a unit of DNA that passes a feature from parent to child",
+     "meaning_tr": "gen",
+     "examples": [
+      "A single gene can affect eye colour."
+     ]
+    },
+    {
+     "id": "b2-u6-edit",
+     "term": "edit",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to change or correct a text, film or other material",
+     "meaning_tr": "düzenlemek",
+     "examples": [
+      "I need an hour to edit the video."
+     ]
+    },
+    {
+     "id": "b2-u6-lifespan",
+     "term": "lifespan",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "the length of time something lives or lasts",
+     "meaning_tr": "ömür, yaşam süresi",
+     "examples": [
+      "The average lifespan of a mouse is about two years."
+     ]
+    },
+    {
+     "id": "b2-u6-age",
+     "term": "age",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to grow old",
+     "meaning_tr": "yaşlanmak",
+     "examples": [
+      "Cheese improves as it ages."
+     ]
+    },
+    {
+     "id": "b2-u6-upgrade",
+     "term": "upgrade",
+     "pos": [
+      "verb",
+      "noun"
+     ],
+     "definition_en": "to improve something by replacing it with a newer version",
+     "meaning_tr": "yükseltmek, iyileştirmek",
+     "examples": [
+      "The hospital upgraded its computers."
+     ]
+    },
+    {
+     "id": "b2-u6-implant",
+     "term": "implant",
+     "pos": [
+      "verb",
+      "noun"
+     ],
+     "definition_en": "to put something into the body by an operation",
+     "meaning_tr": "(vücuda) yerleştirmek; implant",
+     "examples": [
+      "Surgeons implanted a tiny device near his heart."
+     ]
+    },
+    {
+     "id": "b2-u6-quality",
+     "term": "quality",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a feature or characteristic",
+     "meaning_tr": "özellik, nitelik",
+     "examples": [
+      "Patience is an important quality in a teacher."
+     ]
+    },
+    {
+     "id": "b2-u6-limitation",
+     "term": "limitation",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "something that restricts what can be done",
+     "meaning_tr": "sınırlama, kısıt",
+     "examples": [
+      "The main limitation of the study is its size."
+     ]
+    },
+    {
+     "id": "b2-u6-corporation",
+     "term": "corporation",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a large company",
+     "meaning_tr": "büyük şirket",
+     "examples": [
+      "A foreign corporation bought the factory."
+     ]
+    },
+    {
+     "id": "b2-u6-transcend",
+     "term": "transcend",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to rise above ordinary limits",
+     "meaning_tr": "aşmak, ötesine geçmek",
+     "examples": [
+      "Great stories transcend time and place."
+     ]
+    },
+    {
+     "id": "b2-u6-shortcoming",
+     "term": "shortcoming",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a fault or weakness",
+     "meaning_tr": "eksiklik, kusur",
+     "examples": [
+      "The phone's only shortcoming is its battery."
+     ]
+    },
+    {
+     "id": "b2-u6-unforeseen",
+     "term": "unforeseen",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "not expected",
+     "meaning_tr": "öngörülmeyen",
+     "examples": [
+      "Unforeseen costs delayed the building work."
+     ]
+    },
+    {
+     "id": "b2-u6-master",
+     "term": "master",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "someone who controls others, or who is an expert",
+     "meaning_tr": "efendi",
+     "examples": [
+      "The dog waited at the gate for its master."
+     ]
+    },
+    {
+     "id": "b2-u6-enable",
+     "term": "enable",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to make something possible",
+     "meaning_tr": "olanak sağlamak",
+     "examples": [
+      "A scholarship enabled her to study abroad."
+     ]
+    },
+    {
+     "id": "b2-u6-specification",
+     "term": "specification",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "an exact technical plan",
+     "meaning_tr": "teknik şartname, ayrıntılı tanım",
+     "examples": [
+      "The boat was built to an exact specification."
+     ]
+    },
+    {
+     "id": "b2-u6-alike",
+     "term": "alike",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "almost the same",
+     "meaning_tr": "benzer",
+     "examples": [
+      "The twins look alike but have different tastes."
+     ]
+    },
+    {
+     "id": "b2-u6-reveal",
+     "term": "reveal",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to make something known or visible",
+     "meaning_tr": "açığa çıkarmak",
+     "examples": [
+      "The curtain opened to reveal a huge ship."
+     ]
+    },
+    {
+     "id": "b2-u6-inherit",
+     "term": "inherit",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to receive features, money or property from family",
+     "meaning_tr": "kalıtımla almak",
+     "examples": [
+      "He inherited his mother's sense of humour."
+     ]
+    },
+    {
+     "id": "b2-u6-troubling",
+     "term": "troubling",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "causing worry",
+     "meaning_tr": "kaygı verici",
+     "examples": [
+      "The latest figures are troubling."
+     ]
+    },
+    {
+     "id": "b2-u6-privilege",
+     "term": "privilege",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "a special right or advantage that only some people have",
+     "meaning_tr": "ayrıcalık",
+     "examples": [
+      "Seeing the caves before they closed was a privilege."
+     ]
+    },
+    {
+     "id": "b2-u6-nurture",
+     "term": "nurture",
+     "pos": [
+      "noun",
+      "verb"
+     ],
+     "definition_en": "to care for and help someone or something grow",
+     "meaning_tr": "yetiştirme, bakım; yetiştirmek",
+     "examples": [
+      "Good teachers nurture curiosity."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-ek",
+   "title": "Additional Words",
+   "level": "B2",
+   "week_id": "b2-w7",
+   "unit": null,
+   "unit_title": "Additional Words",
+   "chapter": null,
+   "chapter_title": "",
+   "words": [
+    {
+     "id": "b2-ek-capture",
+     "term": "capture",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to catch someone or something",
+     "meaning_tr": "yakalamak, ele geçirmek",
+     "examples": [
+      "The camera captured the exact moment of the goal."
+     ]
+    },
+    {
+     "id": "b2-ek-deceive",
+     "term": "deceive",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to make someone believe something false",
+     "meaning_tr": "aldatmak, kandırmak",
+     "examples": [
+      "The seller tried to deceive us with old photographs."
+     ]
+    },
+    {
+     "id": "b2-ek-ambiguous",
+     "term": "ambiguous",
+     "pos": [
+      "adjective"
+     ],
+     "definition_en": "having more than one possible meaning",
+     "meaning_tr": "belirsiz, birden çok anlama gelebilen",
+     "examples": [
+      "The question was ambiguous, so students answered it differently."
+     ]
+    },
+    {
+     "id": "b2-ek-perception",
+     "term": "perception",
+     "pos": [
+      "noun"
+     ],
+     "definition_en": "the way you see or understand something",
+     "meaning_tr": "algı",
+     "examples": [
+      "Travel changed my perception of time."
+     ]
+    },
+    {
+     "id": "b2-ek-distinguish",
+     "term": "distinguish",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to notice the difference between things",
+     "meaning_tr": "ayırt etmek",
+     "examples": [
+      "Can you distinguish butter from margarine by taste?"
+     ]
+    },
+    {
+     "id": "b2-ek-overlook",
+     "term": "overlook",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to fail to notice something",
+     "meaning_tr": "gözden kaçırmak",
+     "examples": [
+      "It is easy to overlook small errors in a long text."
+     ]
+    },
+    {
+     "id": "b2-ek-represent",
+     "term": "represent",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to act or stand for someone or something",
+     "meaning_tr": "temsil etmek",
+     "examples": [
+      "Each star on the flag represents a province."
+     ]
+    },
+    {
+     "id": "b2-ek-extend",
+     "term": "extend",
+     "pos": [
+      "verb"
+     ],
+     "definition_en": "to make something longer or larger",
+     "meaning_tr": "uzatmak, genişletmek",
+     "examples": [
+      "The museum will extend its opening hours in July."
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -44,58 +44,68 @@
 }
 
 :root {
-    --background: oklch(0.978 0.004 262);
-    --foreground: oklch(0.235 0.03 264);
+    --background: #eef3f8;
+    --foreground: #0d1b3e;
     --card: oklch(1 0 0);
-    --card-foreground: oklch(0.235 0.03 264);
-    --popover: oklch(1 0 0);
-    --popover-foreground: oklch(0.235 0.03 264);
-    --primary: #2a55c9;
+    --card-foreground: #0d1b3e;
+    --popover: #fbfcfe;
+    --popover-foreground: #0d1b3e;
+    --primary: #1f3f94;
     --primary-foreground: oklch(0.99 0 0);
-    --secondary: oklch(0.945 0.012 262);
-    --secondary-foreground: oklch(0.235 0.03 264);
-    --muted: oklch(0.95 0.008 262);
-    --muted-foreground: oklch(0.48 0.025 262);
-    --accent: oklch(0.94 0.022 262);
-    --accent-foreground: oklch(0.235 0.03 264);
+    --secondary: rgb(22 48 111 / 0.08);
+    --secondary-foreground: #0d1b3e;
+    --muted: rgb(22 48 111 / 0.09);
+    --muted-foreground: #46546f;
+    --accent: rgb(22 48 111 / 0.08);
+    --accent-foreground: #0d1b3e;
     --destructive: oklch(0.52 0.19 25);
-    --border: oklch(0.895 0.012 262);
-    --input: oklch(0.72 0.02 262);
-    --ring: #2a55c9;
+    --border: rgb(22 48 111 / 0.14);
+    --input: #7886a3;
+    --ring: #1f3f94;
     --chart-1: #2a55c9;
     --chart-2: #c77a12;
     --radius: 0.625rem;
     --success: oklch(0.48 0.12 155);
     --warning: oklch(0.5 0.11 65);
-    --marker: oklch(0.93 0.11 95);
+    --marker: #f6d592;
     color-scheme: light;
+    --glass: rgb(255 255 255 / 0.62);
+    --glass-strong: rgb(255 255 255 / 0.8);
+    --glass-edge: rgb(255 255 255 / 0.9);
+    --glass-shadow: rgb(13 27 62 / 0.1);
+    --art: url('/art/zemin.webp');
 }
 
 .dark {
-    --background: #12141b;
-    --foreground: oklch(0.94 0.008 262);
+    --background: #0b1020;
+    --foreground: #eaf0fa;
     --card: #1a1d26;
-    --card-foreground: oklch(0.94 0.008 262);
-    --popover: #20242f;
-    --popover-foreground: oklch(0.94 0.008 262);
-    --primary: #8eabf8;
+    --card-foreground: #eaf0fa;
+    --popover: #17203a;
+    --popover-foreground: #eaf0fa;
+    --primary: #9db9ff;
     --primary-foreground: #10131c;
-    --secondary: #262b38;
-    --secondary-foreground: oklch(0.94 0.008 262);
-    --muted: #242835;
-    --muted-foreground: oklch(0.735 0.02 262);
-    --accent: #293149;
-    --accent-foreground: oklch(0.94 0.008 262);
+    --secondary: rgb(190 210 255 / 0.1);
+    --secondary-foreground: #eaf0fa;
+    --muted: rgb(190 210 255 / 0.11);
+    --muted-foreground: #aab7d0;
+    --accent: rgb(190 210 255 / 0.1);
+    --accent-foreground: #eaf0fa;
     --destructive: oklch(0.74 0.15 22);
-    --border: #2f3444;
-    --input: #5a627a;
-    --ring: #8eabf8;
+    --border: rgb(190 210 255 / 0.15);
+    --input: #6c7a98;
+    --ring: #9db9ff;
     --chart-1: #6d92f2;
     --chart-2: #c9842b;
     --success: oklch(0.78 0.14 155);
     --warning: oklch(0.8 0.12 75);
-    --marker: oklch(0.42 0.07 90);
+    --marker: #6b4d12;
     color-scheme: dark;
+    --glass: rgb(22 31 58 / 0.55);
+    --glass-strong: rgb(16 23 44 / 0.78);
+    --glass-edge: rgb(200 218 255 / 0.2);
+    --glass-shadow: rgb(0 0 0 / 0.4);
+    --art: url('/art/zemin-koyu.webp');
 }
 
 @layer base {
@@ -115,8 +125,37 @@
   .en {
     @apply font-serif text-[1.0625rem] leading-relaxed;
   }
+  /* Buzlu cam: arkadaki ebruyu eritir, üst kenarı ışık alır */
+  .panel,
+  .glass {
+    border: 1px solid var(--glass-edge);
+    background: var(--glass);
+    color: var(--card-foreground);
+    -webkit-backdrop-filter: blur(28px) saturate(1.5);
+    backdrop-filter: blur(28px) saturate(1.5);
+    box-shadow:
+      0 1px 0 0 var(--glass-edge) inset,
+      0 18px 40px -18px var(--glass-shadow);
+  }
   .panel {
-    @apply rounded-xl border bg-card text-card-foreground;
+    @apply rounded-2xl;
+  }
+  ul.panel {
+    overflow: clip;
+  }
+  /* Eserin üstündeki yazı plakası; arkası çok renkli olduğu için daha yoğun */
+  .glass-strong {
+    background: var(--glass-strong);
+  }
+  .eser {
+    background-position: center;
+    background-size: cover;
+  }
+  .dark .eser {
+    filter: brightness(0.82) saturate(0.95);
+  }
+  .eser-gir {
+    animation: eser-gir 1.4s cubic-bezier(0.16, 1, 0.3, 1) both;
   }
 }
 
@@ -127,5 +166,54 @@
     animation-duration: 0.01ms !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
+  }
+}
+
+/* Boya suya yayılır gibi açılır */
+@keyframes eser-gir {
+  from {
+    clip-path: circle(0% at 72% 40%);
+    scale: 1.12;
+  }
+  to {
+    clip-path: circle(130% at 72% 40%);
+    scale: 1;
+  }
+}
+
+/* Optik form balonu kurşun kalemle doldurulur gibi merkezden dolar */
+.balon {
+  animation: balon 0.28s ease-out;
+}
+@keyframes balon {
+  from {
+    box-shadow: inset 0 0 0 0.9rem var(--popover);
+  }
+  to {
+    box-shadow: inset 0 0 0 0 var(--popover);
+  }
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: var(--art) center / cover;
+}
+
+/* 4K ekranda (ölçekleme kapalıyken) her şey orantılı büyür */
+@media (min-width: 2200px) {
+  html {
+    font-size: clamp(18px, 0.74vw, 30px);
+  }
+}
+
+@media (prefers-reduced-transparency: reduce), (forced-colors: active) {
+  .panel,
+  .glass {
+    background: var(--popover);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
   }
 }

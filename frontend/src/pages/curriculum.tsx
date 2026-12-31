@@ -10,7 +10,7 @@ export function Curriculum({ level: initial }: { level: 'B1' | 'B2' }) {
   const [level, setLevel] = useState(initial)
   const weeks = useQuery({ queryKey: ['curriculum'], queryFn: () => api<Week[]>('/curriculum') })
   return (
-    <Page title="Müfredat haritası" intro="Haftalık ders paketlerinden çıkarıldı. Her haftanın konuları, kelimeleri ve özgün soruları burada."
+    <Page art="bogaz" title="Müfredat haritası" intro="Haftalık ders paketlerinden çıkarıldı. Her haftanın konuları, kelimeleri ve özgün soruları burada."
       actions={<Choice label="Seviye" value={level} onChange={setLevel} options={[{ value: 'B1', label: 'M1 / B1' }, { value: 'B2', label: 'M2 / B2' }]} />}>
       <Loaded query={weeks}>
         {(data) => (

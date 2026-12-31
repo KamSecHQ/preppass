@@ -7,7 +7,9 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "oxlint",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "build:web": "VITE_WEB=1 vite build",
+    "postbuild:web": "node scripts/web.mjs"
   },
   "dependencies": {
     "@base-ui/react": "^1.10.0",

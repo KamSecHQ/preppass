@@ -4,7 +4,7 @@ import { type SyntheticEvent, useCallback, useEffect, useRef, useState } from 'r
 import { Clock, ErrorNote, RubricForm } from '@/components/common'
 import { Button } from '@/components/ui/button'
 import { AlertDialog, AlertDialogAction, AlertDialogCancel, AlertDialogContent, AlertDialogDescription, AlertDialogFooter, AlertDialogHeader, AlertDialogTitle } from '@/components/ui/alert-dialog'
-import { api, type Criterion, type Recording, type SpeakingCard } from '@/lib/api'
+import { api, type Criterion, type Recording, type SpeakingCard, recordingUrl, WEB } from '@/lib/api'
 import { clock, dateTime } from '@/lib/format'
 import { useCountdown } from '@/lib/hooks'
 
@@ -65,7 +65,7 @@ export function Recorder({ card, onSaved }: { card: SpeakingCard; onSaved?: () =
     setError(null)
     setFailed(null)
     if (!navigator.mediaDevices || typeof MediaRecorder === 'undefined') {
-      setError(new Error('Bu tarayıcı veya adres ses kaydına izin vermiyor. Uygulamayı http://localhost üzerinden aç.'))
+      setError(new Error(`Bu tarayıcı veya adres ses kaydına izin vermiyor. ${WEB ? 'Chrome, Safari veya Firefox ile dene.' : 'Uygulamayı http://localhost üzerinden aç.'}`))
       return
     }
     try {
@@ -164,21 +164,22 @@ function RecordingRow({ item, rubric, open }: { item: Recording; rubric: Criteri
   const score = useMutation({ mutationFn: (rubric_scores: Record<string, number>) => api(`/speaking/recordings/${item.id}/scores`, { method: 'PUT', body: { rubric_scores } }), onSuccess: done })
   const remove = useMutation({ mutationFn: () => api(`/speaking/recordings/${item.id}`, { method: 'DELETE' }), onSuccess: done })
   const [scores, setScores] = useState(item.rubric_scores)
+  const audio = useQuery({ queryKey: ['audio', item.id], queryFn: () => recordingUrl(item.id), staleTime: Infinity, gcTime: Infinity })
   return (
     <article className="panel p-5">
       <div className="flex items-center justify-between gap-3">
         <h3 className="font-medium">{dateTime(item.created_at)} <span className="font-normal text-muted-foreground">({clock(item.duration_seconds)})</span></h3>
         <Button variant="ghost" size="icon" aria-label="Kaydı sil" onClick={() => setConfirm(true)}><Trash2 /></Button>
       </div>
-      <audio controls preload="metadata" onLoadedMetadata={fixDuration} src={`/api/speaking/recordings/${item.id}/audio`} className="mt-3 w-full" />
+      <audio controls preload="metadata" onLoadedMetadata={fixDuration} src={audio.data} className="mt-3 w-full" />
       <details className="mt-4" open={open}>
         <summary className="cursor-pointer font-medium">Kendini değerlendir</summary>
         <div className="mt-4"><RubricForm rubric={rubric} scores={scores} onChange={(s) => { setScores(s); score.mutate(s) }} /></div>
       </details>
-      {(score.error ?? remove.error) && <div className="mt-3"><ErrorNote error={(score.error ?? remove.error)!} /></div>}
+      {(score.error ?? remove.error ?? audio.error) && <div className="mt-3"><ErrorNote error={(score.error ?? remove.error ?? audio.error)!} /></div>}
       <AlertDialog open={confirm} onOpenChange={setConfirm}>
         <AlertDialogContent>
-          <AlertDialogHeader><AlertDialogTitle>Kayıt silinsin mi?</AlertDialogTitle><AlertDialogDescription>Ses dosyası bilgisayarından kalıcı olarak silinir.</AlertDialogDescription></AlertDialogHeader>
+          <AlertDialogHeader><AlertDialogTitle>Kayıt silinsin mi?</AlertDialogTitle><AlertDialogDescription>Ses dosyası kalıcı olarak silinir.</AlertDialogDescription></AlertDialogHeader>
           <AlertDialogFooter><AlertDialogCancel>Vazgeç</AlertDialogCancel><AlertDialogAction variant="destructive" onClick={() => remove.mutate()}>Kaydı sil</AlertDialogAction></AlertDialogFooter>
         </AlertDialogContent>
       </AlertDialog>

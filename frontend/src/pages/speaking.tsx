@@ -13,7 +13,7 @@ export function SpeakingList() {
   const cards = useCards()
   const [theme, setTheme] = useState('')
   return (
-    <Page title="Speaking" intro="Sınavda zarftan iki konu çekilir ve her biri hakkında 2-3 dakika konuşulur. Kendini kaydet, dinle, dört ölçütle puanla."
+    <Page art="bulbul" title="Speaking" intro="Sınavda zarftan iki konu çekilir ve her biri hakkında 2-3 dakika konuşulur. Kendini kaydet, dinle, dört ölçütle puanla."
       actions={<LinkButton size="lg" to="/speaking/sinav">Zarftan 2 konu çek</LinkButton>}>
       <Loaded query={cards}>
         {(data) => (

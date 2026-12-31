@@ -1,11 +1,11 @@
 import { useMutation, useQueryClient } from '@tanstack/react-query'
 import { type ReactNode, useState } from 'react'
-import { Choice, ErrorNote, Page } from '@/components/common'
+import { ArtLayer, Choice, ErrorNote, Page } from '@/components/common'
 import { Logo } from '@/components/shell'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
-import { api, type Profile } from '@/lib/api'
+import { api, type Profile, WEB } from '@/lib/api'
 import { type Theme, useTheme } from '@/lib/hooks'
 
 function ProfileForm({ profile, submit, children }: { profile: Profile; submit: string; children?: ReactNode }) {
@@ -52,6 +52,12 @@ function ProfileForm({ profile, submit, children }: { profile: Profile; submit: 
   )
 }
 
+const Notice = () => (
+  <>
+    {WEB ? 'Yanıtların, yazıların ve ses kayıtların yalnızca bu tarayıcıda saklanır. Site verilerini temizlersen silinir.' : 'Yanıtların, yazıların ve ses kayıtların yalnızca bu bilgisayarda saklanır.'} PrepPass, Bahçeşehir Üniversitesi’nin resmî uygulaması değildir.
+  </>
+)
+
 const PARTS = [
   ['Vocabulary, Reading, Use of English', '45 soru', '70 dk'],
   ['Listening', '15 soru', '30 dk'],
@@ -62,27 +68,28 @@ const PARTS = [
 export function Onboarding({ profile }: { profile: Profile }) {
   return (
     <main className="grid min-h-dvh lg:grid-cols-2">
-      <section className="flex flex-col justify-between gap-10 bg-[#1d3b8f] px-6 py-8 text-white sm:px-12 lg:py-12">
-        <Logo />
-        <div className="max-w-lg">
+      <section className="relative isolate flex flex-col justify-between gap-24 p-4 sm:p-8 lg:m-4 lg:rounded-3xl lg:p-8">
+        <ArtLayer art="bogaz" />
+        <div className="glass glass-strong w-fit rounded-2xl px-4 py-2.5"><Logo /></div>
+        <div className="glass glass-strong rounded-3xl p-6 sm:p-8">
           <h1 className="text-3xl font-semibold tracking-tight text-balance sm:text-4xl">Yeterlik sınavına, sınavın kendi biçimiyle hazırlan</h1>
           <table className="mt-8 w-full text-left">
-            <caption className="mb-3 text-left text-white/80">BAU İngilizce Yeterlik Sınavı bölümleri</caption>
+            <caption className="mb-3 text-left text-muted-foreground">BAU İngilizce Yeterlik Sınavı bölümleri</caption>
             <tbody>
               {PARTS.map(([name, what, time]) => (
-                <tr key={name} className="border-t border-white/25 align-top">
+                <tr key={name} className="border-t align-top">
                   <th scope="row" lang="en" className="py-3 pr-4 font-medium">{name}</th>
-                  <td className="py-3 pr-4 text-white/80">{what}</td>
+                  <td className="py-3 pr-4 text-muted-foreground">{what}</td>
                   <td className="py-3 text-right whitespace-nowrap tabular-nums">{time}</td>
                 </tr>
               ))}
             </tbody>
           </table>
+          <p className="mt-4 border-t pt-4 text-sm text-muted-foreground"><Notice /></p>
         </div>
-        <p className="text-sm text-white/80">Yanıtların, yazıların ve ses kayıtların yalnızca bu bilgisayarda saklanır.</p>
       </section>
       <section className="flex items-center px-6 py-10 sm:px-12">
-        <div className="mx-auto w-full max-w-lg">
+        <div className="panel mx-auto w-full max-w-lg p-6 sm:p-8">
           <h2 className="mb-6 text-xl font-semibold">Planını kur</h2>
           <ProfileForm profile={profile} submit="Çalışmaya başla" />
         </div>
@@ -105,6 +112,7 @@ export function SettingsPage({ profile }: { profile: Profile }) {
             </div>
           </div>
         </ProfileForm>
+        <p className="mt-6 border-t pt-4 text-sm text-muted-foreground"><Notice /></p>
       </div>
     </Page>
   )

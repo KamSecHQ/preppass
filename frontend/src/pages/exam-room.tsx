@@ -104,7 +104,7 @@ function Section({ attempt, moveOn, reload }: { attempt: Stamped; moveOn: (a: At
 
   return (
     <div className="min-h-dvh">
-      <header className="sticky top-0 z-30 border-b bg-card">
+      <header className="glass glass-strong sticky top-0 z-30 border-x-0 border-t-0">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-8">
           <div className="min-w-0">
             <p className="text-sm text-muted-foreground">Bölüm {attempt.section_index + 1} / {attempt.exam.sections.length}</p>

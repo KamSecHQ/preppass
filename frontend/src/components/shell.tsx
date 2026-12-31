@@ -26,7 +26,7 @@ const NAV = [
 
 export const Logo = () => (
   <span className="flex items-center gap-2.5 text-lg font-semibold tracking-tight">
-    <img src="/favicon.svg" alt="" className="size-7" /> PrepPass
+    <img src={`${import.meta.env.BASE_URL}favicon.svg`} alt="" className="size-7" /> PrepPass
   </span>
 )
 
@@ -38,8 +38,8 @@ function Nav({ onNavigate }: { onNavigate?: () => void }) {
           {group.map(({ to, label, icon: Icon, ...rest }) => (
             <li key={to}>
               <NavLink to={to} onClick={onNavigate} end={to === '/'} className={({ isActive }) => cn(
-                'flex min-h-10 items-center gap-3 rounded-lg px-3 text-sm font-medium text-muted-foreground outline-none hover:bg-accent hover:text-foreground focus-visible:ring-3 focus-visible:ring-ring/50',
-                isActive && 'bg-accent text-foreground [&_svg]:text-primary')}>
+                'flex min-h-10 items-center gap-3 rounded-xl px-3 text-sm font-medium text-muted-foreground outline-none hover:bg-accent hover:text-foreground focus-visible:ring-3 focus-visible:ring-ring/50',
+                isActive && 'bg-primary text-primary-foreground hover:bg-primary hover:text-primary-foreground')}>
                 <Icon className="size-4.5" aria-hidden /> <span lang={'en' in rest ? 'en' : undefined}>{label}</span>
               </NavLink>
             </li>
@@ -62,13 +62,13 @@ export function Shell() {
     else main.current?.focus({ preventScroll: true })
   }, [pathname])
   return (
-    <div className="min-h-dvh lg:grid lg:grid-cols-[15rem_1fr]">
+    <div className="min-h-dvh lg:grid lg:grid-cols-[16.5rem_1fr]">
       <a href="#icerik" className="sr-only z-50 rounded-lg bg-primary px-4 py-2 text-primary-foreground focus:not-sr-only focus:fixed focus:top-3 focus:left-3">İçeriğe geç</a>
-      <aside className="sticky top-0 hidden h-dvh flex-col gap-8 overflow-y-auto border-r bg-card px-3 py-6 lg:flex">
+      <aside className="glass sticky top-4 my-4 ml-4 hidden h-[calc(100dvh-2rem)] flex-col gap-8 overflow-y-auto rounded-3xl px-3 py-6 lg:flex">
         <div className="px-3"><Logo /></div>
         <Nav />
       </aside>
-      <header className="sticky top-0 z-30 flex h-14 items-center justify-between border-b bg-card px-4 lg:hidden">
+      <header className="glass sticky top-2 z-30 mx-2 mt-2 flex h-14 items-center justify-between rounded-2xl pr-2 pl-4 lg:hidden">
         <Logo />
         <Sheet open={open} onOpenChange={setOpen}>
           <SheetTrigger render={<Button variant="ghost" size="icon" aria-label="Menüyü aç" />}><Menu /></SheetTrigger>

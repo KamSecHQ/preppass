@@ -5,16 +5,16 @@ import { api, type PassageRow } from '@/lib/api'
 import { weekLabel } from '@/lib/format'
 
 const MODES = {
-  reading: { title: 'Reading ve Use of English', intro: 'Okuma metinleri, cloze testleri ve eş anlamlı cümle (restatement) soruları.', kinds: 'kind=reading&kind=cloze' },
-  listening: { title: 'Listening', intro: 'Ses dosyaları eklenene kadar transkriptle çalışılır: dinlerken cevaplama ve not alma.', kinds: 'kind=listening' },
-}
+  reading: { title: 'Reading ve Use of English', intro: 'Okuma metinleri, cloze testleri ve eş anlamlı cümle (restatement) soruları.', kinds: 'kind=reading&kind=cloze', art: 'tarakli' },
+  listening: { title: 'Listening', intro: 'Ses dosyaları eklenene kadar transkriptle çalışılır: dinlerken cevaplama ve not alma.', kinds: 'kind=listening', art: 'dalga' },
+} as const
 const KIND: Record<string, string> = { reading: 'Okuma metni', cloze: 'Cloze Test', while_listening: 'Dinlerken cevaplama', note_taking: 'Not alma' }
 
 export function PassageList({ mode }: { mode: keyof typeof MODES }) {
-  const { title, intro, kinds } = MODES[mode]
+  const { title, intro, kinds, art } = MODES[mode]
   const passages = useQuery({ queryKey: ['passages', mode], queryFn: () => api<PassageRow[]>(`/passages?${kinds}`) })
   return (
-    <Page title={title} intro={intro} actions={mode === 'reading' && <LinkButton variant="outline" to="/pratik?skill=restatement">Restatement soruları</LinkButton>}>
+    <Page art={art} title={title} intro={intro} actions={mode === 'reading' && <LinkButton variant="outline" to="/pratik?skill=restatement">Restatement soruları</LinkButton>}>
       <Loaded query={passages}>
         {(data) => (
           <ul className="panel divide-y">

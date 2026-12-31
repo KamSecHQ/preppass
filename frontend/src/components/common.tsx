@@ -9,8 +9,17 @@ import type { Tally } from '@/lib/api'
 import { clock, percent } from '@/lib/format'
 import { cn } from '@/lib/utils'
 
-export function Page({ title, intro, back, actions, children, wide }: {
-  title: string; intro?: ReactNode; back?: { to: string; label: string }; actions?: ReactNode; children: ReactNode; wide?: boolean
+export type Art = 'bogaz' | 'battal' | 'gelgit' | 'tarakli' | 'dalga' | 'sal' | 'bulbul' | 'hatip'
+
+/** Ebru eseri; süs olduğu için ekran okuyucudan gizli. Kaynağı: frontend/art/ebru.html */
+export const ArtLayer = ({ art, className }: { art: Art; className?: string }) => (
+  <div aria-hidden className="absolute inset-0 -z-10 overflow-clip rounded-[inherit]">
+    <div className={cn('eser eser-gir absolute inset-0', className)} style={{ backgroundImage: `url(${import.meta.env.BASE_URL}art/${art}.webp)` }} />
+  </div>
+)
+
+export function Page({ title, intro, back, actions, children, wide, art }: {
+  title: string; intro?: ReactNode; back?: { to: string; label: string }; actions?: ReactNode; children: ReactNode; wide?: boolean; art?: Art
 }) {
   useEffect(() => {
     document.title = `${title} | PrepPass`
@@ -22,12 +31,14 @@ export function Page({ title, intro, back, actions, children, wide }: {
           <ArrowLeft className="size-4" aria-hidden /> {back.label}
         </Link>
       )}
-      <header className="mb-8 flex flex-wrap items-end justify-between gap-4">
-        <div className="max-w-2xl">
-          <h1 className="text-2xl font-semibold tracking-tight text-balance sm:text-3xl">{title}</h1>
+      <header className={cn('mb-8 flex flex-wrap items-end justify-between gap-4',
+        art && 'relative isolate min-h-88 content-end overflow-clip rounded-3xl p-3 shadow-[0_24px_60px_-24px_var(--glass-shadow)] sm:min-h-80 sm:p-5')}>
+        {art && <ArtLayer art={art} />}
+        <div className={cn('max-w-2xl', art && 'glass glass-strong rounded-2xl px-5 py-4 sm:max-w-xl sm:px-6 sm:py-5')}>
+          <h1 className="text-3xl font-semibold tracking-tight text-balance sm:text-4xl">{title}</h1>
           {intro && <div className="mt-2 text-muted-foreground">{intro}</div>}
         </div>
-        {actions && <div className="flex flex-wrap gap-2">{actions}</div>}
+        {actions && <div className={cn('flex flex-wrap gap-2', art && 'glass glass-strong rounded-2xl p-2')}>{actions}</div>}
       </header>
       {children}
     </div>
@@ -114,10 +125,10 @@ export function Choice<T extends string>({ label, value, options, onChange }: {
   label: string; value: T; options: { value: T; label: string }[]; onChange: (value: T) => void
 }) {
   return (
-    <fieldset className="flex flex-wrap gap-1 rounded-lg bg-muted p-1">
+    <fieldset className="flex flex-wrap gap-1 rounded-xl bg-muted p-1">
       <legend className="sr-only">{label}</legend>
       {options.map((o) => (
-        <label key={o.value} className="cursor-pointer rounded-md px-3 py-1.5 text-sm font-medium text-muted-foreground has-checked:bg-card has-checked:text-foreground has-checked:shadow-xs has-focus-visible:ring-3 has-focus-visible:ring-ring/50">
+        <label key={o.value} className="cursor-pointer rounded-md px-3 py-1.5 text-sm font-medium text-muted-foreground has-checked:bg-popover has-checked:text-foreground has-checked:shadow-xs dark:has-checked:bg-white/15 has-focus-visible:ring-3 has-focus-visible:ring-ring/50">
           <input type="radio" className="sr-only" name={label} value={o.value} checked={o.value === value} onChange={() => onChange(o.value)} />
           {o.label}
         </label>

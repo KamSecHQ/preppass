@@ -9,7 +9,7 @@ const useTopics = () => useQuery({ queryKey: ['topics'], queryFn: () => api<Topi
 export function GrammarList() {
   const topics = useTopics()
   return (
-    <Page title="Grammar" intro="Konuyu oku, ardından özgün sorularla pekiştir. Her yanıtın Türkçe açıklaması var."
+    <Page art="gelgit" title="Grammar" intro="Konuyu oku, ardından özgün sorularla pekiştir. Her yanıtın Türkçe açıklaması var."
       actions={<LinkButton variant="outline" to="/pratik?skill=grammar&only_wrong=true">Yanlışlarımı çöz</LinkButton>}>
       <Loaded query={topics}>
         {(data) => (['B1', 'B2'] as const).map((level) => (

@@ -80,7 +80,14 @@ export class ApiError extends Error {
   }
 }
 
+/** Web sürümünde sunucu yoktur; aynı istekler tarayıcıda yanıtlanır. */
+export const WEB = import.meta.env.VITE_WEB === '1'
+
+export const recordingUrl = async (id: number) =>
+  WEB ? (await import('./local')).recordingUrl(id) : `/api/speaking/recordings/${id}/audio`
+
 export async function api<T>(path: string, init?: { method?: string; body?: unknown }): Promise<T> {
+  if (WEB) return (await (await import('./local')).handle(init?.method ?? (init?.body === undefined ? 'GET' : 'POST'), path, init?.body)) as T
   const form = init?.body instanceof FormData
   let response: Response
   try {

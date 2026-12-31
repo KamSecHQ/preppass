@@ -1,6 +1,6 @@
 import { useQuery } from '@tanstack/react-query'
 import { Link } from 'react-router'
-import { LinkButton, Loaded, Meter, Page } from '@/components/common'
+import { type Art, ArtLayer, LinkButton, Loaded, Meter, Page } from '@/components/common'
 import { api, type Profile, type Progress, type Week } from '@/lib/api'
 import { percent, SKILLS } from '@/lib/format'
 
@@ -73,28 +73,59 @@ function Today({ data, profile, weeks }: { data: Progress; profile: Profile; wee
   )
 }
 
+const ROOMS: { to: string; name: string; art: Art; note: (p: Progress) => string }[] = [
+  { to: '/grammar', name: 'Grammar', art: 'gelgit', note: (p) => accuracy(p, 'grammar') },
+  { to: '/vocabulary', name: 'Vocabulary', art: 'battal', note: (p) => `${p.vocabulary.started} / ${p.vocabulary.total} kelime` },
+  { to: '/reading', name: 'Reading', art: 'tarakli', note: (p) => accuracy(p, 'reading') },
+  { to: '/listening', name: 'Listening', art: 'dalga', note: (p) => accuracy(p, 'listening') },
+  { to: '/writing', name: 'Writing', art: 'sal', note: (p) => (p.writing_submitted ? `${p.writing_submitted} yazı` : 'Başlanmadı') },
+  { to: '/speaking', name: 'Speaking', art: 'bulbul', note: (p) => (p.recordings ? `${p.recordings} kayıt` : 'Başlanmadı') },
+]
+const accuracy = (p: Progress, skill: string) => {
+  const s = p.skills[skill]
+  return s ? `%${percent(s.correct, s.answered)} doğru` : 'Başlanmadı'
+}
+
+/** Her beceri kendi ebrusuyla bir galeri duvarı */
+function Gallery({ data }: { data: Progress }) {
+  return (
+    <ul aria-label="Bölümler" className="grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-3">
+      {ROOMS.map(({ to, name, art, note }) => (
+        <li key={to} className="group relative isolate flex h-40 items-end rounded-2xl p-2 shadow-[0_18px_40px_-18px_var(--glass-shadow)] has-focus-visible:ring-3 has-focus-visible:ring-ring sm:h-48 sm:p-3">
+          <ArtLayer art={art} className="transition-transform duration-700 ease-out group-hover:scale-108" />
+          <div className="glass glass-strong w-full rounded-xl px-3 py-2 sm:px-4">
+            <Link lang="en" to={to} className="font-semibold outline-none after:absolute after:inset-0">{name}</Link>
+            <p className="text-sm text-muted-foreground">{note(data)}</p>
+          </div>
+        </li>
+      ))}
+    </ul>
+  )
+}
+
 export function Dashboard({ profile }: { profile: Profile }) {
   const progress = useQuery({ queryKey: ['progress'], queryFn: () => api<Progress>('/progress') })
   const weeks = useQuery({ queryKey: ['curriculum'], queryFn: () => api<Week[]>('/curriculum') })
   const days = progress.data?.days_to_exam
   return (
-    <Page title={profile.name ? `Merhaba ${profile.name}` : 'Panel'}
+    <Page art="bogaz" wide title={profile.name ? `Merhaba ${profile.name}` : 'Panel'}
       intro={days == null ? <>Sınav tarihini <Link to="/ayarlar" className="text-primary underline underline-offset-4">ayarlardan</Link> ekleyebilirsin.</>
         : days > 0 ? `Sınavına ${days} gün var.` : days === 0 ? 'Sınavın bugün. Başarılar!' : 'Sınav tarihin geçti, ayarlardan yenileyebilirsin.'}>
       <Loaded query={progress}>
         {(data) => (
           <div className="space-y-6">
             <Loaded query={weeks}>{(w) => <Today data={data} profile={profile} weeks={w} />}</Loaded>
-            <dl className="grid grid-cols-2 gap-px overflow-hidden rounded-xl border bg-border lg:grid-cols-4">
+            <Gallery data={data} />
+            <dl className="panel grid grid-cols-2 overflow-clip lg:grid-cols-4">
               {[
                 ['Çalışma serisi', `${data.streak} gün`, 'üst üste'],
                 ['Başlanan kelime', data.vocabulary.started, `${data.vocabulary.total} kelimeden`],
                 ['Oturan kelime', data.vocabulary.mastered, 'aralığı 21 gün ve üstü'],
                 ['Son deneme', data.last_exam ? `${data.last_exam.correct} / ${data.last_exam.total}` : 'Yok', data.last_exam ? 'doğru yanıt' : 'henüz deneme çözmedin'],
               ].map(([label, value, note]) => (
-                <div key={label} className="flex flex-col bg-card p-5">
+                <div key={label} className="flex flex-col p-5 sm:p-6">
                   <dt className="text-sm text-muted-foreground">{label}</dt>
-                  <dd className="mt-1 text-2xl font-semibold">{value}</dd>
+                  <dd className="mt-1 text-3xl font-semibold tracking-tight">{value}</dd>
                   <dd className="text-sm text-muted-foreground">{note}</dd>
                 </div>
               ))}
