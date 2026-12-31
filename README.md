@@ -95,6 +95,6 @@ backend/.venv/bin/python backend/scripts/convert_wordlist.py
 
 ## Ayarlar
 
-Ortam değişkenleri: `PREPPASS_DATA_DIR`, `PREPPASS_CONTENT_DIR`, `PREPPASS_TIMEZONE` (Europe/Istanbul), `PREPPASS_NEW_WORDS_PER_DAY` (20), `PREPPASS_MAX_RECORDING_MB` (25), `PREPPASS_AUTO_IMPORT` (true).
+Ortam değişkenleri: `PREPPASS_DATA_DIR`, `PREPPASS_CONTENT_DIR`, `PREPPASS_TIMEZONE` (Europe/Istanbul), `PREPPASS_MAX_RECORDING_MB` (25), `PREPPASS_AUTO_IMPORT` (true).
 
 Sunuculu (Docker) sürüm tek kullanıcılıdır ve oturum açma yoktur; bu haliyle ağa açma. Kaynakların lisansları: [CREDITS.md](CREDITS.md).

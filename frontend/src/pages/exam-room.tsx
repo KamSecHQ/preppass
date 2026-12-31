@@ -10,6 +10,7 @@ import { api, type Attempt } from '@/lib/api'
 import { filledGaps } from '@/lib/cloze'
 import { countWords } from '@/lib/format'
 import { useCountdown } from '@/lib/hooks'
+import { clearLast, saveLast } from '@/lib/resume'
 import { cn } from '@/lib/utils'
 import { WordCounter } from './writing'
 
@@ -44,6 +45,9 @@ function Section({ attempt, moveOn, reload }: { attempt: Stamped; moveOn: (a: At
   const [confirm, setConfirm] = useState(false)
   const [closing, setClosing] = useState(false)
   const [error, setError] = useState<Error | null>(null)
+  useEffect(() => {
+    saveLast({ to: `/deneme/${attempt.id}`, title: attempt.exam.title, note: `Bölüm ${attempt.section_index + 1} / ${attempt.exam.sections.length}, süre işliyor`, step: attempt.section_index, total: attempt.exam.sections.length })
+  }, [attempt])
   const latest = useRef({ answers, writing, taskId })
   const dirty = useRef(false)
   useEffect(() => {
@@ -199,6 +203,7 @@ function Section({ attempt, moveOn, reload }: { attempt: Stamped; moveOn: (a: At
 }
 
 function Result({ attempt }: { attempt: Attempt }) {
+  useEffect(() => clearLast(`/deneme/${attempt.id}`), [attempt.id])
   const result = attempt.result!
   const essay = result.sections.find((s) => s.kind === 'writing')
   return (

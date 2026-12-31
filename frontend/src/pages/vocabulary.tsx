@@ -7,6 +7,7 @@ import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
 import { api, type ListWord, query, type Rating, type ReviewCard, type Word, type WordListRow } from '@/lib/api'
 import { interval } from '@/lib/format'
+import { saveLast } from '@/lib/resume'
 
 const sum = (rows: WordListRow[], key: 'total' | 'started' | 'due' | 'mastered') => rows.reduce((n, r) => n + r[key], 0)
 
@@ -124,39 +125,63 @@ const RATINGS: { rating: Rating; label: string }[] = [
   { rating: 'again', label: 'Tekrar' }, { rating: 'hard', label: 'Zor' }, { rating: 'good', label: 'İyi' }, { rating: 'easy', label: 'Kolay' },
 ]
 
+/** Seçilen liste bitince aynı seviyeye, sonra öteki seviyeye, en son erken tekrara geçer. */
+async function nextCards(search: string) {
+  const level = new URLSearchParams(search).get('level') ?? new URLSearchParams(search).get('list_id')?.slice(0, 2).toUpperCase()
+  for (const scope of [search, level ? `level=${level}` : '', '', 'ahead=true']) {
+    const { cards } = await api<{ cards: ReviewCard[] }>(`/vocabulary/review?${scope}`)
+    if (cards.length) return { cards, early: scope === 'ahead=true' }
+  }
+  return { cards: [], early: false }
+}
+
+/** "b1-u2-c1" -> "B1, Ünite 2, Chapter 1" */
+const listLabel = (id: string) => {
+  const [, level, unit, chapter] = /^(b\d)-u(\d+)-c(\d+)$/.exec(id) ?? []
+  return level ? `${level.toUpperCase()}, Ünite ${unit}, Chapter ${chapter}` : 'Ek kelimeler'
+}
+
 export function FlashcardReview() {
   const [params] = useSearchParams()
   const [round, setRound] = useState(0)
+  const [count, setCount] = useState(0)
   const search = params.toString()
   const queue = useQuery({
-    queryKey: ['review', search, round], queryFn: () => api<{ cards: ReviewCard[]; new_left_today: number }>(`/vocabulary/review?${search}`),
+    queryKey: ['review', search, round], queryFn: () => nextCards(search),
     staleTime: Infinity, gcTime: 0, refetchOnWindowFocus: false,
   })
   return (
-    <Page title="Kelime kartları" back={{ to: '/vocabulary', label: 'Vocabulary' }}>
+    <Page title="Kelime kartları" back={{ to: '/vocabulary', label: 'Vocabulary' }}
+      intro={queue.data?.early ? 'Tüm kelimelere başladın. Zamanı yaklaşan kartları erken tekrar ediyorsun.' : undefined}>
       <Loaded query={queue}>
         {(data) => data.cards.length
-          ? <Deck key={`${search}-${round}`} initial={data.cards} restart={() => setRound(round + 1)} />
-          : <Empty title="Şimdilik çalışılacak kart yok">{data.new_left_today === 0 ? 'Bugünkü yeni kelime sınırına ulaştın. Tekrarların yarın gelecek.' : 'Buradaki tüm kelimelere başladın. Tekrar zamanı gelince kartlar yeniden görünür.'}</Empty>}
+          ? <Deck key={`${search}-${round}`} initial={data.cards} to={`/vocabulary/tekrar${search && `?${search}`}`} count={count} onRated={() => setCount(count + 1)} next={() => setRound(round + 1)} />
+          : <Empty title="Kelime listesi yüklenmemiş" />}
       </Loaded>
     </Page>
   )
 }
 
-function Deck({ initial, restart }: { initial: ReviewCard[]; restart: () => void }) {
+function Deck({ initial, to, count, onRated, next }: { initial: ReviewCard[]; to: string; count: number; onRated: () => void; next: () => void }) {
   const client = useQueryClient()
   const [cards, setCards] = useState(initial)
   const [index, setIndex] = useState(0)
   const [open, setOpen] = useState(false)
   const card = cards[index] as ReviewCard | undefined
+  const label = card && listLabel(card.list_id)
+  useEffect(() => {
+    if (label) saveLast({ to, title: 'Kelime kartları', note: label })
+  }, [to, label])
   const rate = useMutation({
     mutationFn: (rating: Rating) => api(`/vocabulary/review/${card!.id}`, { body: { rating } }),
     onSuccess: (_, rating) => {
-      // "Tekrar" denen kart aynı oturumda bir kez daha gelir
+      for (const key of ['progress', 'lists', 'list']) client.invalidateQueries({ queryKey: [key] })
+      onRated()
+      // "Tekrar" denen kart aynı destede bir kez daha gelir; deste bitince sıradaki kartlar yüklenir
       if (rating === 'again') setCards([...cards, { ...card!, is_new: false, intervals: { again: 10 / 1440, hard: 0.5, good: 1, easy: 4 } }])
+      else if (index + 1 === cards.length) return next()
       setIndex(index + 1)
       setOpen(false)
-      for (const key of ['progress', 'lists', 'list']) client.invalidateQueries({ queryKey: [key] })
     },
   })
   useEffect(() => {
@@ -170,19 +195,11 @@ function Deck({ initial, restart }: { initial: ReviewCard[]; restart: () => void
     addEventListener('keydown', onKey)
     return () => removeEventListener('keydown', onKey)
   })
-  if (!card) {
-    return (
-      <div className="panel mx-auto max-w-xl p-8 text-center" role="status">
-        <p className="text-xl font-semibold">Oturum tamam</p>
-        <p className="mt-2 text-muted-foreground">{initial.length} kelime çalıştın.</p>
-        <Button className="mt-6" onClick={restart}>Başka kart var mı?</Button>
-      </div>
-    )
-  }
+  if (!card) return null
   return (
     <div className="mx-auto max-w-2xl">
-      <p className="mb-1.5 text-sm text-muted-foreground tabular-nums">{index + 1} / {cards.length}</p>
-      <Meter label="Oturum ilerlemesi" value={index} max={cards.length} />
+      <p className="mb-1.5 flex flex-wrap justify-between gap-x-4 text-sm text-muted-foreground"><span>{label}</span><span>Bu oturumda {count} kart</span></p>
+      <Meter label="Destenin ilerlemesi" value={index} max={cards.length} />
       <section className="panel mt-5 flex min-h-96 flex-col p-6 sm:p-8" aria-live="polite">
         <div className={open ? 'mb-5 border-b pb-5' : 'grid grow place-content-center text-center'}>
           {card.is_new && !open && <Badge variant="outline" className="mx-auto mb-4">Yeni kelime</Badge>}

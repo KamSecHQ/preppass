@@ -12,7 +12,6 @@ class Settings(BaseSettings):
     content_dir: Path = ROOT / "content"
     timezone: str = "Europe/Istanbul"
     auto_import: bool = True
-    new_words_per_day: int = 20
     max_recording_mb: int = 25
 
     @property

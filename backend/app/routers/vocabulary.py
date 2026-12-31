@@ -6,8 +6,7 @@ from pydantic import BaseModel
 from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
-from ..config import settings
-from ..db import day_start, utcnow
+from ..db import utcnow
 from ..deps import CurrentUser, Db, UtcTime, found
 from ..models import CardState, ReviewLog, Word, WordList
 from ..srs import MASTERED_DAYS, Rating, next_interval, review
@@ -19,14 +18,6 @@ def word_out(word: Word) -> dict[str, Any]:
     keys = ("id", "list_id", "term", "pos", "definition_en", "meaning_tr", "synonyms", "antonyms",
             "word_forms", "collocations", "examples")
     return {k: getattr(word, k) for k in keys}
-
-
-def new_left_today(db: Session, user_id: int) -> int:
-    started = db.scalar(
-        select(func.count()).select_from(CardState)
-        .where(CardState.user_id == user_id, CardState.created_at >= day_start())
-    )
-    return max(0, settings.new_words_per_day - (started or 0))
 
 
 @router.get("/lists")
@@ -69,8 +60,9 @@ def list_detail(list_id: str, user: CurrentUser, db: Db) -> dict[str, Any]:
 @router.get("/review")
 def review_queue(
     user: CurrentUser, db: Db, level: str | None = None, unit: int | None = None,
-    list_id: str | None = None, limit: int = 30,
+    list_id: str | None = None, limit: int = 30, ahead: bool = False,
 ) -> dict[str, Any]:
+    """Zamanı gelen tekrarlar, ardından yeni kelimeler. ahead: zamanı gelmemiş kartları erken getirir."""
     limit = max(1, min(limit, 100))
     words = select(Word).join(WordList, WordList.id == Word.list_id)
     if list_id:
@@ -83,18 +75,16 @@ def review_queue(
     due = db.execute(
         words.add_columns(CardState)
         .join(CardState, (CardState.word_id == Word.id) & (CardState.user_id == user.id))
-        .where(CardState.due_at <= now).order_by(CardState.due_at).limit(limit)
+        .where(CardState.due_at > now if ahead else CardState.due_at <= now).order_by(CardState.due_at).limit(limit)
     ).all()
-    left = new_left_today(db, user.id)
     known = select(CardState.word_id).where(CardState.user_id == user.id)
     fresh = db.scalars(
         words.where(Word.id.not_in(known))
         .order_by(WordList.level, WordList.unit.is_(None), WordList.unit, WordList.chapter, Word.position)
-        .limit(min(left, limit - len(due)))
+        .limit(0 if ahead else limit - len(due))
     ).all()
     cards = [(w, c, False) for w, c in due] + [(w, blank_card(user.id, w.id), True) for w in fresh]
     return {
-        "new_left_today": left,
         "cards": [
             {**word_out(w), "is_new": is_new,
              "intervals": {r: next_interval(c, r) for r in ("again", "hard", "good", "easy")}}

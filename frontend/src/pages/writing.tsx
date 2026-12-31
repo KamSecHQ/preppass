@@ -8,6 +8,7 @@ import { Button } from '@/components/ui/button'
 import { Textarea } from '@/components/ui/textarea'
 import { api, type Submission, type WritingTask } from '@/lib/api'
 import { countWords, dateTime, levelLabel, weekLabel } from '@/lib/format'
+import { clearLast, saveLast } from '@/lib/resume'
 import { cn } from '@/lib/utils'
 
 export function WritingList() {
@@ -123,6 +124,9 @@ function Editor({ task, draft, onSubmitted }: { task: WritingTask; draft?: Submi
         draftId.current = saved.id
         setError(null)
         setStatus('saved')
+        const to = `/writing/${task.id}`
+        if (final) clearLast(to)
+        else saveLast({ to, title: task.title, note: `Writing taslağı, ${countWords(body.text)} kelime` })
       } catch (e) {
         dirty.current = true
         setStatus('dirty')
@@ -133,7 +137,7 @@ function Editor({ task, draft, onSubmitted }: { task: WritingTask; draft?: Submi
     const next = chain.current.then(run, run)
     chain.current = next.catch(() => undefined)
     return next
-  }, [task.id])
+  }, [task.id, task.title])
 
   useEffect(() => {
     if (!dirty.current) return

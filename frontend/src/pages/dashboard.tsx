@@ -1,8 +1,11 @@
 import { useQuery } from '@tanstack/react-query'
+import { Check } from 'lucide-react'
 import { Link } from 'react-router'
 import { type Art, ArtLayer, LinkButton, Loaded, Meter, Page } from '@/components/common'
 import { api, type Profile, type Progress, type Week } from '@/lib/api'
 import { percent, SKILLS } from '@/lib/format'
+import { useLast } from '@/lib/resume'
+import { cn } from '@/lib/utils'
 
 const day = (iso: string, style: Intl.DateTimeFormatOptions) => new Intl.DateTimeFormat('tr-TR', style).format(new Date(`${iso}T12:00`))
 
@@ -46,10 +49,50 @@ function Activity({ rows, goal }: { rows: Progress['activity']; goal: number }) 
   )
 }
 
-function Today({ data, profile, weeks }: { data: Progress; profile: Profile; weeks: Week[] }) {
-  // Sıradaki hafta: seçili seviyede bitmemiş ilk hafta
-  const next = weeks.filter((w) => w.level === profile.level)
-    .find((w) => Object.values(w.questions).some((t) => t.answered < t.total))
+/** Seviyenin haftaları adım adım: biten, sıradaki, bekleyen */
+function Path({ weeks, current }: { weeks: Week[]; current?: string }) {
+  return (
+    <section className="panel p-5 sm:p-6" aria-labelledby="adimlar">
+      <h2 id="adimlar" className="mb-5 font-semibold">{weeks[0]?.level} adımların</h2>
+      <ol className="grid gap-x-3 gap-y-4 sm:grid-cols-4 xl:grid-cols-7">
+        {weeks.map((w) => {
+          const all = Object.values(w.questions)
+          const total = all.reduce((n, t) => n + t.total, 0), done = all.reduce((n, t) => n + t.answered, 0)
+          const finished = done >= total, here = w.id === current
+          return (
+            <li key={w.id} aria-current={here ? 'step' : undefined} className={cn('relative flex items-center gap-3 rounded-xl p-2 hover:bg-accent sm:flex-col sm:items-start', here && 'bg-accent ring-2 ring-primary')}>
+              <span aria-hidden className={cn('grid size-9 shrink-0 place-items-center rounded-full border-2 border-input font-semibold', here && 'border-primary text-primary', finished && 'border-primary bg-primary text-primary-foreground')}>
+                {finished ? <Check className="size-5" /> : w.week}
+              </span>
+              <div className="min-w-0">
+                <Link to={`/pratik?week_id=${w.id}`} className="text-sm font-medium outline-none after:absolute after:inset-0 after:rounded-xl focus-visible:after:ring-3 focus-visible:after:ring-ring/50">{w.week}. hafta: <span lang="en">{w.unit_title}</span></Link>
+                <p className="text-sm text-muted-foreground">{finished ? 'Tamamlandı' : here ? `Buradasın, ${done} / ${total}` : `${done} / ${total} soru`}</p>
+              </div>
+            </li>
+          )
+        })}
+      </ol>
+    </section>
+  )
+}
+
+function Resume() {
+  const last = useLast()
+  if (!last) return null
+  return (
+    <section className="panel flex flex-wrap items-center justify-between gap-4 border-2 border-primary p-5 sm:p-6" aria-labelledby="kaldigin-yer">
+      <div className="min-w-0 grow">
+        <p id="kaldigin-yer" className="text-sm font-medium text-primary">Kaldığın yer</p>
+        <p className="text-lg font-semibold">{last.title}</p>
+        <p className="text-muted-foreground">{last.note}</p>
+        {last.total && <div className="mt-3 max-w-md"><Meter label="Kaldığın yer" value={last.step ?? 0} max={last.total} /></div>}
+      </div>
+      <LinkButton size="lg" to={last.to}>Devam et</LinkButton>
+    </section>
+  )
+}
+
+function Today({ data, profile, next }: { data: Progress; profile: Profile; next?: Week }) {
   const { due, new_today } = data.vocabulary
   return (
     <section className="panel grid gap-6 p-5 sm:p-6 md:grid-cols-[1fr_auto] md:items-center">
@@ -114,7 +157,12 @@ export function Dashboard({ profile }: { profile: Profile }) {
       <Loaded query={progress}>
         {(data) => (
           <div className="space-y-6">
-            <Loaded query={weeks}>{(w) => <Today data={data} profile={profile} weeks={w} />}</Loaded>
+            <Loaded query={weeks}>{(all) => {
+              const mine = all.filter((w) => w.level === profile.level)
+              // Sıradaki hafta: seçili seviyede bitmemiş ilk hafta
+              const next = mine.find((w) => Object.values(w.questions).some((t) => t.answered < t.total))
+              return <><Resume /><Today data={data} profile={profile} next={next} /><Path weeks={mine} current={next?.id} /></>
+            }}</Loaded>
             <Gallery data={data} />
             <dl className="panel grid grid-cols-2 overflow-clip lg:grid-cols-4">
               {[

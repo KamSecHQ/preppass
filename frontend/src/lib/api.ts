@@ -29,7 +29,7 @@ export interface Word {
   antonyms: string[]; word_forms: { form: string; pos: string }[]; collocations: string[]; examples: string[]
 }
 export interface ListWord extends Word { status: 'new' | 'learning' | 'mastered' }
-export interface ReviewCard extends Word { is_new: boolean; intervals: Record<Rating, number> }
+export interface ReviewCard extends Word { list_id: string; is_new: boolean; intervals: Record<Rating, number> }
 export interface Criterion { id: string; title: string; description_tr: string; max_points: number }
 export interface WritingTask {
   id: string; title: string; prompt: string; kind: string; level: Level; week_id: string | null

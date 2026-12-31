@@ -33,7 +33,6 @@ interface State {
 const KEY = 'preppass'
 const DAY = 86_400_000
 const GRACE = 10_000
-const NEW_PER_DAY = 20
 const MASTERED = 21
 const RUBRIC: Criterion[] = [
   { id: 'vocabulary', title: 'Vocabulary', max_points: 5, description_tr: 'Konuya uygun, çeşitli ve doğru sözcük kullanımı' },
@@ -331,15 +330,14 @@ export async function handle(method: string, url: string, body: unknown): Promis
   }
   if (route === 'GET /vocabulary/review') {
     const words = orderLists(c.word_lists).filter((l) => (!params.get('list_id') || l.id === params.get('list_id')) && (!params.get('level') || l.level === params.get('level'))
-      && (!params.get('unit') || l.unit === Number(params.get('unit')))).flatMap((l) => l.words)
-    const left = Math.max(0, NEW_PER_DAY - newToday(s))
-    const due = words.filter((w) => s.cards[w.id]?.due <= Date.now()).sort(by((w) => s.cards[w.id].due)).slice(0, 30)
-    const fresh = words.filter((w) => !s.cards[w.id]).slice(0, Math.min(left, 30 - due.length))
+      && (!params.get('unit') || l.unit === Number(params.get('unit')))).flatMap((l) => l.words.map((w) => ({ ...w, list_id: l.id })))
+    const ahead = params.get('ahead') === 'true'
+    const due = words.filter((w) => s.cards[w.id] && s.cards[w.id].due <= Date.now() !== ahead).sort(by((w) => s.cards[w.id].due)).slice(0, 30)
+    const fresh = words.filter((w) => !s.cards[w.id]).slice(0, ahead ? 0 : 30 - due.length)
     return {
-      new_left_today: left,
       cards: [...due, ...fresh].map((w) => {
         const card = s.cards[w.id] ?? blankCard()
-        return { ...fullWord(w), is_new: !s.cards[w.id], intervals: { again: nextInterval(card, 'again'), hard: nextInterval(card, 'hard'), good: nextInterval(card, 'good'), easy: nextInterval(card, 'easy') } }
+        return { ...fullWord(w), list_id: w.list_id, is_new: !s.cards[w.id], intervals: { again: nextInterval(card, 'again'), hard: nextInterval(card, 'hard'), good: nextInterval(card, 'good'), easy: nextInterval(card, 'easy') } }
       }),
     }
   }
